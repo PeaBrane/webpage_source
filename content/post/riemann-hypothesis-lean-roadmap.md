@@ -16,7 +16,7 @@ On 20 November 2026 Levent Alpöge released a Lean 4 development, made with Clau
 
 ## At a glance
 
-- About **81%** of the lines re-prove standard or published mathematics: étale cohomology, resolution of singularities, p-adic Hodge theory, arithmetic intersection theory, theta correspondences, automorphy lifting. All of this can be set aside.
+- About **81%** of the lines re-prove standard or published mathematics: étale cohomology, resolution of singularities, p-adic Hodge theory, arithmetic intersection theory, theta correspondences, automorphy lifting. This can be set aside, except for a few inputs inside it that the argument depends on: the covolume bound, the Galois-representation and local inputs, and parts of the archimedean budget.
 - About **19%** is candidate new argument.
 - About **5%** (≈0.85 million lines) is the core the note maps.
 - The top-level `Formalism/Statement*.lean` files are abandoned designs, never proved or used. Don't start reading there.
@@ -32,7 +32,7 @@ Finite Fourier analysis over an auxiliary abelian field and a windowed form of L
 
 ![Roadmap of the claimed proof](/img/post/rh-lean-roadmap/roadmap.png)
 
-*How the claimed theorem is proved, as I read it. Shaded boxes are ingredients that look new; double-bordered boxes are known results or methods that the development adapts, strengthens or re-proves. Tags such as [II1] refer to the reading plan below.*
+*How the claimed theorem is proved, as I read it. Shaded boxes are steps without a classical model; double-bordered boxes are steps whose statement or method has one (Landau, Bost, second moments, arithmetic proportionality, Galois representations), even where the development's version is new. Tags such as [II1] refer to the reading plan below.*
 
 ![Stepanov's method and its number-field counterpart](/img/post/rh-lean-roadmap/dictionary.png)
 
