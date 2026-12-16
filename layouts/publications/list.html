@@ -6,7 +6,7 @@
   <header class="papers-heading">
     <p class="papers-kicker">Yan Ru Pei <span aria-hidden="true"> / </span> Research papers</p>
     <h1>{{ .Title }}</h1>
-    <p>My papers since May 2026, grouped by subject. Each title opens the latest edition listed here. Earlier versions are linked alongside revisions.</p>
+    <p>My papers since May 2026, grouped by subject. Each title opens the PDF hosted here when available. Other editions are linked alongside it. Version numbers are specific to each archive.</p>
     <p class="papers-disclosure">I use AI tools in my research and writing. These preprints include work that has not been peer reviewed.</p>
   </header>
   <div class="papers-grid">
@@ -34,19 +34,18 @@
             {{ if .arxiv }}{{ $main = printf "https://arxiv.org/abs/%s" .arxiv }}
             {{ else }}{{ $main = printf "https://doi.org/%s" .doi }}{{ end }}
           {{ end }}
-          <li class="paper" id="{{ .id }}" data-terms="{{ .doi | default "" }} {{ .arxiv | default "" }} {{ .formerTitle | default "" }}">
+          <li class="paper" id="{{ .id }}" data-terms="{{ .doi | default "" }} {{ .arxiv | default "" }} {{ .formerTitle | default "" }}{{ range .editions }} {{ .url }}{{ end }}">
             <time datetime="{{ .date }}">{{ dateFormat "02 Jan 2006" .date }}</time>
             <div>
               <h3><a href="{{ $main }}">{{ .title }}</a></h3>
               {{ with .note }}<p class="paper-note">{{ . }}</p>{{ end }}
               {{ with .formerTitle }}<p class="paper-note">Previously titled <em>{{ . }}</em>.</p>{{ end }}
               <div class="paper-links">
-                {{ with .pdf }}<a href="{{ . }}">PDF</a>{{ end }}
-                {{ if .revised }}<span>Revised edition</span>{{ end }}
+                {{ if .pdf }}<a href="{{ .pdf }}">{{ if .revised }}Revised {{ end }}PDF</a>{{ end }}
                 {{ with .post }}<a href="{{ . }}">Blog post</a>{{ end }}
                 {{ if .arxiv }}<a href="https://arxiv.org/abs/{{ .arxiv }}">{{ if .revised }}Earlier {{ end }}arXiv {{ .arxiv }}</a>{{ end }}
                 {{ if .doi }}<a href="https://doi.org/{{ .doi }}">{{ if .revised }}Earlier {{ end }}Zenodo{{ with .version }} {{ . }}{{ end }}</a>{{ end }}
-                {{ with .previous }}<a href="https://doi.org/{{ . }}">First edition</a>{{ end }}
+                {{ range .editions }}<a href="{{ .url }}">{{ .label }}</a>{{ end }}
                 {{ with .related }}<a href="#{{ .id }}" data-related>{{ .label }} &#8594;</a>{{ end }}
               </div>
             </div>

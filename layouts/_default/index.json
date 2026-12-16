@@ -9,7 +9,11 @@
 {{- range hugo.Data.publications -}}
   {{- $topic := .name -}}
   {{- range .papers -}}
-    {{- $index = $index | append (dict "title" .title "permalink" (printf "%s#%s" $library.Permalink .id) "summary" $topic "content" (delimit (slice .doi .arxiv .formerTitle) " ")) -}}
+    {{- $terms := slice .doi .arxiv .formerTitle -}}
+    {{- range .editions -}}
+      {{- $terms = $terms | append .label .url -}}
+    {{- end -}}
+    {{- $index = $index | append (dict "title" .title "permalink" (printf "%s#%s" $library.Permalink .id) "summary" $topic "content" (delimit $terms " ")) -}}
   {{- end -}}
 {{- end -}}
 {{- $index | jsonify -}}

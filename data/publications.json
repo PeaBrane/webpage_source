@@ -18,7 +18,17 @@
         "version": "v1",
         "pdf": "/files/pei-2026-potts-three-state-cft.pdf",
         "post": "/post/potts-three-state-cft/",
-        "revised": true
+        "revised": true,
+        "editions": [
+          {
+            "label": "Hexagon v2",
+            "url": "https://hexagonmath.org/2612.02810v2"
+          },
+          {
+            "label": "alphaXiv",
+            "url": "https://www.alphaxiv.org/abs/2612.spin-generated-potts-conformal-field-theory"
+          }
+        ]
       },
       {
         "id": "zenodo-25278029",
@@ -28,7 +38,17 @@
         "version": "v1",
         "pdf": "/files/pei-2026-potts-four-state-cft.pdf",
         "post": "/post/potts-four-state-cft/",
-        "revised": true
+        "revised": true,
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.02812v1"
+          },
+          {
+            "label": "alphaXiv",
+            "url": "https://www.alphaxiv.org/abs/2612.four-state-potts-spin-conformal-field-theory"
+          }
+        ]
       },
       {
         "id": "fk-operator-products",
@@ -140,7 +160,13 @@
         "date": "2026-12-09",
         "doi": "10.5281/zenodo.25023113",
         "pdf": "/files/papers/25023113.pdf",
-        "version": "v2"
+        "version": "v2",
+        "editions": [
+          {
+            "label": "Zenodo v1",
+            "url": "https://doi.org/10.5281/zenodo.25015162"
+          }
+        ]
       },
       {
         "id": "zenodo-25022810",
@@ -148,7 +174,13 @@
         "date": "2026-12-09",
         "doi": "10.5281/zenodo.25022810",
         "pdf": "/files/papers/25022810.pdf",
-        "version": "v2"
+        "version": "v2",
+        "editions": [
+          {
+            "label": "Zenodo v1",
+            "url": "https://doi.org/10.5281/zenodo.24997000"
+          }
+        ]
       },
       {
         "id": "zenodo-24293388",
@@ -157,7 +189,17 @@
         "doi": "10.5281/zenodo.24293388",
         "pdf": "/files/papers/24293388.pdf",
         "version": "v1",
-        "arxiv": "2612.12312v1"
+        "arxiv": "2612.12312v1",
+        "editions": [
+          {
+            "label": "ResearchGate",
+            "url": "https://www.researchgate.net/publication/417975955"
+          },
+          {
+            "label": "alphaXiv",
+            "url": "https://www.alphaxiv.org/abs/2612.12312"
+          }
+        ]
       },
       {
         "id": "zenodo-24840545",
@@ -173,7 +215,13 @@
         "date": "2026-11-20",
         "doi": "10.5281/zenodo.24405476",
         "pdf": "/files/papers/24405476.pdf",
-        "version": "v1"
+        "version": "v1",
+        "editions": [
+          {
+            "label": "ResearchGate",
+            "url": "https://www.researchgate.net/publication/418502797"
+          }
+        ]
       },
       {
         "id": "zenodo-24358990",
@@ -181,7 +229,17 @@
         "date": "2026-11-18",
         "doi": "10.5281/zenodo.24358990",
         "pdf": "/files/papers/24358990.pdf",
-        "version": "v1"
+        "version": "v1",
+        "editions": [
+          {
+            "label": "ResearchGate",
+            "url": "https://www.researchgate.net/publication/418130316"
+          },
+          {
+            "label": "alphaXiv",
+            "url": "https://www.alphaxiv.org/abs/2611.critical-fk-ising-four-arm-exponent"
+          }
+        ]
       },
       {
         "id": "zenodo-24292816",
@@ -190,7 +248,17 @@
         "doi": "10.5281/zenodo.24292816",
         "pdf": "/files/papers/24292816.pdf",
         "version": "v1",
-        "note": "The neutral-circle identity assumes the stated six-vertex plane-state input."
+        "note": "The neutral-circle identity assumes the stated six-vertex plane-state input.",
+        "editions": [
+          {
+            "label": "ResearchGate",
+            "url": "https://www.researchgate.net/publication/417975794"
+          },
+          {
+            "label": "alphaXiv",
+            "url": "https://www.alphaxiv.org/abs/2611.coulomb-gas-conformal-loops-lattice-nesting"
+          }
+        ]
       },
       {
         "id": "zenodo-24289951",
@@ -198,7 +266,17 @@
         "date": "2026-11-16",
         "doi": "10.5281/zenodo.24289951",
         "pdf": "/files/papers/24289951.pdf",
-        "version": "v1"
+        "version": "v1",
+        "editions": [
+          {
+            "label": "ResearchGate",
+            "url": "https://www.researchgate.net/publication/417977327"
+          },
+          {
+            "label": "alphaXiv",
+            "url": "https://www.alphaxiv.org/abs/2611.potts-spin-correlations-magnetization-field"
+          }
+        ]
       }
     ]
   },
@@ -212,7 +290,21 @@
         "date": "2026-12-16",
         "arxiv": "2605.17338v2",
         "pdf": "/files/pei-2026-at-most-two-infinite-blue-clusters.pdf",
-        "revised": true
+        "revised": true,
+        "editions": [
+          {
+            "label": "ResearchGate",
+            "url": "https://www.researchgate.net/publication/408572804"
+          },
+          {
+            "label": "alphaXiv",
+            "url": "https://www.alphaxiv.org/abs/2605.17338"
+          },
+          {
+            "label": "arXiv v1",
+            "url": "https://arxiv.org/abs/2605.17338v1"
+          }
+        ]
       },
       {
         "id": "zenodo-24061129",
@@ -222,7 +314,17 @@
         "version": "v1",
         "pdf": "/files/pei-2026-dancing-with-frustration-revised.pdf",
         "post": "/post/dancing-with-frustration/",
-        "revised": true
+        "revised": true,
+        "editions": [
+          {
+            "label": "ResearchGate",
+            "url": "https://www.researchgate.net/publication/418213822"
+          },
+          {
+            "label": "alphaXiv",
+            "url": "https://www.alphaxiv.org/abs/2611.ising-spin-glasses-proof-limits"
+          }
+        ]
       },
       {
         "id": "zenodo-25119675",
@@ -270,7 +372,13 @@
         "date": "2026-12-12",
         "doi": "10.5281/zenodo.25117659",
         "pdf": "/files/papers/25117659.pdf",
-        "version": "v2"
+        "version": "v2",
+        "editions": [
+          {
+            "label": "Zenodo v1",
+            "url": "https://doi.org/10.5281/zenodo.25115820"
+          }
+        ]
       },
       {
         "id": "zenodo-25128239",
@@ -326,7 +434,13 @@
         "date": "2026-12-11",
         "doi": "10.5281/zenodo.25110852",
         "pdf": "/files/papers/25110852.pdf",
-        "version": "v2"
+        "version": "v2",
+        "editions": [
+          {
+            "label": "Zenodo v1",
+            "url": "https://doi.org/10.5281/zenodo.25110728"
+          }
+        ]
       },
       {
         "id": "zenodo-25113102",
@@ -350,7 +464,13 @@
         "date": "2026-11-12",
         "doi": "10.5281/zenodo.24177687",
         "pdf": "/files/papers/24177687.pdf",
-        "version": "v1"
+        "version": "v1",
+        "editions": [
+          {
+            "label": "alphaXiv",
+            "url": "https://www.alphaxiv.org/abs/2611.edwards-anderson-critical-droplets-metastates"
+          }
+        ]
       },
       {
         "id": "zenodo-24177270",
@@ -358,7 +478,13 @@
         "date": "2026-11-12",
         "doi": "10.5281/zenodo.24177270",
         "pdf": "/files/papers/24177270.pdf",
-        "version": "v1"
+        "version": "v1",
+        "editions": [
+          {
+            "label": "alphaXiv",
+            "url": "https://www.alphaxiv.org/abs/2611.edwards-anderson-ground-state-sensitivity"
+          }
+        ]
       },
       {
         "id": "zenodo-24178493",
@@ -366,7 +492,13 @@
         "date": "2026-11-12",
         "doi": "10.5281/zenodo.24178493",
         "pdf": "/files/papers/24178493.pdf",
-        "version": "v1"
+        "version": "v1",
+        "editions": [
+          {
+            "label": "alphaXiv",
+            "url": "https://www.alphaxiv.org/abs/2611.pseudo-rungs-domain-walls-ground-states"
+          }
+        ]
       },
       {
         "id": "zenodo-24145042",
@@ -374,7 +506,13 @@
         "date": "2026-11-11",
         "doi": "10.5281/zenodo.24145042",
         "pdf": "/files/papers/24145042.pdf",
-        "version": "v1"
+        "version": "v1",
+        "editions": [
+          {
+            "label": "alphaXiv",
+            "url": "https://www.alphaxiv.org/abs/2611.annulus-crossings-partner-distances-edwards-anderson"
+          }
+        ]
       },
       {
         "id": "zenodo-24145086",
@@ -382,7 +520,13 @@
         "date": "2026-11-11",
         "doi": "10.5281/zenodo.24145086",
         "version": "v1",
-        "note": "Correction to Part II. In hypothesis (L), assume the coupling law has full support on the real line. Unbounded support alone allows gaps."
+        "note": "Correction to Part II. In hypothesis (L), assume the coupling law has full support on the real line. Unbounded support alone allows gaps.",
+        "editions": [
+          {
+            "label": "alphaXiv",
+            "url": "https://www.alphaxiv.org/abs/2611.periodic-antiperiodic-domain-walls-spin-glass"
+          }
+        ]
       },
       {
         "id": "zenodo-24145215",
@@ -390,7 +534,13 @@
         "date": "2026-11-11",
         "doi": "10.5281/zenodo.24145215",
         "pdf": "/files/papers/24145215.pdf",
-        "version": "v1"
+        "version": "v1",
+        "editions": [
+          {
+            "label": "alphaXiv",
+            "url": "https://www.alphaxiv.org/abs/2611.edwards-anderson-strips-cylinders"
+          }
+        ]
       },
       {
         "id": "zenodo-24059074",
@@ -398,13 +548,33 @@
         "date": "2026-11-08",
         "doi": "10.5281/zenodo.24059074",
         "pdf": "/files/papers/24059074.pdf",
-        "version": "v1"
+        "version": "v1",
+        "editions": [
+          {
+            "label": "alphaXiv",
+            "url": "https://www.alphaxiv.org/abs/2611.edwards-anderson-square-lattice-order"
+          }
+        ]
       },
       {
         "id": "arxiv-2609-22301",
         "title": "Towards the spin-glass transition in finite dimensions via blue percolation",
         "date": "2026-09-30",
-        "arxiv": "2609.22301v2"
+        "arxiv": "2609.22301v2",
+        "editions": [
+          {
+            "label": "ResearchGate",
+            "url": "https://www.researchgate.net/publication/414561667"
+          },
+          {
+            "label": "alphaXiv",
+            "url": "https://www.alphaxiv.org/abs/2609.22301"
+          },
+          {
+            "label": "arXiv v1",
+            "url": "https://arxiv.org/abs/2609.22301v1"
+          }
+        ]
       }
     ]
   },
@@ -482,7 +652,13 @@
         "date": "2026-12-10",
         "doi": "10.5281/zenodo.25042583",
         "pdf": "/files/papers/25042583.pdf",
-        "version": "v2"
+        "version": "v2",
+        "editions": [
+          {
+            "label": "Zenodo v1",
+            "url": "https://doi.org/10.5281/zenodo.25041248"
+          }
+        ]
       },
       {
         "id": "zenodo-25026525",
@@ -506,7 +682,17 @@
         "date": "2026-12-09",
         "doi": "10.5281/zenodo.25026694",
         "pdf": "/files/papers/25026694.pdf",
-        "version": "v3"
+        "version": "v3",
+        "editions": [
+          {
+            "label": "Zenodo v2",
+            "url": "https://doi.org/10.5281/zenodo.25026520"
+          },
+          {
+            "label": "Zenodo v1",
+            "url": "https://doi.org/10.5281/zenodo.25026168"
+          }
+        ]
       },
       {
         "id": "zenodo-25025207",
@@ -514,7 +700,17 @@
         "date": "2026-12-09",
         "doi": "10.5281/zenodo.25025207",
         "pdf": "/files/papers/25025207.pdf",
-        "version": "v3"
+        "version": "v3",
+        "editions": [
+          {
+            "label": "Zenodo v2",
+            "url": "https://doi.org/10.5281/zenodo.25023339"
+          },
+          {
+            "label": "Zenodo v1",
+            "url": "https://doi.org/10.5281/zenodo.25017075"
+          }
+        ]
       },
       {
         "id": "zenodo-24994929",
@@ -530,7 +726,13 @@
         "date": "2026-12-03",
         "doi": "10.5281/zenodo.24791606",
         "pdf": "/files/papers/24791606.pdf",
-        "version": "v2"
+        "version": "v2",
+        "editions": [
+          {
+            "label": "Zenodo v1",
+            "url": "https://doi.org/10.5281/zenodo.24520175"
+          }
+        ]
       },
       {
         "id": "zenodo-24412009",
@@ -552,7 +754,25 @@
         "id": "arxiv-2610-06480",
         "title": "Upper deviations of the Sherrington-Kirkpatrick free energy: the fifth-order law and the onset of constrained Parisi measures",
         "date": "2026-11-11",
-        "arxiv": "2610.06480v3"
+        "arxiv": "2610.06480v3",
+        "editions": [
+          {
+            "label": "ResearchGate",
+            "url": "https://www.researchgate.net/publication/415269802"
+          },
+          {
+            "label": "alphaXiv",
+            "url": "https://www.alphaxiv.org/abs/2610.06480"
+          },
+          {
+            "label": "arXiv v2",
+            "url": "https://arxiv.org/abs/2610.06480v2"
+          },
+          {
+            "label": "arXiv v1",
+            "url": "https://arxiv.org/abs/2610.06480v1"
+          }
+        ]
       },
       {
         "id": "zenodo-24101645",
@@ -560,7 +780,13 @@
         "date": "2026-11-10",
         "doi": "10.5281/zenodo.24101645",
         "pdf": "/files/papers/24101645.pdf",
-        "version": "v1"
+        "version": "v1",
+        "editions": [
+          {
+            "label": "alphaXiv",
+            "url": "https://www.alphaxiv.org/abs/2611.vector-spin-glasses-exponential-decay"
+          }
+        ]
       },
       {
         "id": "zenodo-24122360",
@@ -568,7 +794,21 @@
         "date": "2026-11-10",
         "doi": "10.5281/zenodo.24122360",
         "pdf": "/files/papers/24122360.pdf",
-        "version": "v2"
+        "version": "v2",
+        "editions": [
+          {
+            "label": "ResearchGate",
+            "url": "https://www.researchgate.net/publication/418074429"
+          },
+          {
+            "label": "alphaXiv",
+            "url": "https://www.alphaxiv.org/abs/2611.full-replica-symmetry-breaking-spin-glass"
+          },
+          {
+            "label": "Earlier Zenodo record",
+            "url": "https://doi.org/10.5281/zenodo.24022895"
+          }
+        ]
       },
       {
         "id": "zenodo-24049738",
@@ -576,7 +816,13 @@
         "date": "2026-11-07",
         "doi": "10.5281/zenodo.24049738",
         "pdf": "/files/papers/24049738.pdf",
-        "version": "v1"
+        "version": "v1",
+        "editions": [
+          {
+            "label": "alphaXiv",
+            "url": "https://www.alphaxiv.org/abs/2611.frustration-cancellation-diluted-spin-glasses"
+          }
+        ]
       },
       {
         "id": "zenodo-24042628",
@@ -584,31 +830,85 @@
         "date": "2026-11-07",
         "doi": "10.5281/zenodo.24042628",
         "pdf": "/files/papers/24042628.pdf",
-        "version": "v1"
+        "version": "v1",
+        "editions": [
+          {
+            "label": "alphaXiv",
+            "url": "https://www.alphaxiv.org/abs/2611.planted-spin-glasses-cubic-lattice"
+          },
+          {
+            "label": "Earlier Zenodo record",
+            "url": "https://doi.org/10.5281/zenodo.24030325"
+          }
+        ]
       },
       {
         "id": "arxiv-2610-06490",
         "title": "TAP states at upper deviations of the free energy: existence, localization and marginal stability in Ising spin glasses",
         "date": "2026-10-07",
-        "arxiv": "2610.06490v2"
+        "arxiv": "2610.06490v2",
+        "editions": [
+          {
+            "label": "ResearchGate",
+            "url": "https://www.researchgate.net/publication/415269919"
+          },
+          {
+            "label": "alphaXiv",
+            "url": "https://www.alphaxiv.org/abs/2610.06490"
+          },
+          {
+            "label": "arXiv v1",
+            "url": "https://arxiv.org/abs/2610.06490v1"
+          }
+        ]
       },
       {
         "id": "arxiv-2609-37479",
         "title": "Vertical and reentrant ferromagnetic boundaries below the Nishimori point",
         "date": "2026-09-28",
-        "arxiv": "2609.37479v1"
+        "arxiv": "2609.37479v1",
+        "editions": [
+          {
+            "label": "ResearchGate",
+            "url": "https://www.researchgate.net/publication/415030678"
+          },
+          {
+            "label": "alphaXiv",
+            "url": "https://www.alphaxiv.org/abs/2609.37479"
+          }
+        ]
       },
       {
         "id": "arxiv-2609-38220",
         "title": "Positive-temperature spin-glass order on the three-dimensional Migdal-Kadanoff lattice",
         "date": "2026-09-27",
-        "arxiv": "2609.38220v1"
+        "arxiv": "2609.38220v1",
+        "editions": [
+          {
+            "label": "ResearchGate",
+            "url": "https://www.researchgate.net/publication/415151905"
+          },
+          {
+            "label": "alphaXiv",
+            "url": "https://www.alphaxiv.org/abs/2609.38220"
+          }
+        ]
       },
       {
         "id": "arxiv-2609-14273",
         "title": "Disorder transfer for the critical SK overlap law",
         "date": "2026-09-13",
-        "arxiv": "2609.14273v1"
+        "arxiv": "2609.14273v1",
+        "editions": [
+          {
+            "label": "ResearchGate",
+            "url": "https://www.researchgate.net/publication/414316758"
+          },
+          {
+            "label": "alphaXiv",
+            "url": "https://www.alphaxiv.org/abs/2609.14273"
+          }
+        ]
       }
     ]
   },
@@ -654,7 +954,13 @@
         "date": "2026-12-09",
         "doi": "10.5281/zenodo.25026618",
         "pdf": "/files/papers/25026618.pdf",
-        "version": "v2"
+        "version": "v2",
+        "editions": [
+          {
+            "label": "Zenodo v1",
+            "url": "https://doi.org/10.5281/zenodo.25026032"
+          }
+        ]
       },
       {
         "id": "zenodo-24267203",
@@ -663,7 +969,17 @@
         "doi": "10.5281/zenodo.24267203",
         "pdf": "/files/papers/24267203.pdf",
         "version": "v1",
-        "arxiv": "2612.12311v1"
+        "arxiv": "2612.12311v1",
+        "editions": [
+          {
+            "label": "ResearchGate",
+            "url": "https://www.researchgate.net/publication/417977524"
+          },
+          {
+            "label": "alphaXiv",
+            "url": "https://www.alphaxiv.org/abs/2612.12311"
+          }
+        ]
       },
       {
         "id": "zenodo-24371555",
@@ -671,7 +987,13 @@
         "date": "2026-11-19",
         "doi": "10.5281/zenodo.24371555",
         "pdf": "/files/papers/24371555.pdf",
-        "version": "v1"
+        "version": "v1",
+        "editions": [
+          {
+            "label": "alphaXiv",
+            "url": "https://www.alphaxiv.org/abs/2611.blume-capel-critical-curve"
+          }
+        ]
       },
       {
         "id": "zenodo-24287291",
@@ -679,7 +1001,17 @@
         "date": "2026-11-16",
         "doi": "10.5281/zenodo.24287291",
         "pdf": "/files/papers/24287291.pdf",
-        "version": "v1"
+        "version": "v1",
+        "editions": [
+          {
+            "label": "ResearchGate",
+            "url": "https://www.researchgate.net/publication/418069607"
+          },
+          {
+            "label": "alphaXiv",
+            "url": "https://www.alphaxiv.org/abs/2611.antiferroelectric-six-vertex-zero-slope"
+          }
+        ]
       },
       {
         "id": "zenodo-24201897",
@@ -688,7 +1020,24 @@
         "doi": "10.5281/zenodo.24201897",
         "pdf": "/files/papers/24201897.pdf",
         "version": "v2",
-        "previous": "10.5281/zenodo.24117032"
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2611.00291v1"
+          },
+          {
+            "label": "ResearchGate",
+            "url": "https://www.researchgate.net/publication/417932930"
+          },
+          {
+            "label": "alphaXiv",
+            "url": "https://www.alphaxiv.org/abs/2611.six-vertex-zero-slope-uniqueness"
+          },
+          {
+            "label": "Zenodo v1",
+            "url": "https://doi.org/10.5281/zenodo.24117032"
+          }
+        ]
       },
       {
         "id": "zenodo-24194980",
@@ -696,13 +1045,37 @@
         "date": "2026-11-13",
         "doi": "10.5281/zenodo.24194980",
         "pdf": "/files/papers/24194980.pdf",
-        "version": "v1"
+        "version": "v1",
+        "editions": [
+          {
+            "label": "ResearchGate",
+            "url": "https://www.researchgate.net/publication/417932404"
+          },
+          {
+            "label": "alphaXiv",
+            "url": "https://www.alphaxiv.org/abs/2611.six-vertex-phases-interior-slopes"
+          }
+        ]
       },
       {
         "id": "arxiv-2611-01532",
         "title": "The massive phase of the two-dimensional Heisenberg model is stable under small anisotropy",
         "date": "2026-11-11",
-        "arxiv": "2611.01532v2"
+        "arxiv": "2611.01532v2",
+        "editions": [
+          {
+            "label": "ResearchGate",
+            "url": "https://www.researchgate.net/publication/417412030"
+          },
+          {
+            "label": "alphaXiv",
+            "url": "https://www.alphaxiv.org/abs/2611.01532"
+          },
+          {
+            "label": "arXiv v1",
+            "url": "https://arxiv.org/abs/2611.01532v1"
+          }
+        ]
       },
       {
         "id": "zenodo-24122262",
@@ -710,7 +1083,17 @@
         "date": "2026-11-10",
         "doi": "10.5281/zenodo.24122262",
         "pdf": "/files/papers/24122262.pdf",
-        "version": "v1"
+        "version": "v1",
+        "editions": [
+          {
+            "label": "ResearchGate",
+            "url": "https://www.researchgate.net/publication/418074343"
+          },
+          {
+            "label": "alphaXiv",
+            "url": "https://www.alphaxiv.org/abs/2611.lattice-gauge-log-sobolev-inequality"
+          }
+        ]
       },
       {
         "id": "zenodo-24062185",
@@ -719,25 +1102,61 @@
         "doi": "10.5281/zenodo.24062185",
         "version": "v1",
         "pdf": "/files/pei-2026-gluing-green-functions.pdf",
-        "post": "/post/gluing-green-functions/"
+        "post": "/post/gluing-green-functions/",
+        "editions": [
+          {
+            "label": "alphaXiv",
+            "url": "https://www.alphaxiv.org/abs/2611.joint-gluing-green-functions"
+          }
+        ]
       },
       {
         "id": "arxiv-2609-30330",
         "title": "Macroscopic freezing of a vector Gaussian free field conditioned to avoid a ball",
         "date": "2026-09-24",
-        "arxiv": "2609.30330v1"
+        "arxiv": "2609.30330v1",
+        "editions": [
+          {
+            "label": "ResearchGate",
+            "url": "https://www.researchgate.net/publication/414866785"
+          },
+          {
+            "label": "alphaXiv",
+            "url": "https://www.alphaxiv.org/abs/2609.30330"
+          }
+        ]
       },
       {
         "id": "arxiv-2609-20866",
         "title": "Critical and near-critical influence bounds for ferromagnetic Ising models",
         "date": "2026-09-15",
-        "arxiv": "2609.20866v1"
+        "arxiv": "2609.20866v1",
+        "editions": [
+          {
+            "label": "ResearchGate",
+            "url": "https://www.researchgate.net/publication/414521977"
+          },
+          {
+            "label": "alphaXiv",
+            "url": "https://www.alphaxiv.org/abs/2609.20866"
+          }
+        ]
       },
       {
         "id": "arxiv-2609-14201",
         "title": "Correlation comparisons and critical curves for disordered XY models",
         "date": "2026-09-13",
-        "arxiv": "2609.14201v1"
+        "arxiv": "2609.14201v1",
+        "editions": [
+          {
+            "label": "ResearchGate",
+            "url": "https://www.researchgate.net/publication/414317818"
+          },
+          {
+            "label": "alphaXiv",
+            "url": "https://www.alphaxiv.org/abs/2609.14201"
+          }
+        ]
       }
     ]
   },
@@ -751,7 +1170,17 @@
         "date": "2026-12-16",
         "arxiv": "2611.01490v1",
         "pdf": "/files/pei-2026-long-range-percolation.pdf",
-        "revised": true
+        "revised": true,
+        "editions": [
+          {
+            "label": "ResearchGate",
+            "url": "https://www.researchgate.net/publication/417413303"
+          },
+          {
+            "label": "alphaXiv",
+            "url": "https://www.alphaxiv.org/abs/2611.01490"
+          }
+        ]
       },
       {
         "id": "percolation-stress",
@@ -782,7 +1211,13 @@
         "date": "2026-12-09",
         "doi": "10.5281/zenodo.25008979",
         "pdf": "/files/papers/25008979.pdf",
-        "version": "v2"
+        "version": "v2",
+        "editions": [
+          {
+            "label": "Zenodo v1",
+            "url": "https://doi.org/10.5281/zenodo.25004654"
+          }
+        ]
       },
       {
         "id": "zenodo-25003968",
@@ -814,7 +1249,21 @@
         "date": "2026-12-03",
         "doi": "10.5281/zenodo.24791513",
         "pdf": "/files/papers/24791513.pdf",
-        "version": "v2"
+        "version": "v2",
+        "editions": [
+          {
+            "label": "ResearchGate",
+            "url": "https://www.researchgate.net/publication/417932929"
+          },
+          {
+            "label": "alphaXiv",
+            "url": "https://www.alphaxiv.org/abs/2611.critical-site-percolation-quasi-transitive-graphs"
+          },
+          {
+            "label": "Earlier Zenodo record",
+            "url": "https://doi.org/10.5281/zenodo.24023189"
+          }
+        ]
       },
       {
         "id": "zenodo-24792388",
@@ -830,7 +1279,13 @@
         "date": "2026-11-17",
         "doi": "10.5281/zenodo.24330775",
         "pdf": "/files/papers/24330775.pdf",
-        "version": "v1"
+        "version": "v1",
+        "editions": [
+          {
+            "label": "alphaXiv",
+            "url": "https://www.alphaxiv.org/abs/2611.critical-long-range-percolation-logarithmic-interactions"
+          }
+        ]
       },
       {
         "id": "zenodo-24263988",
@@ -838,7 +1293,17 @@
         "date": "2026-11-15",
         "doi": "10.5281/zenodo.24263988",
         "pdf": "/files/papers/24263988.pdf",
-        "version": "v1"
+        "version": "v1",
+        "editions": [
+          {
+            "label": "ResearchGate",
+            "url": "https://www.researchgate.net/publication/418130228"
+          },
+          {
+            "label": "alphaXiv",
+            "url": "https://www.alphaxiv.org/abs/2611.critical-one-arm-bernoulli-percolation"
+          }
+        ]
       },
       {
         "id": "zenodo-24263990",
@@ -846,7 +1311,17 @@
         "date": "2026-11-15",
         "doi": "10.5281/zenodo.24263990",
         "pdf": "/files/papers/24263990.pdf",
-        "version": "v1"
+        "version": "v1",
+        "editions": [
+          {
+            "label": "ResearchGate",
+            "url": "https://www.researchgate.net/publication/417932928"
+          },
+          {
+            "label": "alphaXiv",
+            "url": "https://www.alphaxiv.org/abs/2611.poisson-boolean-critical-percolation"
+          }
+        ]
       },
       {
         "id": "zenodo-24122177",
@@ -854,7 +1329,17 @@
         "date": "2026-11-10",
         "doi": "10.5281/zenodo.24122177",
         "pdf": "/files/papers/24122177.pdf",
-        "version": "v2"
+        "version": "v2",
+        "editions": [
+          {
+            "label": "alphaXiv",
+            "url": "https://www.alphaxiv.org/abs/2611.trails-loop-transitive-graphs"
+          },
+          {
+            "label": "Zenodo v1",
+            "url": "https://doi.org/10.5281/zenodo.24100902"
+          }
+        ]
       },
       {
         "id": "zenodo-24047743",
@@ -862,14 +1347,38 @@
         "date": "2026-11-07",
         "doi": "10.5281/zenodo.24047743",
         "pdf": "/files/papers/24047743.pdf",
-        "version": "v1"
+        "version": "v1",
+        "editions": [
+          {
+            "label": "alphaXiv",
+            "url": "https://www.alphaxiv.org/abs/2611.effective-conductance-arboreal-gas"
+          }
+        ]
       },
       {
         "id": "zenodo-24023210",
         "title": "Nonuniqueness of site percolation on nonamenable quasi-transitive graphs",
         "date": "2026-11-06",
         "doi": "10.5281/zenodo.24023210",
-        "pdf": "/files/papers/24023210.pdf"
+        "pdf": "/files/papers/24023210.pdf",
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2611.00251v1"
+          },
+          {
+            "label": "ResearchGate",
+            "url": "https://www.researchgate.net/publication/418189473"
+          },
+          {
+            "label": "alphaXiv",
+            "url": "https://www.alphaxiv.org/abs/2611.site-percolation-nonamenable-graphs"
+          },
+          {
+            "label": "XSci",
+            "url": "https://doi.org/10.66977/xsci.2611.003o"
+          }
+        ]
       }
     ]
   },
@@ -884,7 +1393,13 @@
         "doi": "10.5281/zenodo.24042558",
         "version": "v1",
         "pdf": "/files/pei-2026-greens-function-windings.pdf",
-        "revised": true
+        "revised": true,
+        "editions": [
+          {
+            "label": "alphaXiv",
+            "url": "https://www.alphaxiv.org/abs/2611.greens-function-windings-interacting-fermion-chains"
+          }
+        ]
       },
       {
         "id": "zenodo-25218429",
@@ -916,7 +1431,13 @@
         "date": "2026-12-10",
         "doi": "10.5281/zenodo.25041834",
         "pdf": "/files/papers/25041834.pdf",
-        "version": "v2"
+        "version": "v2",
+        "editions": [
+          {
+            "label": "Zenodo v1",
+            "url": "https://doi.org/10.5281/zenodo.25026623"
+          }
+        ]
       },
       {
         "id": "zenodo-25007732",
@@ -932,7 +1453,13 @@
         "date": "2026-12-09",
         "doi": "10.5281/zenodo.24994085",
         "pdf": "/files/papers/24994085.pdf",
-        "version": "v2"
+        "version": "v2",
+        "editions": [
+          {
+            "label": "Zenodo v1",
+            "url": "https://doi.org/10.5281/zenodo.24396899"
+          }
+        ]
       },
       {
         "id": "zenodo-25020381",
@@ -948,7 +1475,17 @@
         "date": "2026-12-09",
         "doi": "10.5281/zenodo.25015396",
         "pdf": "/files/papers/25015396.pdf",
-        "version": "v3"
+        "version": "v3",
+        "editions": [
+          {
+            "label": "Zenodo v2",
+            "url": "https://doi.org/10.5281/zenodo.25013541"
+          },
+          {
+            "label": "Zenodo v1",
+            "url": "https://doi.org/10.5281/zenodo.25012687"
+          }
+        ]
       },
       {
         "id": "zenodo-24489254",
@@ -964,7 +1501,13 @@
         "date": "2026-11-20",
         "doi": "10.5281/zenodo.24395788",
         "pdf": "/files/papers/24395788.pdf",
-        "version": "v1"
+        "version": "v1",
+        "editions": [
+          {
+            "label": "ResearchGate",
+            "url": "https://www.researchgate.net/publication/418213823"
+          }
+        ]
       },
       {
         "id": "zenodo-24396182",
@@ -980,7 +1523,13 @@
         "date": "2026-11-20",
         "doi": "10.5281/zenodo.24395622",
         "pdf": "/files/papers/24395622.pdf",
-        "version": "v1"
+        "version": "v1",
+        "editions": [
+          {
+            "label": "ResearchGate",
+            "url": "https://www.researchgate.net/publication/418211655"
+          }
+        ]
       },
       {
         "id": "zenodo-24358966",
@@ -988,7 +1537,21 @@
         "date": "2026-11-18",
         "doi": "10.5281/zenodo.24358966",
         "pdf": "/files/papers/24358966.pdf",
-        "version": "v2"
+        "version": "v2",
+        "editions": [
+          {
+            "label": "ResearchGate",
+            "url": "https://www.researchgate.net/publication/418129938"
+          },
+          {
+            "label": "alphaXiv",
+            "url": "https://www.alphaxiv.org/abs/2611.maximum-likelihood-minimum-weight-decoding"
+          },
+          {
+            "label": "Zenodo v1",
+            "url": "https://doi.org/10.5281/zenodo.24302027"
+          }
+        ]
       },
       {
         "id": "zenodo-24358214",
@@ -996,7 +1559,13 @@
         "date": "2026-11-18",
         "doi": "10.5281/zenodo.24358214",
         "pdf": "/files/papers/24358214.pdf",
-        "version": "v1"
+        "version": "v1",
+        "editions": [
+          {
+            "label": "alphaXiv",
+            "url": "https://www.alphaxiv.org/abs/2611.particle-marginals-hall-conductance"
+          }
+        ]
       },
       {
         "id": "zenodo-24103305",
@@ -1004,7 +1573,13 @@
         "date": "2026-11-10",
         "doi": "10.5281/zenodo.24103305",
         "pdf": "/files/papers/24103305.pdf",
-        "version": "v1"
+        "version": "v1",
+        "editions": [
+          {
+            "label": "alphaXiv",
+            "url": "https://www.alphaxiv.org/abs/2611.gapped-density-matrix-topological-phase"
+          }
+        ]
       },
       {
         "id": "zenodo-24103916",
@@ -1019,7 +1594,13 @@
         "title": "Exponential T-count hardness and stabilizer rank from syndrome decoding",
         "date": "2026-11-06",
         "doi": "10.5281/zenodo.24023348",
-        "pdf": "/files/papers/24023348.pdf"
+        "pdf": "/files/papers/24023348.pdf",
+        "editions": [
+          {
+            "label": "alphaXiv",
+            "url": "https://www.alphaxiv.org/abs/2611.t-count-hardness-syndrome-decoding"
+          }
+        ]
       }
     ]
   },
@@ -1035,7 +1616,13 @@
         "version": "v1",
         "formerTitle": "Inductive bias, not physics: what neural renormalization-group and machine-learned holographic maps can and cannot identify",
         "pdf": "/files/pei-2026-what-the-objective-identifies.pdf",
-        "revised": true
+        "revised": true,
+        "editions": [
+          {
+            "label": "alphaXiv",
+            "url": "https://www.alphaxiv.org/abs/2611.neural-renormalization-group-identifiability"
+          }
+        ]
       },
       {
         "id": "zenodo-24815236",
@@ -1074,14 +1661,34 @@
         "date": "2026-11-18",
         "doi": "10.5281/zenodo.24359019",
         "pdf": "/files/papers/24359019.pdf",
-        "version": "v1"
+        "version": "v1",
+        "editions": [
+          {
+            "label": "alphaXiv",
+            "url": "https://www.alphaxiv.org/abs/2611.planted-3sat-posterior-critical-window"
+          }
+        ]
       },
       {
         "id": "zenodo-24201885",
         "title": "Kernel, Transport, Support: A Unified Prescription for Attention, State-Space and Delta-Rule Sequence Mixers",
         "date": "2026-11-13",
         "doi": "10.5281/zenodo.24201885",
-        "version": "v2"
+        "version": "v2",
+        "editions": [
+          {
+            "label": "ResearchGate",
+            "url": "https://www.researchgate.net/publication/418213828"
+          },
+          {
+            "label": "alphaXiv",
+            "url": "https://www.alphaxiv.org/abs/2611.sequence-mixers-kernel-transport-support"
+          },
+          {
+            "label": "Zenodo v1",
+            "url": "https://doi.org/10.5281/zenodo.24191079"
+          }
+        ]
       },
       {
         "id": "zenodo-24122330",
@@ -1089,20 +1696,42 @@
         "date": "2026-11-10",
         "doi": "10.5281/zenodo.24122330",
         "pdf": "/files/papers/24122330.pdf",
-        "version": "v1"
+        "version": "v1",
+        "editions": [
+          {
+            "label": "ResearchGate",
+            "url": "https://www.researchgate.net/publication/418503442"
+          },
+          {
+            "label": "alphaXiv",
+            "url": "https://www.alphaxiv.org/abs/2611.random-ksat-exact-interpolation-bounds"
+          }
+        ]
       },
       {
         "id": "zenodo-24023169",
         "title": "Log-concavity and Kesten–Stigum tightness for planted 3-SAT broadcasts",
         "date": "2026-11-06",
         "doi": "10.5281/zenodo.24023169",
-        "pdf": "/files/papers/24023169.pdf"
+        "pdf": "/files/papers/24023169.pdf",
+        "editions": [
+          {
+            "label": "alphaXiv",
+            "url": "https://www.alphaxiv.org/abs/2611.log-concavity-kesten-stigum-planted-3sat"
+          }
+        ]
       },
       {
         "id": "zenodo-24023137",
         "title": "Low-degree hardness of recovery below the Kesten–Stigum threshold in planted 3-SAT",
         "date": "2026-11-06",
-        "doi": "10.5281/zenodo.24023137"
+        "doi": "10.5281/zenodo.24023137",
+        "editions": [
+          {
+            "label": "alphaXiv",
+            "url": "https://www.alphaxiv.org/abs/2611.low-degree-hardness-planted-3sat-recovery"
+          }
+        ]
       }
     ]
   },
@@ -1124,7 +1753,13 @@
         "date": "2026-12-12",
         "doi": "10.5281/zenodo.25118517",
         "pdf": "/files/papers/25118517.pdf",
-        "version": "v2"
+        "version": "v2",
+        "editions": [
+          {
+            "label": "Zenodo v1",
+            "url": "https://doi.org/10.5281/zenodo.25114549"
+          }
+        ]
       },
       {
         "id": "zenodo-24815367",
@@ -1148,7 +1783,13 @@
         "date": "2026-12-02",
         "doi": "10.5281/zenodo.24769069",
         "pdf": "/files/papers/24769069.pdf",
-        "version": "v2"
+        "version": "v2",
+        "editions": [
+          {
+            "label": "Zenodo v1",
+            "url": "https://doi.org/10.5281/zenodo.24704687"
+          }
+        ]
       },
       {
         "id": "zenodo-24771414",
@@ -1161,7 +1802,13 @@
         "related": {
           "id": "zenodo-24767732",
           "label": "Two rows"
-        }
+        },
+        "editions": [
+          {
+            "label": "Zenodo v1",
+            "url": "https://doi.org/10.5281/zenodo.24710591"
+          }
+        ]
       },
       {
         "id": "zenodo-24767732",
@@ -1266,7 +1913,13 @@
         "doi": "10.5281/zenodo.24707497",
         "version": "v1",
         "pdf": "/files/pei-2026-erh-free-module-worst-to-average.pdf",
-        "post": "/post/erh-free-module-lattices/"
+        "post": "/post/erh-free-module-lattices/",
+        "editions": [
+          {
+            "label": "alphaXiv",
+            "url": "https://www.alphaxiv.org/abs/2612.ideal-module-lattices-erh-free-reductions"
+          }
+        ]
       }
     ]
   },
@@ -1296,7 +1949,25 @@
         "date": "2026-12-10",
         "doi": "10.5281/zenodo.25042295",
         "pdf": "/files/papers/25042295.pdf",
-        "version": "v5"
+        "version": "v5",
+        "editions": [
+          {
+            "label": "Zenodo v4",
+            "url": "https://doi.org/10.5281/zenodo.25041728"
+          },
+          {
+            "label": "Zenodo v3",
+            "url": "https://doi.org/10.5281/zenodo.25026783"
+          },
+          {
+            "label": "Zenodo v2",
+            "url": "https://doi.org/10.5281/zenodo.25026466"
+          },
+          {
+            "label": "Zenodo v1",
+            "url": "https://doi.org/10.5281/zenodo.25025546"
+          }
+        ]
       },
       {
         "id": "zenodo-25042327",
@@ -1304,7 +1975,17 @@
         "date": "2026-12-10",
         "doi": "10.5281/zenodo.25042327",
         "pdf": "/files/papers/25042327.pdf",
-        "version": "v3"
+        "version": "v3",
+        "editions": [
+          {
+            "label": "Zenodo v2",
+            "url": "https://doi.org/10.5281/zenodo.25041835"
+          },
+          {
+            "label": "Zenodo v1",
+            "url": "https://doi.org/10.5281/zenodo.25027821"
+          }
+        ]
       },
       {
         "id": "zenodo-25007886",
@@ -1320,7 +2001,21 @@
         "date": "2026-12-09",
         "doi": "10.5281/zenodo.25026027",
         "pdf": "/files/papers/25026027.pdf",
-        "version": "v4"
+        "version": "v4",
+        "editions": [
+          {
+            "label": "Zenodo v3",
+            "url": "https://doi.org/10.5281/zenodo.25025632"
+          },
+          {
+            "label": "Zenodo v2",
+            "url": "https://doi.org/10.5281/zenodo.25018393"
+          },
+          {
+            "label": "Zenodo v1",
+            "url": "https://doi.org/10.5281/zenodo.24995348"
+          }
+        ]
       },
       {
         "id": "zenodo-24474484",
@@ -1328,7 +2023,21 @@
         "date": "2026-11-23",
         "doi": "10.5281/zenodo.24474484",
         "pdf": "/files/papers/24474484.pdf",
-        "version": "v2"
+        "version": "v2",
+        "editions": [
+          {
+            "label": "ResearchGate",
+            "url": "https://www.researchgate.net/publication/418241794"
+          },
+          {
+            "label": "alphaXiv",
+            "url": "https://www.alphaxiv.org/abs/2611.trace-class-biorthogonals-spectral-nuclearity"
+          },
+          {
+            "label": "Zenodo v1",
+            "url": "https://doi.org/10.5281/zenodo.24409812"
+          }
+        ]
       },
       {
         "id": "zenodo-24406135",
@@ -1337,7 +2046,17 @@
         "doi": "10.5281/zenodo.24406135",
         "version": "v2",
         "pdf": "/files/pei-2026-claimed-lean-proof-rh-roadmap.pdf",
-        "post": "/post/riemann-hypothesis-lean-roadmap/"
+        "post": "/post/riemann-hypothesis-lean-roadmap/",
+        "editions": [
+          {
+            "label": "alphaXiv",
+            "url": "https://www.alphaxiv.org/abs/2611.lean-proof-riemann-hypothesis-roadmap"
+          },
+          {
+            "label": "Zenodo v1",
+            "url": "https://doi.org/10.5281/zenodo.24405361"
+          }
+        ]
       },
       {
         "id": "arxiv-2609-28503",
@@ -1345,7 +2064,17 @@
         "date": "2026-11-03",
         "arxiv": "2609.28503v1",
         "pdf": "/files/pei-2026-periodic-riesz-gases.pdf",
-        "revised": true
+        "revised": true,
+        "editions": [
+          {
+            "label": "ResearchGate",
+            "url": "https://www.researchgate.net/publication/414738031"
+          },
+          {
+            "label": "alphaXiv",
+            "url": "https://www.alphaxiv.org/abs/2609.28503"
+          }
+        ]
       }
     ]
   }
