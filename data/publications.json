@@ -1165,6 +1165,12 @@
     "name": "Percolation & random graphs",
     "papers": [
       {
+        "id": "weighted-wheel-forests",
+        "title": "Strict negative correlation for random forests on weighted wheels",
+        "date": "2026-12-16",
+        "pdf": "/files/pei-2026-weighted-wheel-forests.pdf"
+      },
+      {
         "id": "arxiv-2611-01490",
         "title": "No infinite cluster at criticality for long-range percolation with fast-decaying interactions",
         "date": "2026-12-16",
@@ -1386,6 +1392,16 @@
     "id": "quantum",
     "name": "Quantum physics & information",
     "papers": [
+      {
+        "id": "css-ising-pathwidth",
+        "title": "Exact CSS decoding and Ising marginal maximization at bounded pathwidth",
+        "date": "2026-12-16",
+        "pdf": "/files/pei-2026-css-ising-pathwidth.pdf",
+        "related": {
+          "id": "zenodo-25134109",
+          "label": "Logical parities"
+        }
+      },
       {
         "id": "zenodo-24042558",
         "title": "Green's-function windings are not phase invariants in interacting fermion chains",

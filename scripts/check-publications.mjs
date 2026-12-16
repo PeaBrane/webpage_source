@@ -13,9 +13,9 @@ const papers = groups.flatMap(g => g.papers);
 const ids = new Set(papers.map(p => p.id));
 const seen = new Map();
 const rows = new Map();
-for (const [, id, body] of html.matchAll(/<li class="?paper"? id="?([\w-]+)"?[^>]*>([\s\S]*?)<\/li>/g)) {
+for (const [, id, terms, body] of html.matchAll(/<li class="?paper"? id="?([\w-]+)"? data-terms="([^"]*)">([\s\S]*?)<\/li>/g)) {
     assert(!rows.has(id), `Duplicate anchor ${id}`);
-    rows.set(id, body);
+    rows.set(id, { body, terms: terms.replaceAll('&amp;', '&') });
 }
 assert.equal(ids.size, papers.length, 'Duplicate paper ID');
 assert.equal(rows.size, papers.length, 'Catalog count differs from build');
@@ -26,7 +26,7 @@ for (const p of papers) {
     const hits = index.filter(i => i.permalink.endsWith('/publications/#' + p.id));
     assert.equal(hits.length, 1, `Search entry count for ${p.id}`);
     assert.equal(hits[0].title, p.title);
-    const links = [...row.matchAll(/\bhref=["']?([^\s"'<>]+)/g)].map(m => m[1].replaceAll('&amp;', '&'));
+    const links = [...row.body.matchAll(/\bhref=["']?([^\s"'<>]+)/g)].map(m => m[1].replaceAll('&amp;', '&'));
     const editions = (p.editions ?? []).map(e => e.url);
     const arxiv = p.arxiv && 'https://arxiv.org/abs/' + p.arxiv;
     const doi = p.doi && 'https://doi.org/' + p.doi;
@@ -36,7 +36,9 @@ for (const p of papers) {
         const u = new URL(url);
         assert(u.protocol === 'https:' && !u.username && !u.password && !u.search, `Check public URL for ${p.id}`);
         assert(links.includes(url), `Missing edition link for ${p.id}: ${url}`);
-        assert(hits[0].content.includes(url === arxiv ? p.arxiv : url === doi ? p.doi : url), `Unindexed edition for ${p.id}`);
+        const term = url === arxiv ? p.arxiv : url === doi ? p.doi : url;
+        assert(row.terms.includes(term), `Edition missing from catalog filter for ${p.id}`);
+        assert(hits[0].content.includes(term), `Edition missing from site search for ${p.id}`);
         assert(!seen.has(url), `Edition repeated on ${seen.get(url)} and ${p.id}`);
         seen.set(url, p.id);
     }
