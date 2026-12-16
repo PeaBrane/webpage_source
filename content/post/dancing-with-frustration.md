@@ -7,7 +7,7 @@ description = "A 257-page review of the Edwards–Anderson model, as of November
 
 I have posted a long review of the Edwards–Anderson spin glass: *Dancing with frustration. Short-range Ising spin glasses: what is proved, what is believed, and where proofs break.* It records where the mathematics of the short-range model stands as of November 2026.
 
-**Read it (257 pages):** [Zenodo, doi:10.5281/zenodo.24061128](https://doi.org/10.5281/zenodo.24061128) · [PDF](/files/pei-2026-dancing-with-frustration.pdf) · certificate programs: [doi:10.5281/zenodo.24061127](https://doi.org/10.5281/zenodo.24061127)
+[PDF with correction sheet](/files/pei-2026-dancing-with-frustration-revised.pdf) · [Original 257-page edition](https://doi.org/10.5281/zenodo.24061129) · [Certificate programs](https://doi.org/10.5281/zenodo.24061127)
 
 <!--more-->
 
@@ -40,7 +40,9 @@ The subtitle names the three threads that run through the review.
 - **What is believed.** These are the competing physical pictures and the numerics that calibrate them, kept visibly separate from the theorems. The pictures are replica symmetry breaking, droplets, trivial–nontrivial and chaotic pairs.
 - **Where proofs break.** *Route warnings* record attractive lines of argument together with the lemma each one would need and the cases in which that lemma fails.
 
-Every statement carries its status: theorem, conjecture, physics prediction, observation (with how it was checked), route warning or open problem. Results of my own programme are marked with their status. Each computer-assisted proof states what its certificate checks. A few results in the blue-percolation chapter come from a revised preprint that is not yet public, and they are marked as such where they appear.
+Each computer-assisted proof states what its certificate checks. The review also distinguishes theorems from conjectures, physical predictions, numerical observations and open problems.
+
+**Correction, December 16, 2026.** Several passages call a revision of reference [214] unpublished. [The revision appeared on September 30](https://arxiv.org/abs/2609.22301v2). Theorem 1.2 and Table 1 give the seventeen certified blue-percolation points in dimensions 7–12. Corollary 5.5 and Appendix E establish finite spin-glass susceptibility and exact balance of the infinite blue sectors at those points. Proposition 6.3 and Corollary 6.4 show how imbalance implies overlap order in the selected periodic ensemble. Whether persistent imbalance occurs remains open.
 
 ## What is inside
 

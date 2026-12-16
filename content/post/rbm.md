@@ -11,11 +11,11 @@ On a [signed graph](https://www.sciencedirect.com/science/article/pii/0166218X82
 <p>
 There is some numerical evidence that the complexity of a bipartite glass (or RBM) may display a double phase-transition as the frustration ratio is increased.</p>
 
-![](/img/post/frus_comp.png) 
+![Training sweeps versus restricted Boltzmann machine size for different frustration indices.](/img/post/frus_comp.png)
 
 <p>
 The frustration ratio may also be used as a proxy (in place of KL-divergence) in monitoring the training progress of the RBM, as it is expected to be more easily estimated.</p>
 
-![](/img/post/frus_cd.png)
+![As training progresses, the frustration index rises while KL divergence falls.](/img/post/frus_cd.png)
 
 [Back to projects](/post)

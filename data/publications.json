@@ -1,0 +1,1352 @@
+[
+  {
+    "id": "fk",
+    "name": "Potts models & random clusters",
+    "papers": [
+      {
+        "id": "fk-ising-pairing",
+        "title": "A positive kernel for four-point FK-Ising connectivities",
+        "date": "2026-12-16",
+        "pdf": "/files/pei-2026-fk-ising-pairing.pdf",
+        "post": "/post/fk-ising-pairing/"
+      },
+      {
+        "id": "zenodo-25277965",
+        "title": "The spin-generated conformal field theory of the critical three-state Potts model",
+        "date": "2026-12-16",
+        "doi": "10.5281/zenodo.25277965",
+        "version": "v1",
+        "pdf": "/files/pei-2026-potts-three-state-cft.pdf",
+        "post": "/post/potts-three-state-cft/",
+        "revised": true
+      },
+      {
+        "id": "zenodo-25278029",
+        "title": "The spin-generated conformal field theory of the critical four-state Potts model",
+        "date": "2026-12-16",
+        "doi": "10.5281/zenodo.25278029",
+        "version": "v1",
+        "pdf": "/files/pei-2026-potts-four-state-cft.pdf",
+        "post": "/post/potts-four-state-cft/",
+        "revised": true
+      },
+      {
+        "id": "fk-operator-products",
+        "title": "Convergent operator products for planar random-cluster connectivities",
+        "date": "2026-12-16",
+        "pdf": "/files/pei-2026-fk-operator-products.pdf",
+        "post": "/post/fk-operator-products/"
+      },
+      {
+        "id": "fk-radial-spectrum",
+        "title": "A discrete radial spectrum for planar random-cluster connectivities",
+        "date": "2026-12-16",
+        "pdf": "/files/pei-2026-fk-radial-spectrum.pdf",
+        "post": "/post/fk-radial-spectrum/"
+      },
+      {
+        "id": "fk-thermal-logarithms",
+        "title": "Thermal degeneracy and logarithmic correlations in the critical random-cluster model",
+        "date": "2026-12-16",
+        "pdf": "/files/pei-2026-fk-thermal-logarithms.pdf",
+        "post": "/post/fk-thermal-logarithms/"
+      },
+      {
+        "id": "fk-cluster-measures",
+        "title": "From point connectivities to cluster measures in the planar random-cluster model",
+        "date": "2026-12-16",
+        "pdf": "/files/pei-2026-fk-cluster-measures.pdf",
+        "post": "/post/fk-cluster-measures/"
+      },
+      {
+        "id": "potts-four-state-logarithms",
+        "title": "Quadratic logarithms in the geometric sector of the four-state Potts model",
+        "date": "2026-12-16",
+        "pdf": "/files/pei-2026-potts-four-state-logarithms.pdf",
+        "post": "/post/potts-four-state-logarithms/"
+      },
+      {
+        "id": "zenodo-25266655",
+        "title": "Four alternating FK arms from convergence of a single chordal interface",
+        "date": "2026-12-15",
+        "doi": "10.5281/zenodo.25266655",
+        "pdf": "/files/papers/25266655.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-25267725",
+        "title": "Free-boundary FK loops in a square from whole-plane convergence",
+        "date": "2026-12-15",
+        "doi": "10.5281/zenodo.25267725",
+        "pdf": "/files/papers/25267725.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-25267518",
+        "title": "Six alternating arms for the critical three-state random-cluster model",
+        "date": "2026-12-15",
+        "doi": "10.5281/zenodo.25267518",
+        "pdf": "/files/papers/25267518.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-25133752",
+        "title": "Alternating FK arms and repeated crossings by a chordal interface",
+        "date": "2026-12-12",
+        "doi": "10.5281/zenodo.25133752",
+        "pdf": "/files/papers/25133752.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-25133746",
+        "title": "Boundary contact of crossing clusters in a critical FK square",
+        "date": "2026-12-12",
+        "doi": "10.5281/zenodo.25133746",
+        "pdf": "/files/papers/25133746.pdf",
+        "version": "v1",
+        "note": "The later square-boundary paper supplies the marked-square input at three states.",
+        "related": {
+          "id": "zenodo-25267725",
+          "label": "Square boundaries"
+        }
+      },
+      {
+        "id": "zenodo-25133735",
+        "title": "Few surrounding loops in the critical planar random-cluster model",
+        "date": "2026-12-12",
+        "doi": "10.5281/zenodo.25133735",
+        "pdf": "/files/papers/25133735.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-25001013",
+        "title": "Convergence of lattice nesting fields to the CLE nesting field: critical percolation and the critical random-cluster model",
+        "date": "2026-12-09",
+        "doi": "10.5281/zenodo.25001013",
+        "pdf": "/files/papers/25001013.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-25013215",
+        "title": "Multi-point connectivity localization for the critical four-state random-cluster model",
+        "date": "2026-12-09",
+        "doi": "10.5281/zenodo.25013215",
+        "pdf": "/files/papers/25013215.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-25023113",
+        "title": "Multi-point spin correlations of the critical four-state random-cluster model on bi-periodic isoradial graphs",
+        "date": "2026-12-09",
+        "doi": "10.5281/zenodo.25023113",
+        "pdf": "/files/papers/25023113.pdf",
+        "version": "v2"
+      },
+      {
+        "id": "zenodo-25022810",
+        "title": "Orbit-normalized two-point connectivity of the critical four-state random-cluster model on bi-periodic isoradial graphs",
+        "date": "2026-12-09",
+        "doi": "10.5281/zenodo.25022810",
+        "pdf": "/files/papers/25022810.pdf",
+        "version": "v2"
+      },
+      {
+        "id": "zenodo-24293388",
+        "title": "Mixing-rate and thermal exponents for planar random-cluster models",
+        "date": "2026-12-08",
+        "doi": "10.5281/zenodo.24293388",
+        "pdf": "/files/papers/24293388.pdf",
+        "version": "v1",
+        "arxiv": "2612.12312v1"
+      },
+      {
+        "id": "zenodo-24840545",
+        "title": "The backbone exponent of planar random-cluster models",
+        "date": "2026-12-04",
+        "doi": "10.5281/zenodo.24840545",
+        "pdf": "/files/papers/24840545.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-24405476",
+        "title": "The bulk alternating six-arm exponent of critical FK-Ising and an interior three-curve estimate for multiple SLE",
+        "date": "2026-11-20",
+        "doi": "10.5281/zenodo.24405476",
+        "pdf": "/files/papers/24405476.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-24358990",
+        "title": "The bulk alternating four-arm exponent of critical FK-Ising",
+        "date": "2026-11-18",
+        "doi": "10.5281/zenodo.24358990",
+        "pdf": "/files/papers/24358990.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-24292816",
+        "title": "Coulomb-gas identities for conformal loop ensembles and lattice three-point nesting",
+        "date": "2026-11-16",
+        "doi": "10.5281/zenodo.24292816",
+        "pdf": "/files/papers/24292816.pdf",
+        "version": "v1",
+        "note": "The neutral-circle identity assumes the stated six-vertex plane-state input."
+      },
+      {
+        "id": "zenodo-24289951",
+        "title": "Spin correlations and the magnetization field of the critical three-state Potts model",
+        "date": "2026-11-16",
+        "doi": "10.5281/zenodo.24289951",
+        "pdf": "/files/papers/24289951.pdf",
+        "version": "v1"
+      }
+    ]
+  },
+  {
+    "id": "ea",
+    "name": "Edwards–Anderson model",
+    "papers": [
+      {
+        "id": "arxiv-2605-17338",
+        "title": "At Most Two Infinite Blue Clusters in the CMR Representation of the Edwards-Anderson Spin Glass",
+        "date": "2026-12-16",
+        "arxiv": "2605.17338v2",
+        "pdf": "/files/pei-2026-at-most-two-infinite-blue-clusters.pdf",
+        "revised": true
+      },
+      {
+        "id": "zenodo-24061129",
+        "title": "Dancing with frustration: short-range Ising spin glasses, what is proved, what is believed, and where proofs break",
+        "date": "2026-12-16",
+        "doi": "10.5281/zenodo.24061129",
+        "version": "v1",
+        "pdf": "/files/pei-2026-dancing-with-frustration-revised.pdf",
+        "post": "/post/dancing-with-frustration/",
+        "revised": true
+      },
+      {
+        "id": "zenodo-25119675",
+        "title": "A sharp variance bound from perimeter control and a finite-size test for spin-glass order",
+        "date": "2026-12-12",
+        "doi": "10.5281/zenodo.25119675",
+        "pdf": "/files/papers/25119675.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-25126003",
+        "title": "A unique stationary law for the couplings and one spin sample in the Edwards-Anderson model",
+        "date": "2026-12-12",
+        "doi": "10.5281/zenodo.25126003",
+        "pdf": "/files/papers/25126003.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-25131342",
+        "title": "Link overlap under vanishing disorder noise in the Edwards-Anderson model",
+        "date": "2026-12-12",
+        "doi": "10.5281/zenodo.25131342",
+        "pdf": "/files/papers/25131342.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-25132334",
+        "title": "Predicting a missing energy level in the planar Edwards-Anderson model",
+        "date": "2026-12-12",
+        "doi": "10.5281/zenodo.25132334",
+        "pdf": "/files/papers/25132334.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-25125134",
+        "title": "Resampling separated bonds and site overlap in the two-dimensional Edwards-Anderson model",
+        "date": "2026-12-12",
+        "doi": "10.5281/zenodo.25125134",
+        "pdf": "/files/papers/25125134.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-25117659",
+        "title": "Signed and unsigned contacts between blue clusters in the two-dimensional Edwards–Anderson model",
+        "date": "2026-12-12",
+        "doi": "10.5281/zenodo.25117659",
+        "pdf": "/files/papers/25117659.pdf",
+        "version": "v2"
+      },
+      {
+        "id": "zenodo-25128239",
+        "title": "Singularity and recovery of Gibbs states in the Edwards-Anderson model",
+        "date": "2026-12-12",
+        "doi": "10.5281/zenodo.25128239",
+        "pdf": "/files/papers/25128239.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-25130236",
+        "title": "Spatial averages in the Edwards-Anderson model with correlated Gaussian disorders",
+        "date": "2026-12-12",
+        "doi": "10.5281/zenodo.25130236",
+        "pdf": "/files/papers/25130236.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-25121535",
+        "title": "Spin-glass order forces a bond response to weak fields in two dimensions",
+        "date": "2026-12-12",
+        "doi": "10.5281/zenodo.25121535",
+        "pdf": "/files/papers/25121535.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-25135590",
+        "title": "Uniform boundary comparison in the planar Gaussian spin glass",
+        "date": "2026-12-12",
+        "doi": "10.5281/zenodo.25135590",
+        "pdf": "/files/papers/25135590.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-25114959",
+        "title": "Bond point-to-set correlations and spin-glass order in two dimensions",
+        "date": "2026-12-11",
+        "doi": "10.5281/zenodo.25114959",
+        "pdf": "/files/papers/25114959.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-25113913",
+        "title": "Link pressure and bond noise in the two-dimensional Edwards–Anderson model",
+        "date": "2026-12-11",
+        "doi": "10.5281/zenodo.25113913",
+        "pdf": "/files/papers/25113913.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-25110852",
+        "title": "Site overlap forces link fluctuations in the two-dimensional Edwards–Anderson model",
+        "date": "2026-12-11",
+        "doi": "10.5281/zenodo.25110852",
+        "pdf": "/files/papers/25110852.pdf",
+        "version": "v2"
+      },
+      {
+        "id": "zenodo-25113102",
+        "title": "Uniform decorrelation on logarithmic-width Ising spin-glass strips",
+        "date": "2026-12-11",
+        "doi": "10.5281/zenodo.25113102",
+        "pdf": "/files/papers/25113102.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-24455534",
+        "title": "Blue-Cluster Density Imbalance Characterizes Overlap Order in the Edwards–Anderson Spin Glass",
+        "date": "2026-11-22",
+        "doi": "10.5281/zenodo.24455534",
+        "pdf": "/files/papers/24455534.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-24177687",
+        "title": "Atoms and critical droplets of zero-temperature Edwards–Anderson metastates",
+        "date": "2026-11-12",
+        "doi": "10.5281/zenodo.24177687",
+        "pdf": "/files/papers/24177687.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-24177270",
+        "title": "Boundary sensitivity of Edwards–Anderson ground states near a parallel face",
+        "date": "2026-11-12",
+        "doi": "10.5281/zenodo.24177270",
+        "pdf": "/files/papers/24177270.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-24178493",
+        "title": "Pseudo-rungs on a single domain wall, and other results on two-dimensional Edwards–Anderson ground states",
+        "date": "2026-11-12",
+        "doi": "10.5281/zenodo.24178493",
+        "pdf": "/files/papers/24178493.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-24145042",
+        "title": "Annulus crossings and partner distances in two-dimensional Edwards–Anderson ground states",
+        "date": "2026-11-11",
+        "doi": "10.5281/zenodo.24145042",
+        "pdf": "/files/papers/24145042.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-24145086",
+        "title": "Some results on periodic–antiperiodic domain walls in Edwards–Anderson ground states",
+        "date": "2026-11-11",
+        "doi": "10.5281/zenodo.24145086",
+        "version": "v1",
+        "note": "Correction to Part II. In hypothesis (L), assume the coupling law has full support on the real line. Unbounded support alone allows gaps."
+      },
+      {
+        "id": "zenodo-24145215",
+        "title": "The zero-temperature Edwards–Anderson model on strips and cylinders",
+        "date": "2026-11-11",
+        "doi": "10.5281/zenodo.24145215",
+        "pdf": "/files/papers/24145215.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-24059074",
+        "title": "A computer-assisted sufficient condition for Edwards–Anderson order in the square-lattice ±J model",
+        "date": "2026-11-08",
+        "doi": "10.5281/zenodo.24059074",
+        "pdf": "/files/papers/24059074.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "arxiv-2609-22301",
+        "title": "Towards the spin-glass transition in finite dimensions via blue percolation",
+        "date": "2026-09-30",
+        "arxiv": "2609.22301v2"
+      }
+    ]
+  },
+  {
+    "id": "glass",
+    "name": "Spin glasses & disorder",
+    "papers": [
+      {
+        "id": "zenodo-25218421",
+        "title": "A local parity criterion for site disorder chaos on hypergraphs",
+        "date": "2026-12-14",
+        "doi": "10.5281/zenodo.25218421",
+        "pdf": "/files/papers/25218421.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-25218425",
+        "title": "Circuits and replica correlations in finite Gaussian Ising systems",
+        "date": "2026-12-14",
+        "doi": "10.5281/zenodo.25218425",
+        "pdf": "/files/papers/25218425.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-25165041",
+        "title": "Exponential decay of squared correlations in Gaussian Ising spin glasses",
+        "date": "2026-12-13",
+        "doi": "10.5281/zenodo.25165041",
+        "pdf": "/files/papers/25165041.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-25124289",
+        "title": "A three-replica bound for predicting overlaps in Gaussian spin glasses",
+        "date": "2026-12-12",
+        "doi": "10.5281/zenodo.25124289",
+        "pdf": "/files/papers/25124289.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-25123490",
+        "title": "Information across two boundaries in a Gaussian spin glass",
+        "date": "2026-12-12",
+        "doi": "10.5281/zenodo.25123490",
+        "pdf": "/files/papers/25123490.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-25120695",
+        "title": "Joint concavity of Gaussian spin glass pressure in the interaction variances",
+        "date": "2026-12-12",
+        "doi": "10.5281/zenodo.25120695",
+        "pdf": "/files/papers/25120695.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-25122516",
+        "title": "Predicting a spin glass from noisy couplings",
+        "date": "2026-12-12",
+        "doi": "10.5281/zenodo.25122516",
+        "pdf": "/files/papers/25122516.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-25113496",
+        "title": "Pole stiffness and bulk spin-glass order on hierarchical diamonds",
+        "date": "2026-12-11",
+        "doi": "10.5281/zenodo.25113496",
+        "pdf": "/files/papers/25113496.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-25042583",
+        "title": "Exponential and extremal Nishimori comparisons for binary Ising disorder",
+        "date": "2026-12-10",
+        "doi": "10.5281/zenodo.25042583",
+        "pdf": "/files/papers/25042583.pdf",
+        "version": "v2"
+      },
+      {
+        "id": "zenodo-25026525",
+        "title": "A stochastic order for Gaussian Ising cut energies across the Nishimori tilt",
+        "date": "2026-12-09",
+        "doi": "10.5281/zenodo.25026525",
+        "pdf": "/files/papers/25026525.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-25026035",
+        "title": "Failure of Nishimori domination for cut energies in the fair ±J Ising model",
+        "date": "2026-12-09",
+        "doi": "10.5281/zenodo.25026035",
+        "pdf": "/files/papers/25026035.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-25026694",
+        "title": "Positive-temperature spin-glass order on the three-branch Migdal–Kadanoff lattice with odd-integer couplings",
+        "date": "2026-12-09",
+        "doi": "10.5281/zenodo.25026694",
+        "pdf": "/files/papers/25026694.pdf",
+        "version": "v3"
+      },
+      {
+        "id": "zenodo-25025207",
+        "title": "Spin-glass order for ±J couplings on Migdal–Kadanoff lattices with many branches",
+        "date": "2026-12-09",
+        "doi": "10.5281/zenodo.25025207",
+        "pdf": "/files/papers/25025207.pdf",
+        "version": "v3"
+      },
+      {
+        "id": "zenodo-24994929",
+        "title": "Zero-temperature and noisy-field magnetic-field chaos in XY gauge glasses for d ≤ 4",
+        "date": "2026-12-09",
+        "doi": "10.5281/zenodo.24994929",
+        "pdf": "/files/papers/24994929.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-24791606",
+        "title": "Exponential boundary decay at almost every uniform field in the finite-range two-dimensional random-field Ising model",
+        "date": "2026-12-03",
+        "doi": "10.5281/zenodo.24791606",
+        "pdf": "/files/papers/24791606.pdf",
+        "version": "v2"
+      },
+      {
+        "id": "zenodo-24412009",
+        "title": "Overlap Lee–Yang zeros for signed Ising models",
+        "date": "2026-11-20",
+        "doi": "10.5281/zenodo.24412009",
+        "pdf": "/files/papers/24412009.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-24396139",
+        "title": "Quenched and annealed free energies of the quantum Sherrington–Kirkpatrick model beyond β = 1",
+        "date": "2026-11-20",
+        "doi": "10.5281/zenodo.24396139",
+        "pdf": "/files/papers/24396139.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "arxiv-2610-06480",
+        "title": "Upper deviations of the Sherrington-Kirkpatrick free energy: the fifth-order law and the onset of constrained Parisi measures",
+        "date": "2026-11-11",
+        "arxiv": "2610.06480v3"
+      },
+      {
+        "id": "zenodo-24101645",
+        "title": "Exponential decay in two-dimensional vector spin glasses with at least four components",
+        "date": "2026-11-10",
+        "doi": "10.5281/zenodo.24101645",
+        "pdf": "/files/papers/24101645.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-24122360",
+        "title": "Full replica symmetry breaking at zero temperature and below the critical temperature for near-Sherrington–Kirkpatrick mixtures",
+        "date": "2026-11-10",
+        "doi": "10.5281/zenodo.24122360",
+        "pdf": "/files/papers/24122360.pdf",
+        "version": "v2"
+      },
+      {
+        "id": "zenodo-24049738",
+        "title": "Exact frustration cancellation and uniqueness at all positive temperatures for diluted ±J spin glasses slightly above the percolation threshold",
+        "date": "2026-11-07",
+        "doi": "10.5281/zenodo.24049738",
+        "pdf": "/files/papers/24049738.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-24042628",
+        "title": "What a Planted Solution Gives Away: Known Energies, Hard Witnesses, and Planted Spin Glasses on the Cubic Lattice",
+        "date": "2026-11-07",
+        "doi": "10.5281/zenodo.24042628",
+        "pdf": "/files/papers/24042628.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "arxiv-2610-06490",
+        "title": "TAP states at upper deviations of the free energy: existence, localization and marginal stability in Ising spin glasses",
+        "date": "2026-10-07",
+        "arxiv": "2610.06490v2"
+      },
+      {
+        "id": "arxiv-2609-37479",
+        "title": "Vertical and reentrant ferromagnetic boundaries below the Nishimori point",
+        "date": "2026-09-28",
+        "arxiv": "2609.37479v1"
+      },
+      {
+        "id": "arxiv-2609-38220",
+        "title": "Positive-temperature spin-glass order on the three-dimensional Migdal-Kadanoff lattice",
+        "date": "2026-09-27",
+        "arxiv": "2609.38220v1"
+      },
+      {
+        "id": "arxiv-2609-14273",
+        "title": "Disorder transfer for the critical SK overlap law",
+        "date": "2026-09-13",
+        "arxiv": "2609.14273v1"
+      }
+    ]
+  },
+  {
+    "id": "ising",
+    "name": "Ising models & lattice fields",
+    "papers": [
+      {
+        "id": "zenodo-25134762",
+        "title": "Sublinear information across a planar Ising annulus",
+        "date": "2026-12-12",
+        "doi": "10.5281/zenodo.25134762",
+        "pdf": "/files/papers/25134762.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-24993928",
+        "title": "Coupling monotonicity of the Glauber spectral gap fails in a uniform field",
+        "date": "2026-12-09",
+        "doi": "10.5281/zenodo.24993928",
+        "pdf": "/files/papers/24993928.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-24994941",
+        "title": "Disorder bounded below rounds the high layering transitions of two-dimensional SOS wetting",
+        "date": "2026-12-09",
+        "doi": "10.5281/zenodo.24994941",
+        "pdf": "/files/papers/24994941.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-25010322",
+        "title": "Exponential decay of correlations in the ordered phase of the Blume–Capel model",
+        "date": "2026-12-09",
+        "doi": "10.5281/zenodo.25010322",
+        "pdf": "/files/papers/25010322.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-25026618",
+        "title": "Parity quotients for two square-ice heights",
+        "date": "2026-12-09",
+        "doi": "10.5281/zenodo.25026618",
+        "pdf": "/files/papers/25026618.pdf",
+        "version": "v2"
+      },
+      {
+        "id": "zenodo-24267203",
+        "title": "Polynomial one-arm decay for the critical Ising model in dimension three",
+        "date": "2026-12-08",
+        "doi": "10.5281/zenodo.24267203",
+        "pdf": "/files/papers/24267203.pdf",
+        "version": "v1",
+        "arxiv": "2612.12311v1"
+      },
+      {
+        "id": "zenodo-24371555",
+        "title": "Strict monotonicity and local slope bounds for the Blume–Capel critical curve",
+        "date": "2026-11-19",
+        "doi": "10.5281/zenodo.24371555",
+        "pdf": "/files/papers/24371555.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-24287291",
+        "title": "Uniqueness of the zero-slope phase in the antiferroelectric six-vertex model",
+        "date": "2026-11-16",
+        "doi": "10.5281/zenodo.24287291",
+        "pdf": "/files/papers/24287291.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-24201897",
+        "title": "Closing the identification step in the GFF limit: Uniqueness of the zero-slope six-vertex phase for −1 ≤ Δ < 1/2",
+        "date": "2026-11-13",
+        "doi": "10.5281/zenodo.24201897",
+        "pdf": "/files/papers/24201897.pdf",
+        "version": "v2",
+        "previous": "10.5281/zenodo.24117032"
+      },
+      {
+        "id": "zenodo-24194980",
+        "title": "Six-vertex phases at interior slopes: uniqueness at irrational slopes for Δ < 1/2 and at every interior slope for 0 ≤ Δ < 1/2",
+        "date": "2026-11-13",
+        "doi": "10.5281/zenodo.24194980",
+        "pdf": "/files/papers/24194980.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "arxiv-2611-01532",
+        "title": "The massive phase of the two-dimensional Heisenberg model is stable under small anisotropy",
+        "date": "2026-11-11",
+        "arxiv": "2611.01532v2"
+      },
+      {
+        "id": "zenodo-24122262",
+        "title": "Log-Sobolev inequality for two-dimensional lattice gauge theories at all couplings, including U(1) and U(N)",
+        "date": "2026-11-10",
+        "doi": "10.5281/zenodo.24122262",
+        "pdf": "/files/papers/24122262.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-24062185",
+        "title": "The joint gluing inequality in the language of Green's functions: An exposition of a proof by OpenAI",
+        "date": "2026-11-08",
+        "doi": "10.5281/zenodo.24062185",
+        "version": "v1",
+        "pdf": "/files/pei-2026-gluing-green-functions.pdf",
+        "post": "/post/gluing-green-functions/"
+      },
+      {
+        "id": "arxiv-2609-30330",
+        "title": "Macroscopic freezing of a vector Gaussian free field conditioned to avoid a ball",
+        "date": "2026-09-24",
+        "arxiv": "2609.30330v1"
+      },
+      {
+        "id": "arxiv-2609-20866",
+        "title": "Critical and near-critical influence bounds for ferromagnetic Ising models",
+        "date": "2026-09-15",
+        "arxiv": "2609.20866v1"
+      },
+      {
+        "id": "arxiv-2609-14201",
+        "title": "Correlation comparisons and critical curves for disordered XY models",
+        "date": "2026-09-13",
+        "arxiv": "2609.14201v1"
+      }
+    ]
+  },
+  {
+    "id": "perc",
+    "name": "Percolation & random graphs",
+    "papers": [
+      {
+        "id": "arxiv-2611-01490",
+        "title": "No infinite cluster at criticality for long-range percolation with fast-decaying interactions",
+        "date": "2026-12-16",
+        "arxiv": "2611.01490v1",
+        "pdf": "/files/pei-2026-long-range-percolation.pdf",
+        "revised": true
+      },
+      {
+        "id": "percolation-stress",
+        "title": "The logarithmic stress partner of critical square-bond percolation",
+        "date": "2026-12-16",
+        "pdf": "/files/pei-2026-percolation-stress.pdf",
+        "post": "/post/percolation-stress/"
+      },
+      {
+        "id": "zenodo-25218494",
+        "title": "Cutoff loss and finite-cluster radius in supercritical long-range percolation",
+        "date": "2026-12-14",
+        "doi": "10.5281/zenodo.25218494",
+        "pdf": "/files/papers/25218494.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-24994389",
+        "title": "Mean-field critical behaviour of site percolation on nonamenable quasi-transitive graphs",
+        "date": "2026-12-09",
+        "doi": "10.5281/zenodo.24994389",
+        "pdf": "/files/papers/24994389.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-25008979",
+        "title": "Plane graphs that are fragile for mirrors at every p below 1/2",
+        "date": "2026-12-09",
+        "doi": "10.5281/zenodo.25008979",
+        "pdf": "/files/papers/25008979.pdf",
+        "version": "v2"
+      },
+      {
+        "id": "zenodo-25003968",
+        "title": "Quenched mixing of random walk on supercritical dynamical percolation for every p > p_c",
+        "date": "2026-12-09",
+        "doi": "10.5281/zenodo.25003968",
+        "pdf": "/files/papers/25003968.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-25002206",
+        "title": "Sandpile avalanches on periodic plane graphs are finite",
+        "date": "2026-12-09",
+        "doi": "10.5281/zenodo.25002206",
+        "pdf": "/files/papers/25002206.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-25006359",
+        "title": "The weighted Cheeger constant does not bound the heaviness threshold",
+        "date": "2026-12-09",
+        "doi": "10.5281/zenodo.25006359",
+        "pdf": "/files/papers/25006359.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-24791513",
+        "title": "Critical site percolation dies on (almost) every quasi-transitive graph",
+        "date": "2026-12-03",
+        "doi": "10.5281/zenodo.24791513",
+        "pdf": "/files/papers/24791513.pdf",
+        "version": "v2"
+      },
+      {
+        "id": "zenodo-24792388",
+        "title": "Vacancy percolation at the critical points of the planar Blume–Capel model: an explicit first-order range, a trichotomy and openness",
+        "date": "2026-12-03",
+        "doi": "10.5281/zenodo.24792388",
+        "pdf": "/files/papers/24792388.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-24330775",
+        "title": "Critical long-range percolation with logarithmically enhanced interactions",
+        "date": "2026-11-17",
+        "doi": "10.5281/zenodo.24330775",
+        "pdf": "/files/papers/24330775.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-24263988",
+        "title": "An explicit rate for the critical one-arm probability of Bernoulli percolation",
+        "date": "2026-11-15",
+        "doi": "10.5281/zenodo.24263988",
+        "pdf": "/files/papers/24263988.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-24263990",
+        "title": "No percolation at criticality for the Poisson Boolean model in every dimension",
+        "date": "2026-11-15",
+        "doi": "10.5281/zenodo.24263990",
+        "pdf": "/files/papers/24263990.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-24122177",
+        "title": "Trails with a loop in transitive graphs: an answer to a question of Grimmett",
+        "date": "2026-11-10",
+        "doi": "10.5281/zenodo.24122177",
+        "pdf": "/files/papers/24122177.pdf",
+        "version": "v2"
+      },
+      {
+        "id": "zenodo-24047743",
+        "title": "An effective-conductance bound for the arboreal gas",
+        "date": "2026-11-07",
+        "doi": "10.5281/zenodo.24047743",
+        "pdf": "/files/papers/24047743.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-24023210",
+        "title": "Nonuniqueness of site percolation on nonamenable quasi-transitive graphs",
+        "date": "2026-11-06",
+        "doi": "10.5281/zenodo.24023210",
+        "pdf": "/files/papers/24023210.pdf"
+      }
+    ]
+  },
+  {
+    "id": "quantum",
+    "name": "Quantum physics & information",
+    "papers": [
+      {
+        "id": "zenodo-24042558",
+        "title": "Green's-function windings are not phase invariants in interacting fermion chains",
+        "date": "2026-12-16",
+        "doi": "10.5281/zenodo.24042558",
+        "version": "v1",
+        "pdf": "/files/pei-2026-greens-function-windings.pdf",
+        "revised": true
+      },
+      {
+        "id": "zenodo-25218429",
+        "title": "A sharp threshold for logical support in the hexagonal color code",
+        "date": "2026-12-14",
+        "doi": "10.5281/zenodo.25218429",
+        "pdf": "/files/papers/25218429.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-25134109",
+        "title": "Near-optimal quantum block decoding from logical parities",
+        "date": "2026-12-12",
+        "doi": "10.5281/zenodo.25134109",
+        "pdf": "/files/papers/25134109.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-25110261",
+        "title": "A scaling window at fixed mean reliability for concatenated binary coset codes",
+        "date": "2026-12-11",
+        "doi": "10.5281/zenodo.25110261",
+        "pdf": "/files/papers/25110261.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-25041834",
+        "title": "Certified bit-flip thresholds for the concatenated Steane code",
+        "date": "2026-12-10",
+        "doi": "10.5281/zenodo.25041834",
+        "pdf": "/files/papers/25041834.pdf",
+        "version": "v2"
+      },
+      {
+        "id": "zenodo-25007732",
+        "title": "A positive Pauli threshold for the toric code at every erasure rate below one half",
+        "date": "2026-12-09",
+        "doi": "10.5281/zenodo.25007732",
+        "pdf": "/files/papers/25007732.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-24994085",
+        "title": "Rapid mixing of path-integral Monte Carlo for the two-dimensional transverse-field Ising model throughout the disordered phase and in every nonzero longitudinal field",
+        "date": "2026-12-09",
+        "doi": "10.5281/zenodo.24994085",
+        "pdf": "/files/papers/24994085.pdf",
+        "version": "v2"
+      },
+      {
+        "id": "zenodo-25020381",
+        "title": "The deformed Fredkin chain is gapped for every area weight below one",
+        "date": "2026-12-09",
+        "doi": "10.5281/zenodo.25020381",
+        "pdf": "/files/papers/25020381.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-25015396",
+        "title": "The learnability boundary of the d = 1 quantum planted XOR tree and of the classical planted XOR",
+        "date": "2026-12-09",
+        "doi": "10.5281/zenodo.25015396",
+        "pdf": "/files/papers/25015396.pdf",
+        "version": "v3"
+      },
+      {
+        "id": "zenodo-24489254",
+        "title": "The GHZ distillation rate of the Bell triangle",
+        "date": "2026-11-23",
+        "doi": "10.5281/zenodo.24489254",
+        "pdf": "/files/papers/24489254.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-24395788",
+        "title": "A three-qubit counterexample to the non-rotated Petz recovery bound for conditional mutual information",
+        "date": "2026-11-20",
+        "doi": "10.5281/zenodo.24395788",
+        "pdf": "/files/papers/24395788.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-24396182",
+        "title": "Cutoff for the infinite-temperature Davies dynamics of the toric code",
+        "date": "2026-11-20",
+        "doi": "10.5281/zenodo.24396182",
+        "pdf": "/files/papers/24396182.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-24395622",
+        "title": "The critical point of the Born-rule measurement-induced transition on dynamical quantum trees",
+        "date": "2026-11-20",
+        "doi": "10.5281/zenodo.24395622",
+        "pdf": "/files/papers/24395622.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-24358966",
+        "title": "A threshold separation between maximum-likelihood and minimum-weight decoding with uniform tie-breaking",
+        "date": "2026-11-18",
+        "doi": "10.5281/zenodo.24358966",
+        "pdf": "/files/papers/24358966.pdf",
+        "version": "v2"
+      },
+      {
+        "id": "zenodo-24358214",
+        "title": "Fixed-order particle marginals do not determine the Hall conductance",
+        "date": "2026-11-18",
+        "doi": "10.5281/zenodo.24358214",
+        "pdf": "/files/papers/24358214.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-24103305",
+        "title": "A gapped one-particle density matrix does not determine the topological phase",
+        "date": "2026-11-10",
+        "doi": "10.5281/zenodo.24103305",
+        "pdf": "/files/papers/24103305.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-24103916",
+        "title": "Comment on \"Unraveling a Cavity-Induced Molecular Polarization Mechanism from Collective Vibrational Strong Coupling\"",
+        "date": "2026-11-10",
+        "doi": "10.5281/zenodo.24103916",
+        "pdf": "/files/papers/24103916.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-24023348",
+        "title": "Exponential T-count hardness and stabilizer rank from syndrome decoding",
+        "date": "2026-11-06",
+        "doi": "10.5281/zenodo.24023348",
+        "pdf": "/files/papers/24023348.pdf"
+      }
+    ]
+  },
+  {
+    "id": "alg",
+    "name": "Algorithms, learning & complexity",
+    "papers": [
+      {
+        "id": "zenodo-24042562",
+        "title": "What the objective identifies: coarse couplings, exponents and geometry in neural renormalization group and machine-learned holography",
+        "date": "2026-12-16",
+        "doi": "10.5281/zenodo.24042562",
+        "version": "v1",
+        "formerTitle": "Inductive bias, not physics: what neural renormalization-group and machine-learned holographic maps can and cannot identify",
+        "pdf": "/files/pei-2026-what-the-objective-identifies.pdf",
+        "revised": true
+      },
+      {
+        "id": "zenodo-24815236",
+        "title": "Two-list disjointness and multiset equality need superlinear circuits",
+        "date": "2026-12-03",
+        "doi": "10.5281/zenodo.24815236",
+        "pdf": "/files/papers/24815236.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-24579627",
+        "title": "Planar field-Ising and 3- and 4-state Potts polynomials, and the third replica moment of the 2D Edwards–Anderson model, are VNP-hard",
+        "date": "2026-11-26",
+        "doi": "10.5281/zenodo.24579627",
+        "pdf": "/files/papers/24579627.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-24574792",
+        "title": "Planar Ising and perfect-matching polynomials need n^(9/8) operations",
+        "date": "2026-11-26",
+        "doi": "10.5281/zenodo.24574792",
+        "pdf": "/files/papers/24574792.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-24523132",
+        "title": "Strict upper bounds for the asymptotic rank of odd cycle tensors",
+        "date": "2026-11-24",
+        "doi": "10.5281/zenodo.24523132",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-24359019",
+        "title": "Finite-depth posterior law and Bayes accuracy in the critical window of a planted 3-SAT tree",
+        "date": "2026-11-18",
+        "doi": "10.5281/zenodo.24359019",
+        "pdf": "/files/papers/24359019.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-24201885",
+        "title": "Kernel, Transport, Support: A Unified Prescription for Attention, State-Space and Delta-Rule Sequence Mixers",
+        "date": "2026-11-13",
+        "doi": "10.5281/zenodo.24201885",
+        "version": "v2"
+      },
+      {
+        "id": "zenodo-24122330",
+        "title": "Upper bounds on the random k-SAT threshold for k = 4, 5, 6, 7 from exact interpolation certificates",
+        "date": "2026-11-10",
+        "doi": "10.5281/zenodo.24122330",
+        "pdf": "/files/papers/24122330.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-24023169",
+        "title": "Log-concavity and Kesten–Stigum tightness for planted 3-SAT broadcasts",
+        "date": "2026-11-06",
+        "doi": "10.5281/zenodo.24023169",
+        "pdf": "/files/papers/24023169.pdf"
+      },
+      {
+        "id": "zenodo-24023137",
+        "title": "Low-degree hardness of recovery below the Kesten–Stigum threshold in planted 3-SAT",
+        "date": "2026-11-06",
+        "doi": "10.5281/zenodo.24023137"
+      }
+    ]
+  },
+  {
+    "id": "games",
+    "name": "Games & puzzles",
+    "papers": [
+      {
+        "id": "zenodo-25218414",
+        "title": "Connect Four reachability without monochromatic triples",
+        "date": "2026-12-14",
+        "doi": "10.5281/zenodo.25218414",
+        "pdf": "/files/papers/25218414.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-25118517",
+        "title": "PSPACE-hardness of generalized Oware with zero initial scores",
+        "date": "2026-12-12",
+        "doi": "10.5281/zenodo.25118517",
+        "pdf": "/files/papers/25118517.pdf",
+        "version": "v2"
+      },
+      {
+        "id": "zenodo-24815367",
+        "title": "Forcing lines in generalized Connect Four are fixed-parameter tractable in width and in depth",
+        "date": "2026-12-03",
+        "doi": "10.5281/zenodo.24815367",
+        "pdf": "/files/papers/24815367.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-24791785",
+        "title": "The Generalized Morris Game is EXPTIME-complete",
+        "date": "2026-12-03",
+        "doi": "10.5281/zenodo.24791785",
+        "pdf": "/files/papers/24791785.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-24769069",
+        "title": "Go with situational superko and a succinct history is EXPSPACE-complete, and tight all-ko superko games are in PSPACE",
+        "date": "2026-12-02",
+        "doi": "10.5281/zenodo.24769069",
+        "pdf": "/files/papers/24769069.pdf",
+        "version": "v2"
+      },
+      {
+        "id": "zenodo-24771414",
+        "title": "Tetris is NP-complete with three rows",
+        "date": "2026-12-02",
+        "doi": "10.5281/zenodo.24771414",
+        "pdf": "/files/papers/24771414.pdf",
+        "version": "v2",
+        "note": "The two-row result sharpens the row bound. The six-column results remain separate.",
+        "related": {
+          "id": "zenodo-24767732",
+          "label": "Two rows"
+        }
+      },
+      {
+        "id": "zenodo-24767732",
+        "title": "Tetris is NP-complete with two rows",
+        "date": "2026-12-02",
+        "doi": "10.5281/zenodo.24767732",
+        "pdf": "/files/papers/24767732.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-24706218",
+        "title": "Offline Dr. Mario is NP-complete",
+        "date": "2026-11-30",
+        "doi": "10.5281/zenodo.24706218",
+        "pdf": "/files/papers/24706218.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-24705113",
+        "title": "The Generalized Morris Game is PSPACE-hard",
+        "date": "2026-11-30",
+        "doi": "10.5281/zenodo.24705113",
+        "pdf": "/files/papers/24705113.pdf",
+        "version": "v1",
+        "note": "The single-hole restriction is treated here. The sequel settles the general game.",
+        "related": {
+          "id": "zenodo-24791785",
+          "label": "General game"
+        }
+      }
+    ]
+  },
+  {
+    "id": "lat",
+    "name": "Lattices & cryptography",
+    "papers": [
+      {
+        "id": "zenodo-24791344",
+        "title": "Module-SIVP reduces quantumly to Module-LWE with a square-root dependence on the noise rate",
+        "date": "2026-12-03",
+        "doi": "10.5281/zenodo.24791344",
+        "pdf": "/files/papers/24791344.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-24705578",
+        "title": "Approximate search SVP on module lattices reduces quantumly to Module-LWE",
+        "date": "2026-11-30",
+        "doi": "10.5281/zenodo.24705578",
+        "pdf": "/files/papers/24705578.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-24708330",
+        "title": "Exterior powers of semistable Hermitian lattices of rank five",
+        "date": "2026-11-30",
+        "doi": "10.5281/zenodo.24708330",
+        "pdf": "/files/papers/24708330.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-24707115",
+        "title": "Hermite-SVP± on module lattices reduces quantumly to Module-LWE with a square-root dependence on the noise rate",
+        "date": "2026-11-30",
+        "doi": "10.5281/zenodo.24707115",
+        "pdf": "/files/papers/24707115.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-24705596",
+        "title": "Maximal slopes of exterior powers and Weyl modules of Hermitian lattices",
+        "date": "2026-11-30",
+        "doi": "10.5281/zenodo.24705596",
+        "pdf": "/files/papers/24705596.pdf",
+        "version": "v1",
+        "note": "The rank-five exterior-power case is resolved in the follow-up.",
+        "related": {
+          "id": "zenodo-24708330",
+          "label": "Rank-five case"
+        }
+      },
+      {
+        "id": "zenodo-24704694",
+        "title": "Public-key encryption from the densest-sublattice problem within Õ(√n), classically",
+        "date": "2026-11-30",
+        "doi": "10.5281/zenodo.24704694",
+        "pdf": "/files/papers/24704694.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-24705046",
+        "title": "The Barnes–Wall lattices are the only lattices of rank at least 2 with a spanning 2-group P(X♯, X)",
+        "date": "2026-11-30",
+        "doi": "10.5281/zenodo.24705046",
+        "pdf": "/files/papers/24705046.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-24707497",
+        "title": "Worst-case to average-case reductions for ideal and module lattices without the extended Riemann hypothesis",
+        "date": "2026-11-30",
+        "doi": "10.5281/zenodo.24707497",
+        "version": "v1",
+        "pdf": "/files/pei-2026-erh-free-module-worst-to-average.pdf",
+        "post": "/post/erh-free-module-lattices/"
+      }
+    ]
+  },
+  {
+    "id": "analysis",
+    "name": "Analysis, probability & number theory",
+    "papers": [
+      {
+        "id": "zenodo-25126968",
+        "title": "Conditional mixing of stationary random fields under noisy observations in two dimensions",
+        "date": "2026-12-12",
+        "doi": "10.5281/zenodo.25126968",
+        "pdf": "/files/papers/25126968.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-25129171",
+        "title": "Entropic self-transport, Gaussian observations and the Pinsker factor",
+        "date": "2026-12-12",
+        "doi": "10.5281/zenodo.25129171",
+        "pdf": "/files/papers/25129171.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-25042295",
+        "title": "Maximizing level counts for Coulomb Riesz means near exponent one",
+        "date": "2026-12-10",
+        "doi": "10.5281/zenodo.25042295",
+        "pdf": "/files/papers/25042295.pdf",
+        "version": "v5"
+      },
+      {
+        "id": "zenodo-25042327",
+        "title": "Sharp commutator remainders for refined BMV word means",
+        "date": "2026-12-10",
+        "doi": "10.5281/zenodo.25042327",
+        "pdf": "/files/papers/25042327.pdf",
+        "version": "v3"
+      },
+      {
+        "id": "zenodo-25007886",
+        "title": "Absolutely continuous spectrum for weakly disordered Anderson models with finite-range hopping",
+        "date": "2026-12-09",
+        "doi": "10.5281/zenodo.25007886",
+        "pdf": "/files/papers/25007886.pdf",
+        "version": "v1"
+      },
+      {
+        "id": "zenodo-25026027",
+        "title": "Sharp constants for Riesz means of the three-dimensional Coulomb Hamiltonian below the critical exponent",
+        "date": "2026-12-09",
+        "doi": "10.5281/zenodo.25026027",
+        "pdf": "/files/papers/25026027.pdf",
+        "version": "v4"
+      },
+      {
+        "id": "zenodo-24474484",
+        "title": "Repairs around Masullo's bounded-biorthogonal step: a consolidated account",
+        "date": "2026-11-23",
+        "doi": "10.5281/zenodo.24474484",
+        "pdf": "/files/papers/24474484.pdf",
+        "version": "v2"
+      },
+      {
+        "id": "zenodo-24406135",
+        "title": "A roadmap of the claimed Lean proof of the Riemann hypothesis and GRH for Dirichlet L-functions",
+        "date": "2026-11-20",
+        "doi": "10.5281/zenodo.24406135",
+        "version": "v2",
+        "pdf": "/files/pei-2026-claimed-lean-proof-rh-roadmap.pdf",
+        "post": "/post/riemann-hypothesis-lean-roadmap/"
+      },
+      {
+        "id": "arxiv-2609-28503",
+        "title": "Uniform displacement bounds and Gibbs limits for periodic one-dimensional Riesz gases",
+        "date": "2026-11-03",
+        "arxiv": "2609.28503v1",
+        "pdf": "/files/pei-2026-periodic-riesz-gases.pdf",
+        "revised": true
+      }
+    ]
+  }
+]

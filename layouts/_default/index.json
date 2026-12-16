@@ -1,0 +1,15 @@
+{{- $index := slice -}}
+{{- range site.RegularPages -}}
+  {{- if and (not .Params.searchHidden) (ne .Layout "archives") (ne .Layout "search") -}}
+    {{- $index = $index | append (dict "title" .Title "content" .Plain "permalink" .Permalink "summary" .Summary) -}}
+  {{- end -}}
+{{- end -}}
+{{- $library := site.GetPage "/publications" -}}
+{{- $index = $index | append (dict "title" $library.Title "summary" $library.Description "permalink" $library.Permalink) -}}
+{{- range hugo.Data.publications -}}
+  {{- $topic := .name -}}
+  {{- range .papers -}}
+    {{- $index = $index | append (dict "title" .title "permalink" (printf "%s#%s" $library.Permalink .id) "summary" $topic "content" (delimit (slice .doi .arxiv .formerTitle) " ")) -}}
+  {{- end -}}
+{{- end -}}
+{{- $index | jsonify -}}

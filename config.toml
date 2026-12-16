@@ -6,7 +6,7 @@ hasCJKLanguage = true
 enableEmoji = true
 enableRobotsTXT = true
 
-languageCode = "en"
+locale = "en"
 
 [pagination]
   pagerSize = 10
@@ -30,25 +30,29 @@ languageCode = "en"
     url = "/post/"
     weight = 2
   [[menu.main]]
+    name = "Math Phys Corner"
+    url = "/publications/"
+    weight = 3
+  [[menu.main]]
     name = "Music"
     url = "/comps/"
-    weight = 3
+    weight = 4
   [[menu.main]]
     name = "Poems"
     url = "/poems/"
-    weight = 4
+    weight = 5
   [[menu.main]]
     name = "CV"
     url = "/cv/"
-    weight = 5
+    weight = 6
   [[menu.main]]
     name = "Links"
     url = "/links/"
-    weight = 6
+    weight = 7
   [[menu.main]]
     name = "Search"
     url = "/search/"
-    weight = 7
+    weight = 8
 
 [params]
   env = "production"
@@ -85,6 +89,9 @@ languageCode = "en"
     [[params.profileMode.buttons]]
       name = "Projects"
       url = "/post/"
+    [[params.profileMode.buttons]]
+      name = "Math Phys Corner"
+      url = "/publications/"
     [[params.profileMode.buttons]]
       name = "Codes"
       url = "https://github.com/PeaBrane"

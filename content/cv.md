@@ -14,6 +14,6 @@ I try to be learnt.
 - Research @ MIT in Wolfgang Ketterle's (Nobel laureate) [Dypole lab](https://dypole.mit.edu/)
 - **Physics + Math** @ UCLA (summa cum laude, done in 2 years)
 
-Open the PDF directly: [view CV](/cv/pei_cv.pdf) | [download CV](/cv/pei_cv.pdf)
+[View CV](/cv/pei_cv.pdf) · <a href="/cv/pei_cv.pdf" download>Download CV</a>
 
 <embed src="/cv/pei_cv.pdf" type="application/pdf" width="100%" height="800px" />

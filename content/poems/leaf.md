@@ -13,4 +13,4 @@ tags = ["poems"]
 
 This poem is about a maple leaf, supposedly always red.
 
-![](/img/poems/leaves.jpg)
+![Yellow leaves among the trees on a forest floor.](/img/poems/leaves.jpg)

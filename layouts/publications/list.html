@@ -1,0 +1,62 @@
+{{ define "main" }}
+{{ $groups := hugo.Data.publications }}
+{{ $total := 0 }}
+{{ range $groups }}{{ $total = add $total (len .papers) }}{{ end }}
+<div class="papers">
+  <header class="papers-heading">
+    <p class="papers-kicker">Yan Ru Pei <span aria-hidden="true"> / </span> Research papers</p>
+    <h1>{{ .Title }}</h1>
+    <p>My papers since May 2026, grouped by subject. Each title opens the latest edition listed here. Earlier versions are linked alongside revisions.</p>
+    <p class="papers-disclosure">I use AI tools in my research and writing. These preprints include work that has not been peer reviewed.</p>
+  </header>
+  <div class="papers-grid">
+    <div class="papers-index">
+      <div id="papers-filter" hidden>
+        <label for="paper-query">Find a paper</label>
+        <input type="search" id="paper-query" autocomplete="off" placeholder="Title, topic or identifier" aria-controls="paper-list">
+      </div>
+      <p id="paper-count" role="status">{{ $total }} papers in {{ len $groups }} subjects</p>
+      <nav class="subjects" aria-label="Subjects">
+        {{ range $groups }}
+        <a href="#{{ .id }}"><span>{{ .name }}</span> <span class="subject-count">{{ len .papers }}</span></a>
+        {{ end }}
+      </nav>
+    </div>
+    <div id="paper-list">
+      <p id="no-papers" hidden>No papers match this search. <button type="button">Show all papers</button></p>
+      {{ range $groups }}
+      <section class="paper-group" id="{{ .id }}" aria-labelledby="heading-{{ .id }}">
+        <h2 id="heading-{{ .id }}">{{ .name }}</h2>
+        <ul>
+          {{ range .papers }}
+          {{ $main := .pdf | default "" }}
+          {{ if not $main }}
+            {{ if .arxiv }}{{ $main = printf "https://arxiv.org/abs/%s" .arxiv }}
+            {{ else }}{{ $main = printf "https://doi.org/%s" .doi }}{{ end }}
+          {{ end }}
+          <li class="paper" id="{{ .id }}" data-terms="{{ .doi | default "" }} {{ .arxiv | default "" }} {{ .formerTitle | default "" }}">
+            <time datetime="{{ .date }}">{{ dateFormat "02 Jan 2006" .date }}</time>
+            <div>
+              <h3><a href="{{ $main }}">{{ .title }}</a></h3>
+              {{ with .note }}<p class="paper-note">{{ . }}</p>{{ end }}
+              {{ with .formerTitle }}<p class="paper-note">Previously titled <em>{{ . }}</em>.</p>{{ end }}
+              <div class="paper-links">
+                {{ with .pdf }}<a href="{{ . }}">PDF</a>{{ end }}
+                {{ if .revised }}<span>Revised edition</span>{{ end }}
+                {{ with .post }}<a href="{{ . }}">Blog post</a>{{ end }}
+                {{ if .arxiv }}<a href="https://arxiv.org/abs/{{ .arxiv }}">{{ if .revised }}Earlier {{ end }}arXiv {{ .arxiv }}</a>{{ end }}
+                {{ if .doi }}<a href="https://doi.org/{{ .doi }}">{{ if .revised }}Earlier {{ end }}Zenodo{{ with .version }} {{ . }}{{ end }}</a>{{ end }}
+                {{ with .previous }}<a href="https://doi.org/{{ . }}">First edition</a>{{ end }}
+                {{ with .related }}<a href="#{{ .id }}" data-related>{{ .label }} &#8594;</a>{{ end }}
+              </div>
+            </div>
+          </li>
+          {{ end }}
+        </ul>
+        <a class="papers-up" href="#top">Back to subjects ↑</a>
+      </section>
+      {{ end }}
+    </div>
+  </div>
+</div>
+{{ end }}

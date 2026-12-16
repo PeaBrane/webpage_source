@@ -1,0 +1,27 @@
+<figure class="pairing-demo">
+  <label for="pairing-s">Equal measurements <strong>u = v = <output id="pairing-value" for="pairing-s">0.90</output></strong></label>
+  <input id="pairing-s" type="range" min="0" max="1" value="0.9" step="0.01">
+  <div class="pairing-bar" aria-hidden="true"></div>
+  <figcaption>Allowed by the inequality <strong><output for="pairing-s" id="pairing-bound">0.62 ≤ w ≤ 1</output></strong></figcaption>
+</figure>
+<style>
+  .pairing-demo{background:var(--code-bg);border-radius:var(--radius);padding:1.2em 1.4em;margin:1.8em 0;--bound:62%;--ink:#126d64}
+  [data-theme=dark] .pairing-demo{--ink:#78d4c4}
+  .pairing-demo label,.post-content .pairing-demo figcaption{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5em;font:inherit;font-size:.92em;margin:0;color:var(--primary);font-variant-numeric:tabular-nums}
+  .pairing-demo input{display:block;width:100%;height:32px;margin:.5em 0 1.2em;accent-color:var(--ink);cursor:pointer}
+  .pairing-bar{height:12px;border-radius:3px;background:linear-gradient(to right,var(--tertiary) var(--bound),var(--ink) var(--bound));margin-bottom:.55em}
+</style>
+<script>
+  (() => {
+    const input = document.getElementById("pairing-s");
+    function evaluateBound() {
+      const s = Number(input.value);
+      const minimum = Math.max(0,2*s*s-1);
+      document.getElementById("pairing-value").value = s.toFixed(2);
+      document.getElementById("pairing-bound").value = Number(minimum.toFixed(4)).toString()+" ≤ w ≤ 1";
+      input.closest("figure").style.setProperty("--bound",100*minimum+"%");
+    }
+    input.addEventListener("input",evaluateBound);
+    evaluateBound();
+  })();
+</script>
