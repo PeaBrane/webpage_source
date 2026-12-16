@@ -1,0 +1,32 @@
+{{ define "main" }}
+{{ $pages := where site.RegularPages "Type" "in" site.Params.mainSections }}
+{{ $years := $pages.GroupByPublishDate "2006" }}
+<div class="page-frame">
+  {{ partial "section-heading.html" . }}
+  <div class="directory">
+    <nav class="directory-nav" aria-label="Years">
+      <h2 class="kicker">By year</h2>
+      <div class="index-links">
+        {{ range $years }}<a href="#{{ .Key }}">{{ .Key }} <span>{{ len .Pages }}</span></a>{{ end }}
+      </div>
+      <div class="text-links"><a href="{{ "post/" | relURL }}">Projects</a><a href="{{ "tags/" | relURL }}">All topics</a></div>
+    </nav>
+    <div>
+      {{ range $years }}
+        {{ $year := .Key }}
+        <section class="year" id="{{ $year }}">
+          <h2 class="section-title"><a href="#{{ $year }}">{{ $year }}</a></h2>
+          {{ range .Pages.GroupByDate "January" }}
+            <h3 class="kicker month" id="{{ $year }}-{{ .Key }}"><a href="#{{ $year }}-{{ .Key }}">{{ .Key }}</a></h3>
+            <ul>
+              {{ range .Pages }}
+                <li class="dated-row">{{ partial "dated-title.html" (dict "date" .Date "url" .RelPermalink "title" .Title) }}</li>
+              {{ end }}
+            </ul>
+          {{ end }}
+        </section>
+      {{ end }}
+    </div>
+  </div>
+</div>
+{{ end }}

@@ -1,11 +1,13 @@
 +++
 title = "Useful links"
+kicker = "Bookmarks"
+layout = "directory"
+aliases = ["/links/page/1/"]
+description = "Here is a growing list of links I visit (almost) on a daily basis."
 +++
 
-Here is a growing list of links I visit (almost) on a daily basis.
+## Beautiful music
 
-<br/>
-<b>Beautiful music:</b>
 <ul>
 	<li><a href="https://www.youtube.com/watch?v=mI-wlmMNU6c&ab_channel=olla-vogala" target="_blank" rel="noopener noreferrer">
 	    Claude Debussy: Sonata for Flute, Viola and Harp</a></li>
@@ -25,13 +27,13 @@ Here is a growing list of links I visit (almost) on a daily basis.
 	    Germaine Tailleferre: Ballade</a></li>
 </ul>
 
-<br/>
-<b>Educational resources:</b>
+## Educational resources
+
 <ul>
 	<li><a href="https://arxiv.org/abs/cond-mat/0505032" target="_blank" rel="noopener noreferrer">
 	    Tommaso Castellani's notes on spin-glass</a></li>
     <li><a href="http://www.damtp.cam.ac.uk/user/tong/teaching.html" target="_blank" rel="noopener noreferrer">
-	    David Tong's notes on physics</a></li>  
+	    David Tong's notes on physics</a></li>
 	<li><a href="https://www.youtube.com/channel/UC8R8FRt1KcPiR-rtAflXmeg" target="_blank" rel="noopener noreferrer">
 	    Nahre Sol's channel</a></li>
 	<li><a href="https://terrytao.wordpress.com" target="_blank" rel="noopener noreferrer">

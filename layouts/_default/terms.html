@@ -1,0 +1,11 @@
+{{ define "main" }}
+<div class="page-frame">
+  {{ partial "section-heading.html" . }}
+  <div class="section-title"><h2>All topics</h2><span>{{ len .Data.Terms }}</span></div>
+  <nav class="index-links topic-index" aria-label="Topics">
+    {{ range .Data.Terms.Alphabetical }}
+      <a href="{{ .Page.RelPermalink }}">{{ partial "topic-name.html" .Page }} <span>{{ .Count }}</span></a>
+    {{ end }}
+  </nav>
+</div>
+{{ end }}

@@ -1,0 +1,14 @@
+{{ define "main" }}
+<div class="page-frame reading-width">
+  <header class="site-heading">
+    <p class="kicker">Rudy Pei <span aria-hidden="true">/</span> 404</p>
+    <h1>Page not found</h1>
+    <p>The page may have moved. Try searching by title or topic.</p>
+  </header>
+  <nav class="text-links" aria-label="Other pages">
+    <a href="{{ site.Home.RelPermalink }}">About</a>
+    <a href="{{ "search/" | relURL }}">Search</a>
+    <a href="{{ "publications/" | relURL }}">Math Phys Corner</a>
+  </nav>
+</div>
+{{ end }}

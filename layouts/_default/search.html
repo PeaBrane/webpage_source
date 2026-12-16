@@ -1,0 +1,17 @@
+{{ define "main" }}
+<div class="page-frame reading-width">
+  {{ partial "section-heading.html" . }}
+  <div id="searchbox">
+    <label class="kicker" for="searchInput">Find a paper, project, poem or recording</label>
+    <input id="searchInput" autofocus placeholder="Title, topic or identifier" type="search" autocomplete="off" maxlength="160" aria-controls="searchResults">
+    <p id="search-status" role="status"></p>
+    <ul id="searchResults" aria-label="Search results"></ul>
+    <noscript>Search needs JavaScript. You can also browse <a href="/archives/">the archives</a> or <a href="/publications/">the papers</a>.</noscript>
+    <nav class="text-links" aria-label="Browse by collection">
+      <a href="{{ "publications/" | relURL }}">Math Phys Corner</a>
+      <a href="{{ "archives/" | relURL }}">Archives</a>
+      <a href="{{ "tags/" | relURL }}">All topics</a>
+    </nav>
+  </div>
+</div>
+{{ end }}

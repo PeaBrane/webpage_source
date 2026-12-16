@@ -1,0 +1,54 @@
+{{ define "main" }}
+{{ if .IsHome }}
+  {{ partial "index_profile.html" . }}
+{{ else }}
+  {{ $pages := union .RegularPages .Sections }}
+  {{ $pager := .Paginate $pages }}
+  {{ $projects := eq .Section "post" }}
+  <div class="page-frame{{ if not $projects }} reading-width{{ end }}">
+    {{ partial "section-heading.html" . }}
+    {{ if $projects }}
+    <div class="directory">
+      {{ $topics := slice }}
+      {{ range site.Taxonomies.tags.Alphabetical }}
+        {{ $count := len (intersect .Pages $pages) }}
+        {{ if gt $count 0 }}{{ $topics = $topics | append (dict "page" .Page "count" $count) }}{{ end }}
+      {{ end }}
+      <aside class="directory-nav">
+        <nav aria-label="Project topics">
+          <h2 class="kicker">Frequent topics</h2>
+          <div class="index-links">
+            {{ range first 8 (sort $topics "count" "desc") }}
+              <a href="{{ .page.RelPermalink }}">{{ partial "topic-name.html" .page }} <span>{{ .count }}</span></a>
+            {{ end }}
+          </div>
+        </nav>
+        <div class="text-links">
+          <a href="{{ "tags/" | relURL }}">All topics</a>
+          <a href="{{ "archives/" | relURL }}">Archives</a>
+          {{ with .OutputFormats.Get "rss" }}<a href="{{ .RelPermalink }}">RSS</a>{{ end }}
+        </div>
+      </aside>
+    {{ end }}
+    <div>
+      <div class="section-title">
+        <h2>{{ if eq .Kind "term" }}Tagged entries{{ else if eq .Section "comps" }}Recordings{{ else if eq .Section "poems" }}Poems by date{{ else }}Project journal{{ end }}</h2>
+        <span>{{ len $pages }}</span>
+      </div>
+      <ul>
+        {{ range $pager.Pages }}
+          <li class="dated-row">{{ partial "dated-title.html" (dict "date" .Date "title" .Title "url" .RelPermalink "page" .) }}</li>
+        {{ end }}
+      </ul>
+      {{ if gt $pager.TotalPages 1 }}
+      <nav class="page-turn" aria-label="Pagination">
+        {{ with $pager.Prev }}<a href="{{ .URL }}">← Newer</a>{{ end }}
+        <span>Page {{ $pager.PageNumber }} of {{ $pager.TotalPages }}</span>
+        {{ with $pager.Next }}<a href="{{ .URL }}">Older →</a>{{ end }}
+      </nav>
+      {{ end }}
+    </div>
+    {{ if $projects }}</div>{{ end }}
+  </div>
+{{ end }}
+{{ end }}

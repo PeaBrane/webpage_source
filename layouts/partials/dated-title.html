@@ -1,0 +1,22 @@
+<time datetime="{{ .date | time.Format "2006-01-02" }}">{{ .date | time.Format "02 Jan 2006" }}</time>
+<div class="row-copy">
+  <a class="row-title" href="{{ .url }}">{{ .title }}</a>
+  {{ with .page }}
+    {{ if not (.Param "hideSummary") }}
+      {{ if and (eq .Section "poems") (not .Description) }}
+        {{ $verse := .Content | replaceRE `<br\s*/?>\s*` "\n" | strings.TrimSpace }}
+        <p class="row-summary">{{ range $i, $line := first 4 (split $verse "\n") }}{{ if $i }}<br>{{ end }}{{ $line | plainify | htmlUnescape }}{{ end }}</p>
+      {{ else }}
+        {{ $summary := .Description | default (.Summary | plainify | htmlUnescape) }}
+        {{ with $summary }}<p class="row-summary">{{ . | truncate 220 }}</p>{{ end }}
+      {{ end }}
+    {{ end }}
+    {{ with .GetTerms "tags" }}
+      <div class="text-links">{{ range . }}<a href="{{ .RelPermalink }}">{{ partial "topic-name.html" . }}</a>{{ end }}</div>
+    {{ end }}
+    {{ if .Params.cover.image }}
+      {{ $hidden := .Params.cover.hiddenInList | default .Params.cover.hidden | default false }}
+      {{ partial "cover.html" (dict "cxt" . "IsSingle" false "isHidden" $hidden) }}
+    {{ end }}
+  {{ end }}
+</div>

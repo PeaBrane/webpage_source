@@ -1,0 +1,3 @@
+{{- $name := replace .LinkTitle "-" " " -}}
+{{- $names := dict "Ai for Math" "AI for Math" "Llm Inference" "LLM Inference" "Edge Ai" "Edge AI" "Rbm" "RBM" "Lofi" "Lo-fi" "State Space Models" "State-Space Models" -}}
+{{- index $names $name | default $name -}}

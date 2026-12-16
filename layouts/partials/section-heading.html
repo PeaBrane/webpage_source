@@ -1,0 +1,9 @@
+<header class="site-heading">
+  <p class="kicker"><a href="{{ site.Home.RelPermalink }}">Rudy Pei</a> <span aria-hidden="true">/</span>
+    {{ if eq .Kind "term" }}<a href="{{ "tags/" | relURL }}">Topics</a>
+    {{ else }}{{ .Params.kicker | default "Index" }}{{ end }}
+  </p>
+  <h1>{{ if eq .Kind "term" }}{{ partial "topic-name.html" . }}{{ else }}{{ .Title }}{{ end }}</h1>
+  {{ with .Description }}<p>{{ . }}</p>{{ end }}
+  {{ if and .IsSection (not .Layout) }}{{ .Content }}{{ end }}
+</header>

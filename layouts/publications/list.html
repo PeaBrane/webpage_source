@@ -2,21 +2,21 @@
 {{ $groups := hugo.Data.publications }}
 {{ $total := 0 }}
 {{ range $groups }}{{ $total = add $total (len .papers) }}{{ end }}
-<div class="papers">
-  <header class="papers-heading">
-    <p class="papers-kicker">Yan Ru Pei <span aria-hidden="true"> / </span> Research papers</p>
+<div class="papers page-frame">
+  <header class="papers-heading site-heading">
+    <p class="papers-kicker kicker">Yan Ru Pei <span aria-hidden="true"> / </span> Research papers</p>
     <h1>{{ .Title }}</h1>
     <p>My papers since May 2026, grouped by subject. Each title opens the PDF hosted here when available. Other editions are linked alongside it. Version numbers are specific to each archive.</p>
-    <p class="papers-disclosure">I use AI tools in my research and writing. These preprints include work that has not been peer reviewed.</p>
+    <p class="papers-disclosure disclosure">I use AI tools in my research and writing. These preprints include work that has not been peer reviewed.</p>
   </header>
-  <div class="papers-grid">
-    <div class="papers-index">
+  <div class="papers-grid directory">
+    <div class="papers-index directory-nav">
       <div id="papers-filter" hidden>
         <label for="paper-query">Find a paper</label>
         <input type="search" id="paper-query" autocomplete="off" placeholder="Title, topic or identifier" aria-controls="paper-list">
       </div>
       <p id="paper-count" role="status">{{ $total }} papers in {{ len $groups }} subjects</p>
-      <nav class="subjects" aria-label="Subjects">
+      <nav class="subjects index-links" aria-label="Subjects">
         {{ range $groups }}
         <a href="#{{ .id }}"><span>{{ .name }}</span> <span class="subject-count">{{ len .papers }}</span></a>
         {{ end }}
@@ -26,7 +26,7 @@
       <p id="no-papers" hidden>No papers match this search. <button type="button">Show all papers</button></p>
       {{ range $groups }}
       <section class="paper-group" id="{{ .id }}" aria-labelledby="heading-{{ .id }}">
-        <h2 id="heading-{{ .id }}">{{ .name }}</h2>
+        <h2 class="section-title" id="heading-{{ .id }}">{{ .name }}</h2>
         <ul>
           {{ range .papers }}
           {{ $main := .pdf | default "" }}
@@ -40,7 +40,7 @@
               <h3><a href="{{ $main }}">{{ .title }}</a></h3>
               {{ with .note }}<p class="paper-note">{{ . }}</p>{{ end }}
               {{ with .formerTitle }}<p class="paper-note">Previously titled <em>{{ . }}</em>.</p>{{ end }}
-              <div class="paper-links">
+              <div class="paper-links text-links">
                 {{ if .pdf }}<a href="{{ .pdf }}">{{ if .revised }}Revised {{ end }}PDF</a>{{ end }}
                 {{ with .post }}<a href="{{ . }}">Blog post</a>{{ end }}
                 {{ if .arxiv }}<a href="https://arxiv.org/abs/{{ .arxiv }}">{{ if .revised }}Earlier {{ end }}arXiv {{ .arxiv }}</a>{{ end }}

@@ -1,19 +1,27 @@
 +++
 title = "CV"
-layout = "single"
-ShowReadingTime = false
-ShowWordCount = false
-author = ""
+layout = "directory"
+kicker = "Experience"
+description = "I try to be learnt."
+pdf = "/cv/pei_cv.pdf"
 +++
 
-I try to be learnt.
+## Experience
 
-- **Senior Software Engineer** @ [Databricks](https://www.databricks.com/), working on large-scale LLM inference (from Oct. 2026)
-- Previously: KV-aware routing, indexing and inference simulation for [NVIDIA Dynamo](https://github.com/ai-dynamo/dynamo), and temporal neural networks ([TENNs](/post/tenns/)) at [BrainChip](https://brainchip.com/)
-- **Physics PhD** with CS specialization @ UCSD
-- Research @ MIT in Wolfgang Ketterle's (Nobel laureate) [Dypole lab](https://dypole.mit.edu/)
-- **Physics + Math** @ UCLA (summa cum laude, done in 2 years)
+- <span class="period">Oct 2026 – present</span> **[Databricks](https://www.databricks.com/)**<br>
+  Senior Software Engineer working on large-scale LLM inference.
+- <span class="period">Feb 2025 – Oct 2026</span> **[NVIDIA](https://github.com/ai-dynamo/dynamo)**<br>
+  Senior Deep Learning Algorithm Engineer working on KV-aware routing, indexing and inference simulation for NVIDIA Dynamo.
+- <span class="period">Oct 2021 – Feb 2025</span> **[BrainChip](https://brainchip.com/)**<br>
+  Machine Learning Scientist, then Senior Machine Learning Scientist. I worked on temporal event-based neural networks ([TENNs](/post/tenns/)).
 
-[View CV](/cv/pei_cv.pdf) · <a href="/cv/pei_cv.pdf" download>Download CV</a>
+## Education and research
 
-<embed src="/cv/pei_cv.pdf" type="application/pdf" width="100%" height="800px" />
+- <span class="period">2017 – 2021</span> **UC San Diego**<br>
+  PhD in Physics with a specialization in Computational Science.
+- <span class="period">2016 – 2017</span> **MIT**<br>
+  Research in Nobel laureate Wolfgang Ketterle’s [Dypole lab](https://dypole.mit.edu/).
+- <span class="period">2014 – 2016</span> **UCLA**<br>
+  BS in Physics and Applied Mathematics, summa cum laude, completed in two years.
+
+## Full CV

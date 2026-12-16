@@ -2,28 +2,34 @@
 const input = document.getElementById('searchInput');
 const results = document.getElementById('searchResults');
 const box = document.getElementById('searchbox');
+const statusLine = document.getElementById('search-status');
+const sections = { post: 'Project', comps: 'Music', poems: 'Poem', publications: 'Math Phys Corner', cv: 'CV' };
 let engine;
 
 function render() {
     const query = input.value.trim();
     results.replaceChildren();
-    if (!engine || !query) return;
+    if (!engine) return;
+    statusLine.textContent = '';
+    if (!query) return;
 
     const matches = engine.search(query);
+    statusLine.textContent = matches.length === 0 ? 'No results found.' :
+        matches.length === 1 ? '1 result' : matches.length + ' results';
     for (const { item } of matches) {
         const row = document.createElement('li');
-        row.className = 'post-entry';
-        const title = document.createElement('header');
-        title.className = 'entry-header';
-        const inLibrary = item.permalink.includes('/publications/#');
-        title.textContent = item.title + (inLibrary ? ' · Paper' : '') + ' »';
+        const label = document.createElement('span');
+        label.className = 'result-type';
+        const url = new URL(item.permalink, document.baseURI);
+        const section = url.pathname.split('/')[1];
+        label.textContent = section === 'publications' && url.hash ? 'Paper · ' + item.summary :
+            sections[section] || 'Page';
         const link = document.createElement('a');
         link.href = item.permalink;
-        link.setAttribute('aria-label', title.textContent);
-        row.append(title, link);
+        link.append(label, item.title);
+        row.append(link);
         results.append(row);
     }
-    if (!matches.length) results.textContent = 'No results found.';
 }
 
 function loadIndex() {
@@ -40,7 +46,7 @@ function loadIndex() {
             });
             render();
         })
-        .catch(() => { results.textContent = 'Search is unavailable. Reload the page to try again.'; });
+        .catch(() => { statusLine.textContent = 'Search is unavailable. Reload the page to try again.'; });
 }
 input.addEventListener('input', render);
 box.addEventListener('keydown', event => {
@@ -58,6 +64,4 @@ box.addEventListener('keydown', event => {
     const next = index + (event.key === 'ArrowDown' ? 1 : -1);
     links[Math.max(0, Math.min(next, links.length - 1))].focus();
 });
-results.addEventListener('focusin', event => event.target.closest('li')?.classList.add('focus'));
-results.addEventListener('focusout', event => event.target.closest('li')?.classList.remove('focus'));
 loadIndex();
