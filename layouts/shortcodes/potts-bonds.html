@@ -1,0 +1,71 @@
+<figure class="potts-demo" aria-label="Four spins on a square">
+  <div class="potts-square" role="group" aria-label="Toggle bonds between the marked sites">
+    <span>x +</span>
+    <button type="button" aria-label="Bond x to z" aria-pressed="true">Open</button>
+    <span>z −</span>
+    <button type="button" aria-label="Bond x to w" aria-pressed="false">Closed</button>
+    <span class="potts-center" aria-hidden="true">q = 3</span>
+    <button type="button" aria-label="Bond z to y" aria-pressed="false">Closed</button>
+    <span>w −</span>
+    <button type="button" aria-label="Bond w to y" aria-pressed="true">Open</button>
+    <span>y +</span>
+  </div>
+  <div class="potts-data" role="status" aria-live="polite" aria-atomic="true">
+    <div>Horizontal pairing <strong>Yes</strong></div>
+    <div>Vertical pairing <strong>No</strong></div>
+    <div>Cluster colorings <strong>9</strong></div>
+    <div>Spin average <strong>1</strong></div>
+  </div>
+  <noscript>Enable JavaScript to change bonds. The initial square has two horizontal clusters.</noscript>
+</figure>
+<style>
+.potts-demo{display:flex;align-items:center;justify-content:space-evenly;flex-wrap:wrap;gap:1.2rem;background:var(--code-bg);border:1px solid var(--rule);border-radius:var(--radius);padding:1.25rem .75rem;margin:1.6em 0}
+.potts-square{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));place-items:center;width:min(100%,16rem);aspect-ratio:1;gap:.2rem}
+.potts-square span:not(.potts-center){display:grid;place-items:center;border:1px solid var(--rule);border-radius:50%;background:var(--theme);height:3.15rem;width:3.15rem;color:var(--primary);font-weight:600}
+.potts-center{color:var(--secondary);font-size:.85rem}
+.potts-square button{font:inherit;font-size:.76rem;font-weight:600;cursor:pointer;border:1px dashed var(--secondary);color:var(--secondary);border-radius:5px;width:100%;min-height:44px;line-height:1.1;padding:0}
+.potts-square button[aria-pressed=true]{background:var(--accent);color:var(--theme);border:1px solid var(--accent)}
+.potts-data{width:min(100%,16rem);font-size:.91rem;font-variant-numeric:tabular-nums}
+.potts-data div{display:flex;justify-content:space-between;align-items:baseline;gap:.4rem;padding:.55rem 0;border-bottom:1px solid var(--rule)}
+.potts-data div:last-child{color:var(--accent);border-bottom:0}
+</style>
+<script>
+(() => {
+  const demo = document.querySelector('.potts-demo');
+  const controls = [...demo.querySelectorAll('button')];
+  const fields = demo.querySelectorAll('strong');
+  // Vertices in reading order: x, z, w, y.
+  const edges = [[0,1],[0,2],[1,3],[2,3]];
+  function update() {
+    let block = [0,1,2,3];
+    controls.forEach((button, i) => {
+      const open = button.getAttribute('aria-pressed') === 'true';
+      button.textContent = open ? 'Open' : 'Closed';
+      if (!open) return;
+      const [a,b] = edges[i];
+      block = block.map(c => c === block[b] ? block[a] : c);
+    });
+    const linked = (i,j) => block[i] === block[j];
+    const horizontal = linked(0,1) && linked(2,3);
+    const vertical = linked(0,2) && linked(1,3);
+    const clusters = [...new Set(block)];
+    const count = 3 ** clusters.length;
+    // Evaluate all colorings independently of the two pairing tests.
+    let zero = 0;
+    for (let i = 0; i < count; ++i) {
+      const [x,z,w,y] = block.map(c => Math.floor(i / 3 ** clusters.indexOf(c)) % 3);
+      if ((x + y - z - w) % 3 === 0) ++zero;
+    }
+    fields[0].textContent = horizontal ? 'Yes' : 'No';
+    fields[1].textContent = vertical ? 'Yes' : 'No';
+    fields[2].textContent = count;
+    // Conjugate phases occur equally often and both have real part −1/2.
+    fields[3].textContent = (3 * zero - count) / (2 * count);
+  }
+  controls.forEach(button => button.addEventListener('click', () => {
+    button.setAttribute('aria-pressed', String(button.getAttribute('aria-pressed') !== 'true'));
+    update();
+  }));
+  update();
+})();
+</script>
