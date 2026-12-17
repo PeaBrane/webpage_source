@@ -652,6 +652,11 @@
         "date": "2026-12-10",
         "doi": "10.5281/zenodo.25042583",
         "pdf": "/files/papers/25042583.pdf",
+        "lean": {
+          "theorem": "Theorem 1",
+          "declaration": "StatMech.Tilt.nishimori_comparisons",
+          "url": "https://github.com/PeaBrane/statmech-lean/blob/a0db768e5802c08bf8a09fb0f7ddc8d817da3c6b/StatMech/Ising/Nishimori.lean#L46-L93"
+        },
         "version": "v2",
         "editions": [
           {
@@ -674,6 +679,11 @@
         "date": "2026-12-09",
         "doi": "10.5281/zenodo.25026035",
         "pdf": "/files/papers/25026035.pdf",
+        "lean": {
+          "theorem": "Theorem 2",
+          "declaration": "StatMech.FourCycle.checkerboard_cut",
+          "url": "https://github.com/PeaBrane/statmech-lean/blob/4ad47d1ebcf0bfa002b719f0587e9e771f1fe77d/StatMech/Ising/FourCycle.lean#L134-L159"
+        },
         "version": "v1"
       },
       {

@@ -10,6 +10,9 @@
   {{- $topic := .name -}}
   {{- range .papers -}}
     {{- $terms := slice .doi .arxiv .formerTitle -}}
+    {{- with .lean -}}
+      {{- $terms = $terms | append "Lean" .theorem .declaration -}}
+    {{- end -}}
     {{- range .editions -}}
       {{- $terms = $terms | append .label .url -}}
     {{- end -}}

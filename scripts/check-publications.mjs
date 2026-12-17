@@ -42,6 +42,14 @@ for (const p of papers) {
         assert(!seen.has(url), `Edition repeated on ${seen.get(url)} and ${p.id}`);
         seen.set(url, p.id);
     }
+    if (p.lean) {
+        const { theorem, declaration, url } = p.lean;
+        const pinned = /^https:\/\/github\.com\/[\w.-]+\/[\w.-]+\/blob\/[a-f0-9]{40}\/[\w./-]+\.lean#L(\d+)-L(\d+)$/.exec(url);
+        assert(pinned && +pinned[1] > 0 && +pinned[2] >= +pinned[1], `Unpinned Lean proof on ${p.id}`);
+        assert(links.includes(url) && row.body.includes('Lean · ' + theorem), `Missing Lean proof on ${p.id}`);
+        assert(declaration && row.terms.includes(declaration) && hits[0].content.includes(declaration),
+            `Lean declaration missing from search on ${p.id}`);
+    }
     if (p.related) assert(ids.has(p.related.id) && links.includes('#' + p.related.id), `Broken reference on ${p.id}`);
     if (!p.pdf) continue;
     assert(/^\/files\/(?:papers\/)?[\w-][\w.-]*\.pdf$/.test(p.pdf), `Unexpected file path for ${p.id}`);
