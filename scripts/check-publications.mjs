@@ -42,8 +42,10 @@ for (const p of papers) {
         assert(!seen.has(url), `Edition repeated on ${seen.get(url)} and ${p.id}`);
         seen.set(url, p.id);
     }
-    if (p.lean) {
-        const { theorem, declaration, url } = p.lean;
+    const proofs = p.lean ?? [];
+    assert(Array.isArray(proofs), `Invalid list of Lean proofs on ${p.id}`);
+    assert.equal(new Set(proofs.map(d => d.url)).size, proofs.length, `Duplicate Lean link on ${p.id}`);
+    for (const { theorem, declaration, url } of proofs) {
         const pinned = /^https:\/\/github\.com\/[\w.-]+\/[\w.-]+\/blob\/[a-f0-9]{40}\/[\w./-]+\.lean#L(\d+)-L(\d+)$/.exec(url);
         assert(pinned && +pinned[1] > 0 && +pinned[2] >= +pinned[1], `Unpinned Lean proof on ${p.id}`);
         assert(links.includes(url) && row.body.includes('Lean · ' + theorem), `Missing Lean proof on ${p.id}`);
