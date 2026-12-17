@@ -307,26 +307,6 @@
         ]
       },
       {
-        "id": "zenodo-24061129",
-        "title": "Dancing with frustration: short-range Ising spin glasses, what is proved, what is believed, and where proofs break",
-        "date": "2026-12-16",
-        "doi": "10.5281/zenodo.24061129",
-        "version": "v1",
-        "pdf": "/files/pei-2026-dancing-with-frustration-revised.pdf",
-        "post": "/post/dancing-with-frustration/",
-        "revised": true,
-        "editions": [
-          {
-            "label": "ResearchGate",
-            "url": "https://www.researchgate.net/publication/418213822"
-          },
-          {
-            "label": "alphaXiv",
-            "url": "https://www.alphaxiv.org/abs/2611.ising-spin-glasses-proof-limits"
-          }
-        ]
-      },
-      {
         "id": "zenodo-25119675",
         "title": "A sharp variance bound from perimeter control and a finite-size test for spin-glass order",
         "date": "2026-12-12",
@@ -1658,6 +1638,47 @@
     ]
   },
   {
+    "id": "computational-physics",
+    "name": "Computational physics",
+    "papers": [
+      {
+        "id": "arxiv-2602-19045",
+        "title": "peapods: A Rust-Accelerated Monte Carlo Package for Ising and XY Spin Systems",
+        "date": "2026-11-11",
+        "arxiv": "2602.19045v4",
+        "pdf": "/files/pei-2026-peapods.pdf",
+        "post": "/post/peapods/",
+        "note": "Describes Peapods 0.3.0, including validation on the three-dimensional Ising spin glass and the two-dimensional XY model.",
+        "editions": [
+          {
+            "label": "Code",
+            "url": "https://github.com/PeaBrane/peapods"
+          },
+          {
+            "label": "ResearchGate (earlier version)",
+            "url": "https://www.researchgate.net/publication/401133240"
+          },
+          {
+            "label": "alphaXiv",
+            "url": "https://www.alphaxiv.org/abs/2602.19045"
+          },
+          {
+            "label": "arXiv v3",
+            "url": "https://arxiv.org/abs/2602.19045v3"
+          },
+          {
+            "label": "arXiv v2",
+            "url": "https://arxiv.org/abs/2602.19045v2"
+          },
+          {
+            "label": "arXiv v1",
+            "url": "https://arxiv.org/abs/2602.19045v1"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "alg",
     "name": "Algorithms, learning & complexity",
     "papers": [
@@ -2093,6 +2114,50 @@
         ]
       },
       {
+        "id": "arxiv-2609-28503",
+        "title": "Uniform displacement bounds and Gibbs limits for periodic one-dimensional Riesz gases",
+        "date": "2026-11-03",
+        "arxiv": "2609.28503v1",
+        "pdf": "/files/pei-2026-periodic-riesz-gases.pdf",
+        "revised": true,
+        "editions": [
+          {
+            "label": "ResearchGate",
+            "url": "https://www.researchgate.net/publication/414738031"
+          },
+          {
+            "label": "alphaXiv",
+            "url": "https://www.alphaxiv.org/abs/2609.28503"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lecture-notes",
+    "name": "Lecture notes & guides",
+    "papers": [
+      {
+        "id": "zenodo-24061129",
+        "title": "Dancing with frustration: short-range Ising spin glasses, what is proved, what is believed, and where proofs break",
+        "date": "2026-12-16",
+        "doi": "10.5281/zenodo.24061129",
+        "version": "v1",
+        "pdf": "/files/pei-2026-dancing-with-frustration-revised.pdf",
+        "post": "/post/dancing-with-frustration/",
+        "revised": true,
+        "editions": [
+          {
+            "label": "ResearchGate",
+            "url": "https://www.researchgate.net/publication/418213822"
+          },
+          {
+            "label": "alphaXiv",
+            "url": "https://www.alphaxiv.org/abs/2611.ising-spin-glasses-proof-limits"
+          }
+        ]
+      },
+      {
         "id": "zenodo-24406135",
         "title": "A roadmap of the claimed Lean proof of the Riemann hypothesis and GRH for Dirichlet L-functions",
         "date": "2026-11-20",
@@ -2108,24 +2173,6 @@
           {
             "label": "Zenodo v1",
             "url": "https://doi.org/10.5281/zenodo.24405361"
-          }
-        ]
-      },
-      {
-        "id": "arxiv-2609-28503",
-        "title": "Uniform displacement bounds and Gibbs limits for periodic one-dimensional Riesz gases",
-        "date": "2026-11-03",
-        "arxiv": "2609.28503v1",
-        "pdf": "/files/pei-2026-periodic-riesz-gases.pdf",
-        "revised": true,
-        "editions": [
-          {
-            "label": "ResearchGate",
-            "url": "https://www.researchgate.net/publication/414738031"
-          },
-          {
-            "label": "alphaXiv",
-            "url": "https://www.alphaxiv.org/abs/2609.28503"
           }
         ]
       }
