@@ -1393,6 +1393,12 @@
     "name": "Quantum physics & information",
     "papers": [
       {
+        "id": "quantum-echoes",
+        "title": "A classically solvable family of eight-point quantum echoes on a square lattice",
+        "date": "2026-12-16",
+        "pdf": "/files/pei-2026-quantum-echoes.pdf"
+      },
+      {
         "id": "css-ising-pathwidth",
         "title": "Exact CSS decoding and Ising marginal maximization at bounded pathwidth",
         "date": "2026-12-16",
