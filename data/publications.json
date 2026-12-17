@@ -4,6 +4,13 @@
     "name": "Potts models & random clusters",
     "papers": [
       {
+        "id": "percolation-local-tilts",
+        "title": "Detecting a local change of cluster weight at percolation",
+        "date": "2026-12-17",
+        "pdf": "/files/pei-2026-percolation-local-tilts.pdf",
+        "note": "Near fair bond percolation, a change visible in the full graph can escape detection by any procedure that reads a vanishing fraction of the bonds on average."
+      },
+      {
         "id": "fk-ising-pairing",
         "title": "A positive kernel for four-point FK-Ising connectivities",
         "date": "2026-12-16",
@@ -1641,6 +1648,32 @@
     "id": "computational-physics",
     "name": "Computational physics",
     "papers": [
+      {
+        "id": "continuous-q-reweighting",
+        "title": "Choosing a step in continuous q for random-cluster reweighting",
+        "date": "2026-12-17",
+        "pdf": "/files/pei-2026-continuous-q-reweighting.pdf",
+        "note": "A pilot run helps choose how far to move in q when reusing sampled graphs. The study tests 160 runs at five cluster weights, including q = 2.5.",
+        "editions": [
+          {
+            "label": "Code and data",
+            "url": "https://github.com/PeaBrane/peapods/tree/caf12c225750b796076741cb35a94e3da89a94ee/validation/fk_critical"
+          }
+        ]
+      },
+      {
+        "id": "random-cluster-fluctuations",
+        "title": "Bond and cluster fluctuations in critical random-cluster simulations",
+        "date": "2026-12-17",
+        "pdf": "/files/pei-2026-random-cluster-fluctuations.pdf",
+        "note": "On the same graphs, bond counts and a combination of bond and cluster counts show different persistence. The comparison spans three block lengths and two update algorithms.",
+        "editions": [
+          {
+            "label": "Code and data",
+            "url": "https://github.com/PeaBrane/peapods/blob/caf12c225750b796076741cb35a94e3da89a94ee/validation/fk_critical/README.md"
+          }
+        ]
+      },
       {
         "id": "arxiv-2602-19045",
         "title": "peapods: A Rust-Accelerated Monte Carlo Package for Ising and XY Spin Systems",
