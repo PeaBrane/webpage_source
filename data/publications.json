@@ -2171,6 +2171,13 @@
     "name": "Lecture notes & guides",
     "papers": [
       {
+        "id": "arithmetic-tensor-geometry",
+        "title": "From einsum to arithmetic tensor geometry",
+        "date": "2026-12-18",
+        "pdf": "/files/pei-2026-arithmetic-tensor-geometry.pdf",
+        "note": "Can pairs of wires along the sides of a square reproduce a crossing? These illustrated lecture notes use Strassen’s asymptotic spectrum to show what cut ranks miss and how the bound survives rounding and divisibility errors."
+      },
+      {
         "id": "zenodo-24061129",
         "title": "Dancing with frustration: short-range Ising spin glasses, what is proved, what is believed, and where proofs break",
         "date": "2026-12-16",
