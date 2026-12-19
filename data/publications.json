@@ -2175,7 +2175,7 @@
         "title": "Rewriting tensor networks: arithmetic tensor geometry in index notation",
         "date": "2026-12-18",
         "pdf": "/files/pei-2026-arithmetic-tensor-geometry.pdf",
-        "note": "Can you uncross two wires and still read the right entry from a table? These illustrated lecture notes use Einstein summation and network diagrams to show where rank tests fall short and how a geometric bound survives rounding and wraparound."
+        "note": "Can you uncross two wires and still read the right entry from a table? These illustrated notes use Einstein summation to explain rank, geometric bounds and arithmetic errors. Pages 6–8 follow three lookup tables that turn 1,000 settings of a triangle into sixteen ways to agree."
       },
       {
         "id": "zenodo-24061129",
