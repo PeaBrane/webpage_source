@@ -1128,21 +1128,6 @@
         ]
       },
       {
-        "id": "zenodo-24062185",
-        "title": "The joint gluing inequality in the language of Green's functions: An exposition of a proof by OpenAI",
-        "date": "2026-11-08",
-        "doi": "10.5281/zenodo.24062185",
-        "version": "v1",
-        "pdf": "/files/pei-2026-gluing-green-functions.pdf",
-        "post": "/post/gluing-green-functions/",
-        "editions": [
-          {
-            "label": "alphaXiv",
-            "url": "https://www.alphaxiv.org/abs/2611.joint-gluing-green-functions"
-          }
-        ]
-      },
-      {
         "id": "arxiv-2609-30330",
         "title": "Macroscopic freezing of a vector Gaussian free field conditioned to avoid a ball",
         "date": "2026-09-24",
@@ -2263,6 +2248,21 @@
         ]
       },
       {
+        "id": "zenodo-24434389",
+        "title": "An Exposition of Proof Techniques in Mathematical Physics: Lattice Models, Percolation and Disorder",
+        "date": "2026-11-22",
+        "doi": "10.5281/zenodo.24434389",
+        "version": "v2",
+        "note": "A 323-page handbook with worked examples and exercises on proof methods for lattice models, percolation and disorder.",
+        "editions": [
+          {
+            "label": "Zenodo v1",
+            "url": "https://doi.org/10.5281/zenodo.24433713"
+          }
+        ],
+        "pdf": "/files/pei-2026-exposition-proof-techniques-mathematical-physics.pdf"
+      },
+      {
         "id": "zenodo-24406135",
         "title": "A roadmap of the claimed Lean proof of the Riemann hypothesis and GRH for Dirichlet L-functions",
         "date": "2026-11-20",
@@ -2280,6 +2280,33 @@
             "url": "https://doi.org/10.5281/zenodo.24405361"
           }
         ]
+      },
+      {
+        "id": "zenodo-24062185",
+        "title": "The joint gluing inequality in the language of Green's functions: An exposition of a proof by OpenAI",
+        "date": "2026-11-08",
+        "doi": "10.5281/zenodo.24062185",
+        "version": "v1",
+        "pdf": "/files/pei-2026-gluing-green-functions.pdf",
+        "post": "/post/gluing-green-functions/",
+        "editions": [
+          {
+            "label": "alphaXiv",
+            "url": "https://www.alphaxiv.org/abs/2611.joint-gluing-green-functions"
+          }
+        ]
+      },
+      {
+        "id": "percolation-seeds-to-infinity",
+        "title": "From a Seed to an Infinite Cluster",
+        "date": "2026-10-08",
+        "pdf": "/files/bond-percolation-visual-story.pdf",
+        "post": "/post/percolation-seeds-to-infinity/",
+        "note": "A 14-page illustrated guide to how local crossings yield infinite growth in the cubic-lattice percolation argument.",
+        "related": {
+          "id": "zenodo-24062185",
+          "label": "Gluing proof exposition"
+        }
       }
     ]
   }
