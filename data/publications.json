@@ -1411,6 +1411,17 @@
     "name": "Quantum physics & information",
     "papers": [
       {
+        "id": "crossing-cancellation",
+        "title": "The cost of cancellation in tensor crossings",
+        "date": "2026-12-18",
+        "pdf": "/files/pei-2026-crossing-cancellation.pdf",
+        "note": "Working paper, v1. How much can two large terms cancel when they replace a pair of crossing wires? Commuting swaps give matching width exponents for a range of cancellation budgets. Includes a quantum state approximation and a random-bond Ising example. The proofs await independent review.",
+        "related": {
+          "id": "arithmetic-tensor-geometry",
+          "label": "Illustrated introduction"
+        }
+      },
+      {
         "id": "quantum-echoes",
         "title": "A classically solvable family of eight-point quantum echoes on a square lattice",
         "date": "2026-12-16",
