@@ -39,6 +39,13 @@
             "label": "alphaXiv",
             "url": "https://www.alphaxiv.org/abs/2612.spin-generated-potts-conformal-field-theory"
           }
+        ],
+        "lean": [
+          {
+            "theorem": "Conditional uniqueness from fusion data",
+            "declaration": "StatMech.ThreeState.correlations_unique_of_fusion",
+            "url": "https://github.com/PeaBrane/statmech-lean/blob/9e7f3c48d182c0f5be075f17284dd1154e01b873/StatMech/CFT/Fusion.lean#L84-L97"
+          }
         ]
       },
       {
@@ -670,6 +677,16 @@
             "theorem": "Theorem 1",
             "declaration": "StatMech.Tilt.nishimori_comparisons",
             "url": "https://github.com/PeaBrane/statmech-lean/blob/a0db768e5802c08bf8a09fb0f7ddc8d817da3c6b/StatMech/Ising/Nishimori.lean#L46-L93"
+          },
+          {
+            "theorem": "Theorem 2 · alignment",
+            "declaration": "StatMech.Tilt.alignment_comparison",
+            "url": "https://github.com/PeaBrane/statmech-lean/blob/9e7f3c48d182c0f5be075f17284dd1154e01b873/StatMech/Ising/CutComparison.lean#L129-L140"
+          },
+          {
+            "theorem": "Theorem 2 · exponential tests",
+            "declaration": "StatMech.Tilt.cut_test_comparison",
+            "url": "https://github.com/PeaBrane/statmech-lean/blob/9e7f3c48d182c0f5be075f17284dd1154e01b873/StatMech/Ising/CutComparison.lean#L148-L189"
           }
         ],
         "version": "v2",
@@ -1173,6 +1190,18 @@
             "label": "alphaXiv",
             "url": "https://www.alphaxiv.org/abs/2609.14201"
           }
+        ],
+        "lean": [
+          {
+            "theorem": "Conditional independent-disorder comparison",
+            "declaration": "StatMech.XY.independent_comparison",
+            "url": "https://github.com/PeaBrane/statmech-lean/blob/9e7f3c48d182c0f5be075f17284dd1154e01b873/StatMech/XY/Comparison.lean#L105-L115"
+          },
+          {
+            "theorem": "Conditional bond dilution comparison",
+            "declaration": "StatMech.XY.dilution_comparison",
+            "url": "https://github.com/PeaBrane/statmech-lean/blob/9e7f3c48d182c0f5be075f17284dd1154e01b873/StatMech/XY/Dilution.lean#L30-L63"
+          }
         ]
       }
     ]
@@ -1204,6 +1233,13 @@
           {
             "label": "alphaXiv",
             "url": "https://www.alphaxiv.org/abs/2611.01490"
+          }
+        ],
+        "lean": [
+          {
+            "theorem": "Theorem 1.1",
+            "declaration": "Peapods.LongRange.Kernel.main",
+            "url": "https://github.com/PeaBrane/statmech-lean/blob/9e7f3c48d182c0f5be075f17284dd1154e01b873/StatMech/Percolation/LongRange/Main.lean#L53-L58"
           }
         ]
       },
@@ -2211,6 +2247,13 @@
           {
             "label": "alphaXiv",
             "url": "https://www.alphaxiv.org/abs/2609.28503"
+          }
+        ],
+        "lean": [
+          {
+            "theorem": "Theorem 1 · Palm-density displacement bounds",
+            "declaration": "Peapods.NegativeRiesz.uniform_particle_displacements",
+            "url": "https://github.com/PeaBrane/statmech-lean/blob/9e7f3c48d182c0f5be075f17284dd1154e01b873/StatMech/Riesz/Main.lean#L59-L104"
           }
         ]
       }
