@@ -1,4 +1,8 @@
 .papers [hidden] { display: none; }
+.subject-count {
+    flex-shrink: 0;
+    white-space: nowrap;
+}
 .paper-group + .paper-group { margin-top: 56px; }
 .paper:target { background: color-mix(in srgb, var(--accent) 10%, transparent); }
 .papers-up, #no-papers button {
