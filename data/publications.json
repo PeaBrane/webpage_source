@@ -1411,6 +1411,28 @@
     "name": "Quantum physics & information",
     "papers": [
       {
+        "id": "diffuse-retrieval",
+        "title": "Nearly uniform queries and the precision cost of modular retrieval",
+        "date": "2026-12-18",
+        "pdf": "/files/pei-2026-diffuse-retrieval.pdf",
+        "note": "Working paper, v1. A counterexample to Feng’s question about nearly uniform queries, a smaller upper bound on fractional precision, and an exact decay exponent at sublinear precision. The latter two results assume the cited geometric theorems. Drafted and checked with Codex. Awaiting human review.",
+        "related": {
+          "id": "modular-crossing",
+          "label": "Companion paper"
+        }
+      },
+      {
+        "id": "modular-crossing",
+        "title": "Modular tensor crossings and the Ising checkerboard",
+        "date": "2026-12-18",
+        "pdf": "/files/pei-2026-modular-crossing.pdf",
+        "note": "Working paper, v1. How many products does it take to represent two independent Ising samples split into black and white spins? Under the cited crossing theorems, the width exponent is √2 times an entropy per black site. Drafted and checked with Codex. Awaiting human review.",
+        "related": {
+          "id": "arithmetic-tensor-geometry",
+          "label": "Illustrated introduction"
+        }
+      },
+      {
         "id": "crossing-cancellation",
         "title": "The cost of cancellation in tensor crossings",
         "date": "2026-12-18",
