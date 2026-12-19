@@ -52,6 +52,12 @@ for (const p of papers) {
         assert(declaration && row.terms.includes(declaration) && hits[0].content.includes(declaration),
             `Lean declaration missing from search on ${p.id}`);
     }
+    if (p.video) {
+        const { url, label } = p.video;
+        const target = new URL(url);
+        assert(target.protocol === 'https:' && !target.username && !target.password, `Check video URL for ${p.id}`);
+        assert(label && links.includes(url) && row.body.includes(label), `Missing video link on ${p.id}`);
+    }
     if (p.related) assert(ids.has(p.related.id) && links.includes('#' + p.related.id), `Broken reference on ${p.id}`);
     if (!p.pdf) continue;
     assert(/^\/files\/(?:papers\/)?[\w-][\w.-]*\.pdf$/.test(p.pdf), `Unexpected file path for ${p.id}`);

@@ -2288,6 +2288,10 @@
         "doi": "10.5281/zenodo.24062185",
         "version": "v1",
         "pdf": "/files/pei-2026-gluing-green-functions.pdf",
+        "video": {
+          "label": "Watch gluing chapter",
+          "url": "https://www.youtube.com/watch?v=MIpnHoLF5vE&t=272s"
+        },
         "post": "/post/gluing-green-functions/",
         "editions": [
           {

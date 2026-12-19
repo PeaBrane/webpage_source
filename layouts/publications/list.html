@@ -42,6 +42,7 @@
               {{ with .formerTitle }}<p class="paper-note">Previously titled <em>{{ . }}</em>.</p>{{ end }}
               <div class="paper-links text-links">
                 {{ if .pdf }}<a href="{{ .pdf }}">{{ if .revised }}Revised {{ end }}PDF</a>{{ end }}
+                {{ with .video }}<a href="{{ .url }}">{{ .label }}</a>{{ end }}
                 {{ with .post }}<a href="{{ . }}">Blog post</a>{{ end }}
                 {{ range .lean }}<a href="{{ .url }}" title="{{ .declaration }}">Lean · {{ .theorem }}</a>{{ end }}
                 {{ if .arxiv }}<a href="https://arxiv.org/abs/{{ .arxiv }}">{{ if .revised }}Earlier {{ end }}arXiv {{ .arxiv }}</a>{{ end }}
