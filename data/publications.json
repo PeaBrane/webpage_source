@@ -8,14 +8,18 @@
         "title": "Detecting a local change of cluster weight at percolation",
         "date": "2026-12-17",
         "pdf": "/files/pei-2026-percolation-local-tilts.pdf",
-        "note": "Near fair bond percolation, a change visible in the full graph can escape detection by any procedure that reads a vanishing fraction of the bonds on average."
+        "note": "Near fair bond percolation, a change visible in the full graph can escape detection by any procedure that reads a vanishing fraction of the bonds on average.",
+        "doi": "10.5281/zenodo.25422888",
+        "version": "v1"
       },
       {
         "id": "fk-ising-pairing",
         "title": "A positive kernel for four-point FK-Ising connectivities",
         "date": "2026-12-16",
         "pdf": "/files/pei-2026-fk-ising-pairing.pdf",
-        "post": "/post/fk-ising-pairing/"
+        "post": "/post/fk-ising-pairing/",
+        "doi": "10.5281/zenodo.25422900",
+        "version": "v1"
       },
       {
         "id": "zenodo-25277965",
@@ -62,35 +66,45 @@
         "title": "Convergent operator products for planar random-cluster connectivities",
         "date": "2026-12-16",
         "pdf": "/files/pei-2026-fk-operator-products.pdf",
-        "post": "/post/fk-operator-products/"
+        "post": "/post/fk-operator-products/",
+        "doi": "10.5281/zenodo.25422902",
+        "version": "v1"
       },
       {
         "id": "fk-radial-spectrum",
         "title": "A discrete radial spectrum for planar random-cluster connectivities",
         "date": "2026-12-16",
         "pdf": "/files/pei-2026-fk-radial-spectrum.pdf",
-        "post": "/post/fk-radial-spectrum/"
+        "post": "/post/fk-radial-spectrum/",
+        "doi": "10.5281/zenodo.25422906",
+        "version": "v1"
       },
       {
         "id": "fk-thermal-logarithms",
         "title": "Thermal degeneracy and logarithmic correlations in the critical random-cluster model",
         "date": "2026-12-16",
         "pdf": "/files/pei-2026-fk-thermal-logarithms.pdf",
-        "post": "/post/fk-thermal-logarithms/"
+        "post": "/post/fk-thermal-logarithms/",
+        "doi": "10.5281/zenodo.25422908",
+        "version": "v1"
       },
       {
         "id": "fk-cluster-measures",
         "title": "From point connectivities to cluster measures in the planar random-cluster model",
         "date": "2026-12-16",
         "pdf": "/files/pei-2026-fk-cluster-measures.pdf",
-        "post": "/post/fk-cluster-measures/"
+        "post": "/post/fk-cluster-measures/",
+        "doi": "10.5281/zenodo.25422913",
+        "version": "v1"
       },
       {
         "id": "potts-four-state-logarithms",
         "title": "Quadratic logarithms in the geometric sector of the four-state Potts model",
         "date": "2026-12-16",
         "pdf": "/files/pei-2026-potts-four-state-logarithms.pdf",
-        "post": "/post/potts-four-state-logarithms/"
+        "post": "/post/potts-four-state-logarithms/",
+        "doi": "10.5281/zenodo.25422917",
+        "version": "v1"
       },
       {
         "id": "zenodo-25266655",
@@ -1186,7 +1200,9 @@
         "id": "weighted-wheel-forests",
         "title": "Strict negative correlation for random forests on weighted wheels",
         "date": "2026-12-16",
-        "pdf": "/files/pei-2026-weighted-wheel-forests.pdf"
+        "pdf": "/files/pei-2026-weighted-wheel-forests.pdf",
+        "doi": "10.5281/zenodo.25422921",
+        "version": "v1"
       },
       {
         "id": "arxiv-2611-01490",
@@ -1211,7 +1227,9 @@
         "title": "The logarithmic stress partner of critical square-bond percolation",
         "date": "2026-12-16",
         "pdf": "/files/pei-2026-percolation-stress.pdf",
-        "post": "/post/percolation-stress/"
+        "post": "/post/percolation-stress/",
+        "doi": "10.5281/zenodo.25422926",
+        "version": "v1"
       },
       {
         "id": "zenodo-25218494",
@@ -1419,7 +1437,9 @@
         "related": {
           "id": "modular-crossing",
           "label": "Companion paper"
-        }
+        },
+        "doi": "10.5281/zenodo.25422891",
+        "version": "v1"
       },
       {
         "id": "modular-crossing",
@@ -1430,7 +1450,9 @@
         "related": {
           "id": "arithmetic-tensor-geometry",
           "label": "Illustrated introduction"
-        }
+        },
+        "doi": "10.5281/zenodo.25422930",
+        "version": "v1"
       },
       {
         "id": "crossing-cancellation",
@@ -1441,13 +1463,17 @@
         "related": {
           "id": "arithmetic-tensor-geometry",
           "label": "Illustrated introduction"
-        }
+        },
+        "doi": "10.5281/zenodo.25422934",
+        "version": "v1"
       },
       {
         "id": "quantum-echoes",
         "title": "A classically solvable family of eight-point quantum echoes on a square lattice",
         "date": "2026-12-16",
-        "pdf": "/files/pei-2026-quantum-echoes.pdf"
+        "pdf": "/files/pei-2026-quantum-echoes.pdf",
+        "doi": "10.5281/zenodo.25422936",
+        "version": "v1"
       },
       {
         "id": "css-ising-pathwidth",
@@ -1457,7 +1483,9 @@
         "related": {
           "id": "zenodo-25134109",
           "label": "Logical parities"
-        }
+        },
+        "doi": "10.5281/zenodo.25422940",
+        "version": "v1"
       },
       {
         "id": "zenodo-24042558",
@@ -1692,7 +1720,9 @@
             "label": "Code and data",
             "url": "https://github.com/PeaBrane/peapods/tree/caf12c225750b796076741cb35a94e3da89a94ee/validation/fk_critical"
           }
-        ]
+        ],
+        "doi": "10.5281/zenodo.25422945",
+        "version": "v1"
       },
       {
         "id": "random-cluster-fluctuations",
@@ -1705,7 +1735,9 @@
             "label": "Code and data",
             "url": "https://github.com/PeaBrane/peapods/blob/caf12c225750b796076741cb35a94e3da89a94ee/validation/fk_critical/README.md"
           }
-        ]
+        ],
+        "doi": "10.5281/zenodo.25422950",
+        "version": "v1"
       },
       {
         "id": "arxiv-2602-19045",
