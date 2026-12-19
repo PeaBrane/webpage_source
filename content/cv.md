@@ -9,11 +9,11 @@ pdf = "/cv/pei_cv.pdf"
 ## Experience
 
 - <span class="period">Oct 2026 – present</span> **[Databricks](https://www.databricks.com/)**<br>
-  Senior Software Engineer working on large-scale LLM inference.
+  Work on request routing and scheduling, KV-cache management, and simulation for large-scale LLM serving.
 - <span class="period">Feb 2025 – Oct 2026</span> **[NVIDIA](https://github.com/ai-dynamo/dynamo)**<br>
-  Senior Deep Learning Algorithm Engineer working on KV-aware routing, indexing and inference simulation for NVIDIA Dynamo.
+  Built KV-aware routing and cache indexing for [Dynamo](/post/dynamo/) and helped build [DynoSim](/post/dynosim/) to replay inference workloads without GPUs.
 - <span class="period">Oct 2021 – Feb 2025</span> **[BrainChip](https://brainchip.com/)**<br>
-  Machine Learning Scientist, then Senior Machine Learning Scientist. I worked on temporal event-based neural networks ([TENNs](/post/tenns/)).
+  Co-invented [temporal event-based neural networks](/post/tenns/) for edge hardware and built models for event-camera eye tracking and real-time speech enhancement.
 
 ## Education and research
 
