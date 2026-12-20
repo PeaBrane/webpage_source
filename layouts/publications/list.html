@@ -6,8 +6,6 @@
   <header class="papers-heading site-heading">
     <p class="papers-kicker kicker">Yan Ru Pei <span aria-hidden="true"> / </span> Papers &amp; lecture notes</p>
     <h1>{{ .Title }}</h1>
-    <p>Research papers, lecture notes and reading guides, grouped by subject. Each title opens the PDF hosted here when available. Other editions are linked alongside it. Version numbers are specific to each archive.</p>
-    <p class="papers-disclosure disclosure">I use AI tools in my research and writing. These preprints include work that has not been peer reviewed.</p>
   </header>
   <div class="papers-grid directory">
     <div class="papers-index directory-nav">
@@ -39,7 +37,6 @@
             <div>
               <h3><a href="{{ $main }}">{{ .title }}</a></h3>
               {{ with .note }}<p class="paper-note">{{ . }}</p>{{ end }}
-              {{ with .formerTitle }}<p class="paper-note">Previously titled <em>{{ . }}</em>.</p>{{ end }}
               <div class="paper-links text-links">
                 {{ if .pdf }}<a href="{{ .pdf }}">{{ if .revised }}Revised {{ end }}PDF</a>{{ end }}
                 {{ with .video }}<a href="{{ .url }}">{{ .label }}</a>{{ end }}

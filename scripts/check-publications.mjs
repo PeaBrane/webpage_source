@@ -26,6 +26,13 @@ for (const p of papers) {
     const hits = index.filter(i => i.permalink.endsWith('/publications/#' + p.id));
     assert.equal(hits.length, 1, `Search entry count for ${p.id}`);
     assert.equal(hits[0].title, p.title);
+    assert(p.note?.trim(), `Describe the result for ${p.id} in one or two short sentences`);
+    const notes = [...row.body.matchAll(/<p class="?paper-note"?>([\s\S]*?)<\/p>/g)];
+    assert.equal(notes.length, 1, `Expected one description for ${p.id}`);
+    const description = notes[0][1].replace(/&#(\d+);/g, (_, code) => String.fromCodePoint(Number(code)))
+        .replaceAll('&lt;', '<').replaceAll('&gt;', '>').replaceAll('&amp;', '&');
+    assert.equal(description, p.note, `Stale description for ${p.id}`);
+    assert(hits[0].content.includes(p.note), `Description missing from search for ${p.id}`);
     const links = [...row.body.matchAll(/\bhref=["']?([^\s"'<>]+)/g)].map(m => m[1].replaceAll('&amp;', '&'));
     const editions = (p.editions ?? []).map(e => e.url);
     const arxiv = p.arxiv && 'https://arxiv.org/abs/' + p.arxiv;
