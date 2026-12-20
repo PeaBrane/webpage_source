@@ -1,0 +1,39 @@
+{{ define "main" }}
+{{ $p := .Params.paper }}
+<article class="paper-detail page-frame reading-width">
+  <header class="site-heading">
+    <nav class="kicker" aria-label="Publication directory">
+      <a href="{{ "publications/" | relURL }}#{{ $p.id }}">Math Phys Corner</a>
+      <span aria-hidden="true">/</span>
+      <a href="{{ "publications/" | relURL }}#{{ .Params.subjectid }}">{{ .Params.subject }}</a>
+    </nav>
+    <h1>{{ .Title }}</h1>
+    <p class="paper-byline">{{ delimit $p.authors ", " }} <span aria-hidden="true">·</span>
+      <time datetime="{{ $p.date }}">{{ .Date.Format "2 January 2006" }}</time>{{ if $p.revised }} · Revised edition{{ end }}</p>
+    <div class="paper-actions text-links">{{ partial "paper-links.html" $p }}</div>
+  </header>
+  <p class="paper-summary">{{ $p.note }}</p>
+  <section class="paper-abstract post-content">
+    <h2>{{ if $p.overview }}Overview{{ else }}Abstract{{ end }}</h2>
+    {{ range split $p.abstract "\n\n" }}<p>{{ . }}</p>{{ end }}
+  </section>
+  <dl class="paper-facts">
+    <dt>Keywords</dt>
+    <dd>{{ delimit $p.keywords " · " }}</dd>
+    {{ with $p.doi }}
+      <dt>{{ if $p.revised }}Earlier DOI{{ else }}DOI{{ end }}</dt>
+      <dd><a href="https://doi.org/{{ . }}">{{ . }}</a></dd>
+    {{ end }}
+    {{ with $p.formertitle }}
+      <dt>Earlier title</dt><dd>{{ . }}</dd>
+    {{ end }}
+  </dl>
+  {{ $related := partial "related-papers.html" . }}
+  {{ with $related }}
+    <nav class="paper-more" aria-label="Related papers">
+      <h2 class="section-title">Related papers</h2>
+      {{ range . }}<a href="{{ .page }}">{{ .title }}</a>{{ end }}
+    </nav>
+  {{ end }}
+</article>
+{{ end }}

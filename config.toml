@@ -8,6 +8,14 @@ enableRobotsTXT = true
 
 locale = "en"
 
+# Keep PaperMod's default structured data for everything except scholarly papers.
+[[module.mounts]]
+  source = "layouts"
+  target = "layouts"
+[[module.mounts]]
+  source = "themes/PaperMod/layouts/partials/templates/schema_json.html"
+  target = "layouts/partials/papermod-schema.html"
+
 [pagination]
   pagerSize = 10
 

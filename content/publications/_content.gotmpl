@@ -1,0 +1,24 @@
+{{- range $group := hugo.Data.publications -}}
+  {{- range $paper := $group.papers -}}
+    {{- /* Hugo normalizes parameter keys in place. Keep the catalog's original field names. */ -}}
+    {{- $params := dict
+      "paper" ($paper | jsonify | transform.Unmarshal)
+      "subject" $group.name
+      "subjectID" $group.id
+      "author" $paper.authors
+      "keywords" $paper.keywords
+      "math" (strings.Contains $paper.abstract "\\(")
+      "searchHidden" true
+    -}}
+    {{- $.AddPage (dict
+      "path" $paper.id
+      "url" $paper.page
+      "title" $paper.title
+      "dates" (dict "date" (time.AsTime $paper.date))
+      "build" (dict "list" "local" "render" "always")
+      "description" $paper.note
+      "type" "publications"
+      "params" $params
+    ) -}}
+  {{- end -}}
+{{- end -}}

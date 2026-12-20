@@ -9,14 +9,14 @@
 {{- range hugo.Data.publications -}}
   {{- $topic := .name -}}
   {{- range .papers -}}
-    {{- $terms := slice .doi .arxiv .formerTitle .note -}}
+    {{- $terms := slice .doi .arxiv .formerTitle .note .abstract (delimit .authors " ") (delimit .keywords " ") -}}
     {{- range .lean -}}
       {{- $terms = $terms | append "Lean" .theorem .declaration -}}
     {{- end -}}
     {{- range .editions -}}
       {{- $terms = $terms | append .label .url -}}
     {{- end -}}
-    {{- $index = $index | append (dict "title" .title "permalink" (printf "%s#%s" $library.Permalink .id) "summary" $topic "content" (delimit $terms " ")) -}}
+    {{- $index = $index | append (dict "kind" "paper" "title" .title "permalink" (.page | absURL) "summary" $topic "content" (delimit $terms " ")) -}}
   {{- end -}}
 {{- end -}}
 {{- $index | jsonify -}}

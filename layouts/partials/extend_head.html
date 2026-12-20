@@ -14,8 +14,10 @@
   {{- with resources.Get "css/publications.css" | minify | fingerprint }}
 <link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">
   {{- end }}
+  {{- if .IsSection }}
   {{- with resources.Get "js/publications.js" | minify | fingerprint }}
 <script defer src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}"></script>
+  {{- end }}
   {{- end }}
 {{- end }}
 {{- with .Params.youtube_id }}

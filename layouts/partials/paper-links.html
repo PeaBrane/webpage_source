@@ -1,0 +1,7 @@
+{{- with .pdf }}<a href="{{ . }}">{{ if $.revised }}Revised {{ end }}PDF</a>{{ end }}
+{{- with .video }}<a href="{{ .url }}">{{ .label }}</a>{{ end }}
+{{- with .post }}<a href="{{ . }}">Blog post</a>{{ end }}
+{{- range .lean }}<a href="{{ .url }}" title="{{ .declaration }}">Lean · {{ .theorem }}</a>{{ end }}
+{{- with .arxiv }}<a href="https://arxiv.org/abs/{{ . }}">{{ if $.revised }}Earlier {{ end }}arXiv {{ . }}</a>{{ end }}
+{{- with .doi }}<a href="https://doi.org/{{ . }}">{{ if $.revised }}Earlier {{ end }}Zenodo{{ with $.version }} {{ . }}{{ end }}</a>{{ end }}
+{{- range .editions }}<a href="{{ .url }}">{{ .label }}</a>{{ end }}

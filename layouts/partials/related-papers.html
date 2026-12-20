@@ -1,0 +1,19 @@
+{{- $paper := .Params.paper -}}
+{{- $keywords := apply $paper.keywords "lower" "." -}}
+{{- $matches := slice -}}
+{{- range $group := hugo.Data.publications -}}
+  {{- range $other := $group.papers -}}
+    {{- if ne $other.id $paper.id -}}
+      {{- $score := 0 -}}
+      {{- if or (eq $paper.related.id $other.id) (eq $other.related.id $paper.id) -}}
+        {{- $score = 100 -}}
+      {{- else if eq $group.id $.Params.subjectid -}}
+        {{- $score = len (intersect $keywords (apply $other.keywords "lower" ".")) -}}
+      {{- end -}}
+      {{- if ge $score 2 -}}
+        {{- $matches = $matches | append (dict "score" $score "page" $other.page "title" $other.title) -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return first 3 (sort $matches "score" "desc") -}}

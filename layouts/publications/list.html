@@ -27,24 +27,13 @@
         <h2 class="section-title" id="heading-{{ .id }}">{{ .name }}</h2>
         <ul>
           {{ range .papers }}
-          {{ $main := .pdf | default "" }}
-          {{ if not $main }}
-            {{ if .arxiv }}{{ $main = printf "https://arxiv.org/abs/%s" .arxiv }}
-            {{ else }}{{ $main = printf "https://doi.org/%s" .doi }}{{ end }}
-          {{ end }}
-          <li class="paper" id="{{ .id }}" data-terms="{{ .doi | default "" }} {{ .arxiv | default "" }} {{ .formerTitle | default "" }}{{ range .editions }} {{ .url }}{{ end }}{{ range .lean }} Lean {{ .theorem }} {{ .declaration }}{{ end }}">
+          <li class="paper" id="{{ .id }}" data-terms="{{ delimit .authors " " }} {{ delimit .keywords " " }} {{ .doi | default "" }} {{ .arxiv | default "" }} {{ .formerTitle | default "" }}{{ range .editions }} {{ .url }}{{ end }}{{ range .lean }} Lean {{ .theorem }} {{ .declaration }}{{ end }}">
             <time datetime="{{ .date }}">{{ dateFormat "02 Jan 2006" .date }}</time>
             <div>
-              <h3><a href="{{ $main }}">{{ .title }}</a></h3>
+              <h3><a href="{{ .page }}">{{ .title }}</a></h3>
               {{ with .note }}<p class="paper-note">{{ . }}</p>{{ end }}
               <div class="paper-links text-links">
-                {{ if .pdf }}<a href="{{ .pdf }}">{{ if .revised }}Revised {{ end }}PDF</a>{{ end }}
-                {{ with .video }}<a href="{{ .url }}">{{ .label }}</a>{{ end }}
-                {{ with .post }}<a href="{{ . }}">Blog post</a>{{ end }}
-                {{ range .lean }}<a href="{{ .url }}" title="{{ .declaration }}">Lean · {{ .theorem }}</a>{{ end }}
-                {{ if .arxiv }}<a href="https://arxiv.org/abs/{{ .arxiv }}">{{ if .revised }}Earlier {{ end }}arXiv {{ .arxiv }}</a>{{ end }}
-                {{ if .doi }}<a href="https://doi.org/{{ .doi }}">{{ if .revised }}Earlier {{ end }}Zenodo{{ with .version }} {{ . }}{{ end }}</a>{{ end }}
-                {{ range .editions }}<a href="{{ .url }}">{{ .label }}</a>{{ end }}
+                {{ partial "paper-links.html" . }}
                 {{ with .related }}<a href="#{{ .id }}" data-related>{{ .label }} &#8594;</a>{{ end }}
               </div>
             </div>
@@ -54,6 +43,7 @@
         <a class="papers-up" href="#top">Back to subjects ↑</a>
       </section>
       {{ end }}
+      <a class="papers-up" href="{{ "publications/index.json" | relURL }}">Download the catalog (JSON)</a>
     </div>
   </div>
 </div>

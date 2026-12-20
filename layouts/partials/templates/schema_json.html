@@ -1,0 +1,45 @@
+{{- if not .Params.paper -}}
+  {{- partial "papermod-schema.html" . -}}
+{{- else -}}
+  {{- $p := .Params.paper -}}
+  {{- $authors := slice -}}
+  {{- range $p.authors -}}
+    {{- $authors = $authors | append (dict "@type" "Person" "name" .) -}}
+<meta name="citation_author" content="{{ . }}">
+  {{ end -}}
+<meta name="citation_title" content="{{ .Title }}">
+<meta name="citation_publication_date" content="{{ .Date.Format "2006/01/02" }}">
+<meta name="citation_language" content="en">
+<meta name="citation_abstract_html_url" content="{{ .Permalink }}">
+<meta name="citation_abstract" content="{{ $p.abstract }}">
+<meta name="citation_keywords" content="{{ delimit $p.keywords "; " }}">
+  {{- $article := dict
+    "@context" "https://schema.org"
+    "@type" "ScholarlyArticle"
+    "@id" .Permalink
+    "url" .Permalink
+    "name" .Title
+    "headline" .Title
+    "author" $authors
+    "datePublished" ($.Date.Format "2006-01-02")
+    "inLanguage" "en"
+    "description" $p.note
+    "abstract" $p.abstract
+    "keywords" $p.keywords
+    "about" .Params.subject
+  -}}
+  {{- with $p.pdf }}
+<meta name="citation_pdf_url" content="{{ . | absURL }}">
+    {{- $article = merge $article (dict "encoding" (dict "@type" "MediaObject" "contentUrl" (. | absURL) "encodingFormat" "application/pdf")) -}}
+  {{- end }}
+  {{- if not $p.revised -}}
+    {{- with $p.doi }}
+<meta name="citation_doi" content="{{ . }}">
+      {{- $article = merge $article (dict "identifier" (printf "https://doi.org/%s" .)) -}}
+    {{- end }}
+    {{- with $p.arxiv }}
+<meta name="citation_arxiv_id" content="{{ . }}">
+    {{- end -}}
+  {{- end }}
+<script type="application/ld+json">{{ $article }}</script>
+{{- end -}}

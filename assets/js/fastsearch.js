@@ -22,7 +22,7 @@ function render() {
         label.className = 'result-type';
         const url = new URL(item.permalink, document.baseURI);
         const section = url.pathname.split('/')[1];
-        label.textContent = section === 'publications' && url.hash ? 'Paper · ' + item.summary :
+        label.textContent = item.kind === 'paper' ? 'Paper · ' + item.summary :
             sections[section] || 'Page';
         const link = document.createElement('a');
         link.href = item.permalink;
