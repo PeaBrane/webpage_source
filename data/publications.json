@@ -1450,6 +1450,15 @@
     "name": "Quantum physics & information",
     "papers": [
       {
+        "id": "swap-rank-error",
+        "title": "Approximating the swap operator in relative rank",
+        "date": "2026-12-19",
+        "pdf": "/files/pei-2026-swap-rank-error.pdf",
+        "note": "Working paper, v1. How many products of local maps reproduce an exchange of two registers on a large subspace? Under the cited tensor results, the upper and lower bounds agree to leading order for a range of shrinking rank errors. Drafted and checked with Codex. Awaiting human review.",
+        "doi": "10.5281/zenodo.25441883",
+        "version": "v1"
+      },
+      {
         "id": "diffuse-retrieval",
         "title": "Nearly uniform queries and the precision cost of modular retrieval",
         "date": "2026-12-18",
@@ -2120,6 +2129,33 @@
     "id": "analysis",
     "name": "Analysis, probability & number theory",
     "papers": [
+      {
+        "id": "prime-pair-digits",
+        "title": "Prime sums and differences on adaptive digit sets",
+        "date": "2026-12-19",
+        "pdf": "/files/pei-2026-prime-pair-digits.pdf",
+        "note": "Working paper, v1. Assuming a bound on additive energy, almost every even number in certain sparse digit sets has many representations both as a sum and as a large difference of two primes. The allowed digits may depend on earlier digits. Drafted and checked with Codex. Awaiting human review.",
+        "doi": "10.5281/zenodo.25441866",
+        "version": "v1"
+      },
+      {
+        "id": "signed-repunits",
+        "title": "Prime factors of multiplicity one or two in signed repunits",
+        "date": "2026-12-19",
+        "pdf": "/files/pei-2026-signed-repunits.pdf",
+        "note": "Working paper, v1. Assuming the stated spectral height and local estimates, every repunit of length at least six in a positive or negative integer base of absolute value at least two has a prime factor of multiplicity one or two. Drafted and checked with Codex. Awaiting human review.",
+        "doi": "10.5281/zenodo.25441870",
+        "version": "v1"
+      },
+      {
+        "id": "collatz-differences",
+        "title": "Square classes of differences in short Collatz orbits",
+        "date": "2026-12-19",
+        "pdf": "/files/pei-2026-collatz-differences.pdf",
+        "note": "Working paper, v1. Under a moving-forms hypothesis, many differences between orbit values are independent modulo squares. Near the maximum of a large cycle the count would grow quadratically with the window length. Drafted and checked with Codex. Awaiting human review.",
+        "doi": "10.5281/zenodo.25441876",
+        "version": "v1"
+      },
       {
         "id": "zenodo-25126968",
         "title": "Conditional mixing of stationary random fields under noisy observations in two dimensions",
