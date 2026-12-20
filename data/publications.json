@@ -476,6 +476,10 @@
           {
             "label": "alphaXiv",
             "url": "https://www.alphaxiv.org/abs/2612.12312"
+          },
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.04751v1"
           }
         ],
         "page": "/files/papers/planar-random-cluster-thermal-exponents.html",
@@ -1296,7 +1300,13 @@
         "related": {
           "id": "zenodo-25126003",
           "label": "Stationary spin sample"
-        }
+        },
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.04747v1"
+          }
+        ]
       },
       {
         "id": "zenodo-25218421",
@@ -2149,6 +2159,10 @@
           {
             "label": "alphaXiv",
             "url": "https://www.alphaxiv.org/abs/2612.12311"
+          },
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.04749v1"
           }
         ],
         "page": "/files/papers/critical-ising-one-arm-decay.html",
@@ -2821,6 +2835,10 @@
           {
             "label": "alphaXiv",
             "url": "https://www.alphaxiv.org/abs/2611.poisson-boolean-critical-percolation"
+          },
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.04750v1"
           }
         ],
         "page": "/files/papers/critical-poisson-boolean-percolation.html",
@@ -4143,7 +4161,13 @@
         "related": {
           "id": "zenodo-24771414",
           "label": "Three rows and six columns"
-        }
+        },
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.04753v1"
+          }
+        ]
       },
       {
         "id": "zenodo-24706218",
