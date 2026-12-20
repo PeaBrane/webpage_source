@@ -648,6 +648,15 @@
     "name": "Spin glasses & disorder",
     "papers": [
       {
+        "id": "macroscopic-flips",
+        "title": "Macroscopic spin flips at small normalized energy in the two-dimensional Edwards-Anderson model",
+        "date": "2026-12-19",
+        "doi": "10.5281/zenodo.25442545",
+        "note": "In a two-dimensional Gaussian spin glass, nearly half the spins can be flipped from a ground state at a cost negligible compared with the square root of the number of boundary edges, with high probability.",
+        "pdf": "/files/pei-2026-macroscopic-flips.pdf",
+        "version": "v1"
+      },
+      {
         "id": "zenodo-25218421",
         "title": "A local parity criterion for site disorder chaos on hypergraphs",
         "date": "2026-12-14",
