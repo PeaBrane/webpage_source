@@ -4,6 +4,26 @@
     "name": "Potts models & random clusters",
     "papers": [
       {
+        "id": "potts-discontinuity",
+        "title": "Discontinuity of the Potts transition and decay of critical connectivities",
+        "date": "2026-12-21",
+        "note": "For the nearest-neighbor Potts model with integer d, q ≥ 3, the magnetization jumps at the critical point if d ≥ 100 or q ≥ 10²⁰. Shortest open paths yield exponential decay of critical free connectivities in dimensions at least 100.",
+        "pdf": "/files/pei-2026-potts-discontinuity.pdf",
+        "page": "/files/potts-discontinuity.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "We consider the zero-field nearest-neighbor ferromagnetic q-state Potts model on ℤᵈ for integers d, q ≥ 3. If d ≥ 100 or q ≥ 10²⁰, the normalized spontaneous magnetization at the critical point is at least 10⁻³, the free random-cluster susceptibility is finite, and the pressure has a derivative jump. For d ≥ 100 the critical free connection probability decays exponentially in distance. A shortest open path forbids shortcuts. We use the cost of closing them to offset part of the Gaussian bound for a single color. For large q in lower dimensions, two estimates for the probability that a prescribed set has one color give stretched exponential decay without locating the critical temperature.",
+        "keywords": [
+          "Potts model",
+          "random-cluster model",
+          "first-order phase transition",
+          "critical magnetization",
+          "exponential decay",
+          "Gaussian domination"
+        ]
+      },
+      {
         "id": "fk-connectivity-cft",
         "title": "The conformal field theory of critical random-cluster connectivities",
         "date": "2026-12-21",
