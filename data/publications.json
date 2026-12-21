@@ -653,6 +653,83 @@
     "name": "Edwards–Anderson model",
     "papers": [
       {
+        "id": "cold-glass",
+        "title": "Low-energy configurations and free-energy fluctuations in the Gaussian Edwards-Anderson model",
+        "date": "2026-12-20",
+        "doi": "10.5281/zenodo.25468695",
+        "note": "For 0 < T ≤ 1 the standard deviation of the thermal correction is comparable to T times the square root of VT. When VT tends to a positive finite limit, isolated spins contribute an independent compensated Poisson component to each subsequential limit of the centered, rescaled process.",
+        "pdf": "/files/pei-2026-cold-glass.pdf",
+        "version": "v1",
+        "page": "/files/low-energy-configurations-gaussian-spin-glass.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "How much does the free energy of a spin glass change between zero and a small temperature T? In the Gaussian Edwards-Anderson model on free cubes of volume V in dimension at least two, we prove that the disorder variance of this change is comparable to V times T cubed uniformly for positive T up to one. An entropy variance inequality controls the contribution of all excitations. Isolating individual spins gives a matching lower bound. As T decreases to zero with VT tending to a positive finite value, every subsequential limit of the centered, rescaled increment process contains an independent compensated Poisson component. The remainder is unidentified. On fixed temperature intervals including zero we give a quantitative Gaussian process approximation in quadratic Wasserstein distance for the centered free energy divided by the square root of V. For the box or its central plane, let r count the observed sites. The energy above the minimum needed for 2 to the power k distinct patterns is of order k squared divided by r when k ranges from a sufficiently large multiple of the logarithm of the side length to a sufficiently small multiple of r. The specific heat per site averaged from T to 2T has order T for positive T up to one half when VT exceeds a sufficiently large multiple of the logarithm of the side length. Both orders hold almost surely for all sufficiently large boxes.",
+        "keywords": [
+          "Edwards-Anderson model",
+          "spin glass",
+          "free energy",
+          "specific heat",
+          "Poisson process",
+          "functional central limit theorem"
+        ],
+        "related": {
+          "id": "ea-energy",
+          "label": "Energy fluctuations"
+        }
+      },
+      {
+        "id": "ea-energy",
+        "title": "Joint fluctuations of free and ground-state energies in the Edwards-Anderson model",
+        "date": "2026-12-20",
+        "doi": "10.5281/zenodo.25468673",
+        "note": "A variance estimate for changing the boundary lets independent cubes approximate energy fluctuations down to zero temperature, including planar random signs. For Gaussian disorder, a comparison of the finite-volume slope and the derivative of the limit gives a criterion for concentration of the stationary ground-state pair distribution conditional on the bonds.",
+        "pdf": "/files/pei-2026-ea-energy.pdf",
+        "version": "v1",
+        "page": "/files/edwards-anderson-energy-fluctuations.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "We prove a joint central limit theorem for total free and ground-state energies in the zero-field Edwards-Anderson model. In two dimensions any independent, identically distributed bond law with a finite second moment suffices, including random signs. In every dimension at least two we treat even log-concave densities. After centering by the finite-volume means and dividing by the square root of the volume, the limiting law is independent of deterministic boundary rewards and exclusions. We give rates and prove positive definiteness at distinct temperatures for common nonconstant disorder with infinite support or with zero in its support. The main step is to bound the variance of the change in energy when the boundary changes. For jointly Gaussian bond fields in free cubes we also identify the covariance and its null space. Rotating the bonds toward independent disorder gives a Gaussian process limit. At zero temperature the limiting slope contains an independent Gaussian term whose variance vanishes exactly when the stationary conditional law of ground-state pairs concentrates on one pair.",
+        "keywords": [
+          "Edwards-Anderson model",
+          "free energy",
+          "ground states",
+          "central limit theorem",
+          "log-concave disorder",
+          "link overlap"
+        ],
+        "related": {
+          "id": "zenodo-25131342",
+          "label": "Link overlap under disorder noise"
+        }
+      },
+      {
+        "id": "single-site",
+        "title": "Single-site critical droplets for arbitrary atomless couplings in the Edwards-Anderson model",
+        "date": "2026-12-20",
+        "doi": "10.5281/zenodo.25468571",
+        "note": "A comparison across many cubes removes the separation condition on coupling magnitudes in the earlier single-site theorem. It applies even when all magnitudes lie in an arbitrarily narrow interval bounded away from zero.",
+        "pdf": "/files/pei-2026-single-site.pdf",
+        "version": "v1",
+        "page": "/files/single-site-critical-droplets-edwards-anderson.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "How many spins must change to reverse the spin product on one bond at minimum energy? In the zero-field Edwards–Anderson model on the integer lattice in dimension at least two, with independent identically distributed couplings of any atomless real law, we identify a positive density of bonds where flipping one prescribed endpoint suffices. A finite pattern of couplings excluding the bond pairs the two sets of constrained minimizers by this flip, for every value of the bond and every feasible boundary cost. At these bonds the flip is almost surely the unique minimizing finite reversal in every ground state. For each excitation metastate satisfying X1–X4, the critical droplet is the same singleton throughout the conditional support for almost every disorder realization. The construction needs only two distinct support values of one sign, however close. Replacing the spins in each cube by the spin at a common uniformly chosen offset never increases the mean number of disagreements inside the union of the cubes.",
+        "keywords": [
+          "Edwards–Anderson model",
+          "critical droplets",
+          "ground states",
+          "excitation metastates",
+          "atomless disorder"
+        ],
+        "related": {
+          "id": "zenodo-24177687",
+          "label": "Atoms and critical droplets"
+        }
+      },
+      {
         "id": "arxiv-2605-17338",
         "title": "At Most Two Infinite Blue Clusters in the CMR Representation of the Edwards-Anderson Spin Glass",
         "date": "2026-12-16",
@@ -1275,6 +1352,58 @@
     "id": "glass",
     "name": "Spin glasses & disorder",
     "papers": [
+      {
+        "id": "sparse-glass",
+        "title": "Spin-glass order in a transverse field on sparse graphs of growing girth",
+        "date": "2026-12-20",
+        "doi": "10.5281/zenodo.25468596",
+        "note": "A Gaussian Ising glass can sustain positive mean squared site overlap in a fixed positive transverse field even on graphs of maximum degree three with no short cycles. Matching the distribution of growing neighborhoods around a uniform vertex does not determine whether this order persists.",
+        "pdf": "/files/pei-2026-sparse-glass.pdf",
+        "version": "v1",
+        "page": "/files/transverse-field-spin-glass-growing-girth.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "We construct connected graphs of maximum degree three and diverging girth on which the Gaussian Ising spin glass has a positive lower limit for the disorder mean of the squared site overlap. The result holds at low positive temperature with a small fixed transverse field, including zero. One deterministic graph sequence works for any prescribed countable set of parameter pairs in an explicit region. A second sequence has exactly the same distribution of unmarked neighborhoods around a uniform vertex up to radii tending to infinity, yet its mean squared overlap tends to zero at every fixed positive temperature and finite transverse field. Both conclusions extend to two Duhamel averages. The construction inserts a random bond between unused half-edges. Comparing its mean energy with a bound on the total interaction energy bounds the probability, over pairings, that the disorder mean of the squared overlap is small after all short cycles are removed.",
+        "keywords": [
+          "quantum spin glasses",
+          "transverse-field Ising model",
+          "site overlap",
+          "sparse graphs",
+          "girth",
+          "local weak convergence"
+        ],
+        "related": {
+          "id": "quantum-clt",
+          "label": "Transverse-field fluctuations"
+        }
+      },
+      {
+        "id": "tunneling",
+        "title": "Entropy fluctuations and heat capacity at a random tunneling scale",
+        "date": "2026-12-20",
+        "doi": "10.5281/zenodo.25468577",
+        "note": "A random tunneling gap can keep the entropy different across samples even as their average heat capacity vanishes. The flip times and sites of a single imaginary-time loop account for the entire limiting entropy variance on the chain.",
+        "pdf": "/files/pei-2026-tunneling.pdf",
+        "version": "v1",
+        "page": "/files/entropy-fluctuations-random-tunneling.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "In a classical Ising model with independent standard Gaussian bonds and free spins, the disorder variance of the total Gibbs entropy is bounded by the mean heat capacity. We show that the ratio can grow without bound in a transverse field. On an open chain at a fixed sufficiently small positive field, we choose an exponentially decreasing temperature at which the entropy approaches a mixture of zero and the natural logarithm of two. The mean heat capacity decays as the inverse square root of the chain length. We determine its leading constant by isolating one tunneling mode and proving a local limit estimate on the logarithmic energy scale. Chains of triangles give a second example when the field may decrease with size. On every finite graph the variance bound holds on average after conditioning on the times and sites of all spin flips in one sampled imaginary-time loop. A single spin configuration measured in the computational basis is independent of the entropy.",
+        "keywords": [
+          "transverse-field Ising model",
+          "Gaussian disorder",
+          "entropy fluctuations",
+          "heat capacity",
+          "tunneling",
+          "imaginary time"
+        ],
+        "related": {
+          "id": "cold-glass",
+          "label": "Entropy in the classical model"
+        }
+      },
       {
         "id": "macroscopic-flips",
         "title": "Macroscopic spin flips at small normalized energy in the two-dimensional Edwards-Anderson model",
@@ -2958,6 +3087,84 @@
     "id": "quantum",
     "name": "Quantum physics & information",
     "papers": [
+      {
+        "id": "kitaev-flux",
+        "title": "Low-frequency spin spectral weight in the bond-disordered Kitaev honeycomb model",
+        "date": "2026-12-20",
+        "doi": "10.5281/zenodo.25468688",
+        "note": "The spin-weight bound starts at the actual ground energy of the full spin system. Its strictly positive lower endpoint excludes transitions within a degenerate ground space as an explanation of the observed weight.",
+        "pdf": "/files/pei-2026-kitaev-flux.pdf",
+        "version": "v1",
+        "page": "/files/kitaev-honeycomb-low-frequency-spin-weight.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "How much of a local spin excitation lies at small, strictly positive energies above the ground state of a disordered Kitaev honeycomb magnet? Suppose the real bonds are independent and identically distributed, with the probability of |J| ≤ t bounded above and below by positive multiples of tᵃ near zero, where a > 0. At each sufficiently small scale t, with probability at least 1 − exp(−cNt^(2a)) on a large N-site torus, at least cNt^(2a) sites have three quarters or more of their Pauli z spectral weight in [κt, 6t] for every ground state. The constants c and κ are positive. When five hexagon bonds are near a common nonzero value and the outgoing bonds satisfy local bounds, the face flux and the sign of that common value determine the sign of the weak sixth bond’s exchange expectation in a sector minimizer. The resulting flux reversals give a binomial count of states and a lower bound proportional to T^(2a) on the low-temperature entropy per spin above ground degeneracy in the large-volume limit. For independent atomless bonds, almost surely each energy eigenspace has definite face fluxes and the equal-time replica overlap concentrates around zero in every stationary state. If these bonds share a law with zero in its support and finite second moment, the centered total free energies at distinct fixed temperatures, possibly including zero, have a nonsingular joint Gaussian limit after division by the side length.",
+        "keywords": [
+          "Kitaev honeycomb model",
+          "bond disorder",
+          "spin spectral measure",
+          "plaquette flux",
+          "replica overlap",
+          "free energy fluctuations"
+        ],
+        "related": {
+          "id": "quantum-clt",
+          "label": "Quantum energy fluctuations"
+        }
+      },
+      {
+        "id": "quantum-clt",
+        "title": "Gaussian fluctuations of free and ground-state energies in two-dimensional disordered quantum spins",
+        "date": "2026-12-20",
+        "doi": "10.5281/zenodo.25468561",
+        "note": "The theorem gives a two-dimensional answer to Wehr and Aizenman’s question about Gaussian fluctuations of centered finite-volume energies. In the transverse-field spin glass the fluctuations persist even when only the bond signs are random.",
+        "pdf": "/files/pei-2026-quantum-clt.pdf",
+        "version": "v1",
+        "page": "/files/quantum-spin-energy-central-limit-theorem.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "We prove a joint central limit theorem for total free and ground-state energies of finite-range quantum spin systems on squares. Local interactions may fail to commute and may depend on overlapping sets of independent, identically distributed disorder variables. We assume finite local dimension and square-integrable bounds on the interaction norms. After centering at the finite-volume disorder means and dividing by the side length, the energies converge in quadratic Wasserstein distance to a possibly singular Gaussian law. Free and periodic boundaries give the same limiting covariance, even with arbitrary deterministic operators on a strip of fixed width. The result also holds along cooling sequences. In two dimensions the cost of cutting a square can be as large as the fluctuations. We control the variance of the cutting error by comparing conditional variances across scales. For the transverse-field Edwards–Anderson model the limiting variance is strictly positive at every finite nonnegative temperature and field for every nonconstant iid real bond law with a finite second moment. For bonds of fixed magnitude the proof uses cancellation between two classes of spin histories around vertex-disjoint frustrated squares.",
+        "keywords": [
+          "quantum spin systems",
+          "central limit theorem",
+          "free energy",
+          "ground-state energy",
+          "Edwards–Anderson model",
+          "transverse field"
+        ],
+        "related": {
+          "id": "ea-energy",
+          "label": "Classical energy fluctuations"
+        }
+      },
+      {
+        "id": "random-defects",
+        "title": "Random defect energies and the low-temperature crossover in the toric code",
+        "date": "2026-12-20",
+        "doi": "10.5281/zenodo.25468601",
+        "note": "The typical thermal correction can be exponentially small while its disorder average is set by rare pairs. The same even-parity statistics govern the toric code and two classical Ising rings despite their different ground states.",
+        "pdf": "/files/pei-2026-random-defects.pdf",
+        "version": "v1",
+        "page": "/files/random-defect-energies-toric-code.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "The toric code on a square torus has two species of defects, each constrained to occur in even numbers. We give the low-temperature disorder law of the log partition function after removing the ground state contribution. The defect energies are independent with a common bounded density on a bounded positive interval and a positive limit at zero. Write V for the number of sites per species and T for temperature. When VT tends to zero, the cheapest allowed pair controls typical samples, while rare pairs give a mean of order (VT)² with an explicit coefficient. At finite positive limiting VT, Poisson processes of low energies determine the joint law of the temperature curve and a macroscopic boundary loop. For diverging VT the centered curve has a Gaussian limit after division by the square root of VT. Adding a fixed a > 0 to each energy moves the loop crossover to VT exp(−a/T) of order one and leaves the ground space unchanged.",
+        "keywords": [
+          "toric code",
+          "random couplings",
+          "parity constraint",
+          "Poisson process",
+          "low-temperature fluctuations",
+          "Wilson loop"
+        ],
+        "related": {
+          "id": "zenodo-24396182",
+          "label": "Toric code dynamics"
+        }
+      },
       {
         "id": "swap-rank-error",
         "title": "Approximating the swap operator in relative rank",
