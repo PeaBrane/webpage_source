@@ -653,6 +653,32 @@
     "name": "Edwards–Anderson model",
     "papers": [
       {
+        "id": "ea-queries",
+        "title": "Ground-state queries and critical droplets in the Gaussian Edwards-Anderson model",
+        "date": "2026-12-20",
+        "doi": "10.5281/zenodo.25470547",
+        "note": "A zero-error algorithm can query bonds anywhere and still needs infinitely many queries on average. A separate estimate computes the probabilities of individual finite critical droplets from the stationary law of one sample.",
+        "pdf": "/files/pei-2026-ea-queries.pdf",
+        "version": "v1",
+        "page": "/files/gaussian-edwards-anderson-queries-droplets.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "How much of a spin glass must one inspect to determine a single ground-state bond product? In the zero-field Gaussian Edwards-Anderson model on ℤᵈ, d ≥ 2, even an adaptive procedure reading exact couplings anywhere in the lattice needs more than n distinct queries with probability at least 1/[32(n+3)] at zero error, counting nontermination as infinite cost. It may return any sign attained in a ground state. Almost sure termination is possible exactly when the ground-state pair is almost surely unique. We also give an algorithm for the stationary joint law of the disorder and one spin sample. On the square lattice, a small interval of flip energies under this law recovers each finite critical droplet probability with an explicit error bound, common to all stationary excitation laws satisfying the stated consistency and locality assumptions. The probability of closure by any given step is computable. Eventual closure on computable traces promised to lie in the support is as hard as the halting problem. This last statement leaves the probability of escape undetermined.",
+        "keywords": [
+          "Edwards-Anderson model",
+          "spin glass",
+          "ground states",
+          "critical droplets",
+          "query complexity",
+          "computability"
+        ],
+        "related": {
+          "id": "zenodo-24177687",
+          "label": "Atoms and critical droplets"
+        }
+      },
+      {
         "id": "cold-glass",
         "title": "Low-energy configurations and free-energy fluctuations in the Gaussian Edwards-Anderson model",
         "date": "2026-12-20",
@@ -1352,6 +1378,32 @@
     "id": "glass",
     "name": "Spin glasses & disorder",
     "papers": [
+      {
+        "id": "logic-size",
+        "title": "Chaotic size dependence with a single stationary ground-state pair",
+        "date": "2026-12-20",
+        "doi": "10.5281/zenodo.25470529",
+        "note": "For almost every sample in the recurrent case, some finite window sees a domain wall infinitely often at a vanishing fraction of sizes. The correlated couplings have exactly computable finite laws.",
+        "pdf": "/files/pei-2026-logic-size.pdf",
+        "version": "v1",
+        "page": "/files/chaotic-size-dependence-stationary-pair.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "We construct a family of stationary ergodic nearest-neighbor Ising models on the square lattice in which every stationary joint law of disorder and a ground-state pair selects the same deterministic pair. The empirical distribution of the minimizing pairs on consecutive centered odd tori converges almost surely to the point mass there. In some members of the family, infinitely many distinct wall positions recur almost surely when all sizes use the same sample. No algorithm decides almost-sure local convergence in this correlated family even with exact rational probabilities for all finite rational polyhedral tests on the couplings. We also give a frequency test for nonconvergence under stationary uniqueness in the Gaussian Edwards-Anderson model. For a separate family of free squares with a unique minimizing pair, convergence of a designated spin product is Σ⁰₂-complete. Almost-sure local convergence with one fair sign per cell and convergence of the empirical distribution in deterministic squares are both Π⁰₃-complete. These classifications hold on two-layer slabs with unit signed or absent bonds.",
+        "keywords": [
+          "Ising model",
+          "chaotic size dependence",
+          "ground states",
+          "metastates",
+          "computability",
+          "arithmetical hierarchy"
+        ],
+        "related": {
+          "id": "zenodo-25126003",
+          "label": "The stationary law of one spin sample"
+        }
+      },
       {
         "id": "sparse-glass",
         "title": "Spin-glass order in a transverse field on sparse graphs of growing girth",
@@ -2155,6 +2207,31 @@
     "id": "ising",
     "name": "Ising models & lattice fields",
     "papers": [
+      {
+        "id": "logic-contours",
+        "title": "Undecidable contour closure in a fixed two-dimensional lattice model",
+        "date": "2026-12-20",
+        "doi": "10.5281/zenodo.25470517",
+        "note": "A single field selects the spacing of marked lines. All finite observations of the projected signs are computable, yet deciding whether the contour through a given vertex closes would solve the halting problem.",
+        "pdf": "/files/pei-2026-logic-contours.pdf",
+        "version": "v1",
+        "page": "/files/undecidable-contour-closure.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "We construct a finite-range classical spin model on the square lattice in which a scalar field selects whether all contours close or all extend to infinity. The interaction, the charge coupled to the field and the sign whose contours we follow are fixed. On a computable open interval about 1/n, every stationary energy minimizer gives the same sign law. Under that law, almost surely every dual vertex has degree two. If machine n first halts at time t, all contours have length 2(t+2). Otherwise all are bi-infinite. Thus closure is undecidable even though every finite sign marginal is uniformly computable from the index and the sites. The construction uses intersections of marked lines to select a spacing and a local energy bound to exclude defects at finite cost. In a separate family of periodic Ising systems we reverse a single bond. The cells containing changed spins form a finite segment or a ray in the limit of centered free squares. Deciding whether their boundary closes is again undecidable.",
+        "keywords": [
+          "contours",
+          "ground states",
+          "undecidability",
+          "effective subshifts",
+          "Ising interactions"
+        ],
+        "related": {
+          "id": "logic-size",
+          "label": "Size dependence of ground states"
+        }
+      },
       {
         "id": "zenodo-25134762",
         "title": "Sublinear information across a planar Ising annulus",
