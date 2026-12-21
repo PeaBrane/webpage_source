@@ -3240,6 +3240,34 @@
     "name": "Quantum physics & information",
     "papers": [
       {
+        "id": "imaginary-time-bond-memory",
+        "title": "How imaginary-time resolution changes the memory of Ising bonds",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "date": "2026-12-21",
+        "version": "v1",
+        "page": "/files/papers/how-imaginary-time-resolution-changes-the-memory-of-ising-bonds.html",
+        "pdf": "/files/papers/pei-2026-imaginary-time-bond-memory.pdf",
+        "abstract": "How many snapshots of an imaginary-time spin path reproduce the memory decay of a bond update that sees the whole path? We freeze the magnitudes of Gaussian bonds and update their signs. Each rate-one clock observes a fresh transverse-field spin path at \\(m\\) times and redraws a block of signs from its posterior. Let \\(F(t)\\) be the stationary autocorrelation of the thermal spin correlation at fixed distance, averaged over magnitudes. For equally spaced snapshots and \\(k=\\lceil m/2\\rceil\\) we prove \\(-\\log F(t)\\asymp \\log^2(1+t)+(t h^{2k})^{1/(k+1)}\\) uniformly in \\(m\\) and bounded transverse fields \\(h\\ge0\\) at fixed positive temperature. At fixed \\(h>0\\), the threshold for attaining the complete path's \\(\\log^2 t\\) order is \\(\\log t/\\log\\log t\\) snapshots to leading order. No deterministic schedule improves this threshold. The bounds hold on finite graphs of bounded degree with bounded clock multiplicity per edge, for isolated bounded blocks or whole-graph observations with updates covering vertex stars.",
+        "note": "How much of a quantum spin path must a bond update observe? At fixed positive transverse field and fixed distance, about log t / log log t evenly spaced observations recover the full path’s memory decay order, while arbitrarily many observations in a short enough interval can behave like one.",
+        "keywords": [
+          "transverse-field Ising model",
+          "data augmentation",
+          "spin glass",
+          "imaginary time",
+          "disorder dynamics",
+          "posterior sampling",
+          "bond disorder",
+          "Markov chains"
+        ],
+        "related": {
+          "id": "zenodo-25218421",
+          "label": "Local parity and disorder chaos"
+        },
+        "doi": "10.5281/zenodo.25501230"
+      },
+      {
         "id": "tensor-observations",
         "title": "Modular tensor crossings with intermediate observations",
         "authors": [
