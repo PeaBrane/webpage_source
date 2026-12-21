@@ -653,6 +653,81 @@
     "name": "Edwards–Anderson model",
     "papers": [
       {
+        "id": "blue-percolation-six",
+        "title": "Blue percolation in dimension six by sequential forcing",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "date": "2026-12-21",
+        "version": "v1",
+        "page": "/files/papers/blue-percolation-in-dimension-six-by-sequential-forcing.html",
+        "pdf": "/files/papers/pei-2026-blue-percolation-six.pdf",
+        "abstract": "For the nearest-neighbor Edwards–Anderson model on ℤ⁶ with independent fair unit signs, zero field and tanh β=9/50, we prove that both overlap signs contain infinite Chayes–Machta–Redner blue clusters almost surely in every periodic joint limit. The two unions of infinite clusters have equal positive density, the spatial overlap vanishes and the spin-glass susceptibility is less than 9/4. The proof compares the blue exploration to percolation on the plus sites of a ferromagnetic Ising model with independent bond thinning. We reveal the auxiliary spins in a common order and normalize each path by the successive conditional probabilities of its required spins. Disjoint paths then have mixed second moment exactly one. For intersecting paths a likelihood estimate on the common sites reduces the second moment to a finite matrix involving a five-dimensional difference walk. The local comparison and the matrix bound use computer-assisted arithmetic checks.",
+        "note": "At tanh β = 9/50 on the six-dimensional lattice with fair ±1 bonds, both blue sectors percolate with equal positive density in periodic joint limits. The computer-assisted proof uses conditional path weights.",
+        "keywords": [
+          "Edwards-Anderson model",
+          "blue percolation",
+          "dependent percolation",
+          "second moment",
+          "Ising model"
+        ],
+        "related": {
+          "id": "arxiv-2609-22301",
+          "label": "Blue percolation in higher dimensions"
+        },
+        "doi": "10.5281/zenodo.25480702"
+      },
+      {
+        "id": "shell-readout",
+        "title": "One bit through a macroscopic interval of shells",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "date": "2026-12-21",
+        "version": "v1",
+        "page": "/files/papers/one-bit-through-a-macroscopic-interval-of-shells.html",
+        "pdf": "/files/papers/pei-2026-shell-readout.pdf",
+        "abstract": "Consider a zero-field nearest-neighbor Ising model on growing free or periodic cubes in fixed dimension. Suppose the mean squared site overlap of two independent spin samples at the same couplings stays bounded away from zero. We show that one sample then carries a sign that can be read separately on each of a linear number of consecutive shells. The readings agree simultaneously with arbitrarily high prescribed probability, and their squared correlations with the spins on their respective shells have a spatial average bounded away from zero. The interval length can depend on the prescribed error. Conversely, a uniform lower bound on this spatial average greater than four times the error implies a positive lower bound on the mean squared overlap. If the overlap bound holds in disorder average, a center, radii and threshold chosen before seeing the couplings work with uniformly positive disorder probability. The proof thresholds a reverse martingale on an interval where it loses little variance. We also give an exact variational formula for the second moment of a bounded centered additive observable of a finite Markov chain using couplings of one fair bit to adjacent states. For three- and four-state ferromagnetic Potts models the two tests apply to averaged squared random-cluster connectivity.",
+        "note": "Positive mean squared overlap is equivalent to a sign that many consecutive shells can read reliably and that remains correlated with the spins. The geometry can be fixed before sampling the couplings.",
+        "keywords": [
+          "point-to-set correlations",
+          "Edwards-Anderson model",
+          "site overlap",
+          "Markov chains",
+          "random-cluster model"
+        ],
+        "related": {
+          "id": "zenodo-25114959",
+          "label": "Bond point-to-set correlations"
+        },
+        "doi": "10.5281/zenodo.25480569"
+      },
+      {
+        "id": "single-row-response",
+        "title": "Testing the bulk bond response on a single row in the Edwards–Anderson model",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "date": "2026-12-21",
+        "version": "v1",
+        "page": "/files/papers/testing-the-bulk-bond-response-on-a-single-row-in-the-edwards-anderson-model.html",
+        "pdf": "/files/papers/pei-2026-single-row-response.pdf",
+        "abstract": "When all the Gaussian couplings of a spin glass are perturbed, how often do the thermal means of neighboring spin products change very little? For free or periodic cubes in dimension at least two, a polynomial lower bound on this probability along one growing row characterizes a rate for the mean squared change in the full cube along a sequence of noise levels. The row has a uniform random location and its length can grow arbitrarily slowly. We take the volume limit before sending the noise to zero. An inverse moment of any positive order gives a second test using the full cube. The proof combines independence of distant sampled windows in the limit with a lower-tail estimate obtained by varying many individual couplings. For free squares we also give a sufficient condition for vanishing mean squared site overlap using just one square at each noise level. This last test requires a lower probability bound which we do not establish at low temperature.",
+        "note": "After perturbing every Gaussian bond, a single randomly located row tests the bulk response. A sufficient test for vanishing overlap in free squares still requires a low-temperature probability estimate.",
+        "keywords": [
+          "Edwards-Anderson model",
+          "disorder chaos",
+          "link overlap",
+          "Gaussian noise",
+          "metastates"
+        ],
+        "related": {
+          "id": "zenodo-25131342",
+          "label": "Link overlap under vanishing noise"
+        },
+        "doi": "10.5281/zenodo.25480373"
+      },
+      {
         "id": "ea-queries",
         "title": "Ground-state queries and critical droplets in the Gaussian Edwards-Anderson model",
         "date": "2026-12-20",
@@ -3165,6 +3240,31 @@
     "name": "Quantum physics & information",
     "papers": [
       {
+        "id": "tensor-observations",
+        "title": "Modular tensor crossings with intermediate observations",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "date": "2026-12-21",
+        "version": "v1",
+        "page": "/files/papers/modular-tensor-crossings-with-intermediate-observations.html",
+        "pdf": "/files/papers/pei-2026-tensor-observations.pdf",
+        "abstract": "We study two copies of a probability tensor with two distinguished endpoints. Each summand in an approximation has bounded matrix rank across a cut separating both endpoint pairs. Different summands may place the intermediate observations on different sides of the cut. The sum lies on a dyadic grid and allows entrywise corrections by multiples of a power of two. Assuming the flat crossing bounds from arithmetic tensor geometry, we determine the width exponents for independent repetitions under both precision conditions of Theorem 1. The common exponent is √2 times the least entropy of the squared singular values of the unit tensor over separating cuts. Independent random signs on whole words reduce all the cuts at once to the two endpoint pairings. We also bound the error for a single growing experiment by a tail of the endpoint information density. For square-root probability amplitudes with a binary endpoint, deleting all intermediate observations minimizes the rate. On a free homogeneous zero-field Ising chain with 0<c<1 the full rate stays constant with length while the endpoint rate tends to zero.",
+        "note": "Under flat crossing bounds and two precision conditions, the width exponent is √2 times the least cut entropy. For a binary endpoint, deleting intermediate observations minimizes the rate.",
+        "keywords": [
+          "arithmetic tensor geometry",
+          "flattening rank",
+          "reflected entropy",
+          "information density",
+          "Markov chains"
+        ],
+        "related": {
+          "id": "modular-crossing",
+          "label": "Flat crossing bounds"
+        },
+        "doi": "10.5281/zenodo.25480226"
+      },
+      {
         "id": "kitaev-flux",
         "title": "Low-frequency spin spectral weight in the bond-disordered Kitaev honeycomb model",
         "date": "2026-12-20",
@@ -4726,6 +4826,51 @@
     "id": "analysis",
     "name": "Analysis, probability & number theory",
     "papers": [
+      {
+        "id": "persistent-labels",
+        "title": "Recovering persistent labels from two-step entropy deficits",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "date": "2026-12-21",
+        "version": "v1",
+        "page": "/files/papers/recovering-persistent-labels-from-two-step-entropy-deficits.html",
+        "pdf": "/files/papers/pei-2026-persistent-labels.pdf",
+        "abstract": "Consider a nonhomogeneous Markov chain on finite sets of arbitrary sizes. Classify the two ends of each two-step interval separately into q labels. We compare the reflected entropy of their joint law with the two marginal entropies and divide the deficit by the least label probability. Suppose the (q+1)st singular value of one-step conditional expectation, counting constants, eventually stays uniformly below one. Summability of the optimal deficits is equivalent to the future tail consisting of exactly q atoms. Every choice with summable deficits recovers those atoms almost surely after deterministic permutations. The spectral bound aligns successive partitions and controls the time spent at ambiguous posterior probabilities. Without a spectral bound we give a long-interval criterion. On growing state spaces the minimum reflected entropy over all separating cuts of the unclassified observations can be nearly maximal on every prescribed finite window even when the tail is trivial.",
+        "note": "A two-step entropy test detects the persistent labels of a nonhomogeneous Markov chain under a spectral gap. Nearly maximal entropy of the full observations can miss complete loss of memory.",
+        "keywords": [
+          "nonhomogeneous Markov chains",
+          "tail sigma-field",
+          "reflected entropy",
+          "singular values",
+          "classification"
+        ],
+        "related": {
+          "id": "two-step-losses",
+          "label": "Two-step losses and tail separation"
+        },
+        "doi": "10.5281/zenodo.25480659"
+      },
+      {
+        "id": "two-step-losses",
+        "title": "Two-step losses and tail separation in nonhomogeneous chains",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "date": "2026-12-21",
+        "version": "v1",
+        "page": "/files/papers/two-step-losses-and-tail-separation-in-nonhomogeneous-chains.html",
+        "pdf": "/files/papers/pei-2026-two-step-losses.pdf",
+        "abstract": "For a sequence of finite-dimensional contractions, suppose the (k+1)st singular value eventually stays uniformly below one. We prove that long products retain k singular values bounded away from zero from a sufficiently late start exactly when the losses 1-sₖ(Tᵢ₊₁Tᵢ)² are summable. The total loss controls the error in transporting orthonormal frames. For centered conditional expectations along a Markov chain with finite layers, summability is equivalent to the tail having exactly k+1 atoms. The aligned singular functions recover the atom almost surely. Even when the sum diverges, the same singular value bound gives a version of Sonin's decomposition-separation theorem on finite layers of unbounded size with a full-support reference law. Under the same spectral bound on standard Borel layers, the Markov law maximizes the probability of infinitely many hits and the expected limit superior of uniformly bounded rewards among laws with the same adjacent pair distributions. Both targets and rewards may depend on consecutive pairs.",
+        "note": "Under a gap above the discarded singular values, summable two-step losses characterize the directions that survive a long product. For Markov chains this counts the atoms of the tail.",
+        "keywords": [
+          "nonhomogeneous Markov chains",
+          "singular values",
+          "tail sigma-field",
+          "decomposition-separation theorem"
+        ],
+        "doi": "10.5281/zenodo.25480330"
+      },
       {
         "id": "prime-pair-digits",
         "title": "Prime sums and differences on adaptive digit sets",
