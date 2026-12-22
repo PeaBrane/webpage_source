@@ -22,15 +22,14 @@
           "exponential decay",
           "Gaussian domination"
         ],
-        "doi": "10.5281/zenodo.25507505",
-        "version": "v3",
+        "doi": "10.5281/zenodo.25513787",
+        "version": "v4",
         "editions": [
           {
             "label": "Hexagon v1",
             "url": "https://hexagonmath.org/2612.05719v1"
           }
-        ],
-        "revised": true
+        ]
       },
       {
         "id": "fk-connectivity-cft",
