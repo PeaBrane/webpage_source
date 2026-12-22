@@ -3441,6 +3441,32 @@
     "name": "Quantum physics & information",
     "papers": [
       {
+        "id": "zenodo-25534883",
+        "title": "The transverse matrix element of the odd XXZ ring at Δ=−1/2 and the amplitude of its spin correlations",
+        "date": "2026-12-22",
+        "doi": "10.5281/zenodo.25534883",
+        "note": "Proves a 2001 conjecture of Razumov and Stroganov for the matrix element of a transverse spin between the two ground states of the odd XXZ ring at Δ = −1/2. Under stated scaling-limit hypotheses for the six-vertex model, it gives the predicted amplitude of the spin correlations.",
+        "pdf": "/files/papers/25534883.pdf",
+        "version": "v1",
+        "page": "/files/papers/the-transverse-matrix-element-of-the-odd-xxz-ring-and-the-amplitude-of-its-spin-correlations.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "On a periodic ring of odd length N = 2n+1 the XXZ spin chain at Δ = −1/2 has a pair of ground states, with S^z = ±1/2. Razumov and Stroganov conjectured that the matrix element of σ^x at one site between them equals (1/(2n+1)) ∏_{k=1}^n (3k+1)/(3k−1). We prove this. The matrix element is the homogeneous value of a ratio of Schur functions. For the polynomial solution of the quantum Knizhnik–Zamolodchikov equations found by Razumov, Stroganov and Zinn-Justin, the norm is known to factorize in the presence of all inhomogeneities. We show that the overlap of the two spin sectors factorizes as well, with the variable of the flipped site doubled in one factor and absent from the other. The matrix element decays as κN^{−1/3} with κ = 2^{−2/3}Γ(2/3)/Γ(4/3). The number κ²(2π)^{−2/3} is exactly the amplitude A in ⟨σ⁺₀σ⁻ᵣ⟩ ∼ A r^{−2/3} that Lukyanov, Zamolodchikov and Terras predicted from the sine-Gordon field theory, and at this anisotropy their integral has the closed form A = 9Γ(2/3)²/(4π^{2/3}Γ(1/3)²). We also show how the two facts are linked. Suppose that on tori of even width the six-vertex partition function and the pairs of arrow defects have their expected compact-boson limits, with defects measured in units of the matrix element on the even ring. Then odd and even rings have asymptotically the same matrix element, so that the odd ring fixes the normalization. With a bound on two pairs and a uniformity assumption for long rings, the infinite chain has the amplitude A.",
+        "keywords": [
+          "XXZ spin chain",
+          "Razumov–Stroganov conjectures",
+          "quantum Knizhnik–Zamolodchikov equation",
+          "Schur functions",
+          "correlation amplitudes",
+          "six-vertex model"
+        ],
+        "related": {
+          "id": "zenodo-25512251",
+          "label": "Height fluctuations around two magnetic defects in the six-vertex model"
+        }
+      },
+      {
         "id": "imaginary-time-bond-memory",
         "title": "How imaginary-time resolution changes the memory of Ising bonds",
         "authors": [
