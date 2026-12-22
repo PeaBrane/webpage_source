@@ -2952,6 +2952,31 @@
     "name": "Percolation & random graphs",
     "papers": [
       {
+        "id": "zenodo-25536532",
+        "title": "The critical density in one-dimensional inverse-square percolation",
+        "date": "2026-12-22",
+        "note": "For independent percolation on ℤ with couplings asymptotic to B/n², the density of the infinite cluster at the threshold satisfies λ_c B θ(λ_c)² = 1, as Imbrie and Newman conjectured in 1988.",
+        "pdf": "/files/papers/25536532.pdf",
+        "page": "/files/papers/the-critical-density-in-one-dimensional-inverse-square-percolation.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "In independent percolation on ℤ, join x and y with probability 1 − exp(−λJ(|x−y|)), where n²J(n) → B ∈ (0, ∞). The density θ of the infinite cluster is known to jump at the critical value λ_c, with λ_c B θ(λ_c)² ≥ 1. Imbrie and Newman conjectured in 1988 that equality holds. We prove this, following the strategy of Bhattacharya's recent proof for Ising chains. In place of the pressure of the spin system we use the mean excess per vertex, that is edges minus vertices plus components. Its derivative in the coupling at distance d is the probability that 0 and d are connected. Removing long-range coupling of small total mass ℓ lowers it by at least θ²ℓ to first order, even if the removal destroys the infinite cluster. We compare this with the logarithmic boundary cost of finite blocks. On suitable scales a block then splits into finitely many intervals, each filled by a single cluster at density θ. If λBθ² > 1, the endpoints between such intervals are too costly to occur, and percolation survives at a slightly smaller λ.",
+        "keywords": [
+          "long-range percolation",
+          "inverse-square interaction",
+          "discontinuous phase transition",
+          "critical density",
+          "Imbrie–Newman conjecture"
+        ],
+        "version": "v1",
+        "doi": "10.5281/zenodo.25536532",
+        "related": {
+          "id": "zenodo-24330775",
+          "label": "Critical long-range percolation with logarithmically enhanced interactions"
+        }
+      },
+      {
         "id": "weighted-wheel-forests",
         "title": "Strict negative correlation for random forests on weighted wheels",
         "date": "2026-12-16",
