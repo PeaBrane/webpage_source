@@ -1582,6 +1582,34 @@
     "name": "Spin glasses & disorder",
     "papers": [
       {
+        "id": "zenodo-25537333",
+        "title": "Weighted forests bound the quenched free energy of random-sign Ising models",
+        "date": "2026-12-22",
+        "doi": "10.5281/zenodo.25537333",
+        "note": "With an independent fair sign on every coupling of a finite Ising model, the average log partition function is at least half the log of the weighted count of forests. Equality holds exactly when no two cycles of nonzero couplings share an edge. The inequality and its equality case are proved in Lean 4.",
+        "pdf": "/files/papers/25537333.pdf",
+        "version": "v1",
+        "page": "/files/papers/weighted-forests-bound-the-quenched-free-energy.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "Give every coupling K_e of an Ising model on a finite multigraph an independent fair sign. We prove that the average of log Ẑ, where Ẑ is the partition function divided by 2^|V|, is at least half the logarithm of the generating function of forests with edge weights sinh² K_e. Equality holds exactly when no two cycles of edges with nonzero coupling share an edge. In terms of bond percolation, the annealed average log E Ẑ exceeds the quenched average E log Ẑ by at most −½ log P(no cycle is open), where edge e is open with probability tanh² K_e. For the Sherrington–Kirkpatrick model with ± couplings the bound is sharp up to o(1) at every inverse temperature below one. The same inequality holds for Gaussian couplings with their variances as edge weights. The proof is a deletion–contraction step for the quenched free energy, in which the forest measure supplies the mixing weight and concavity of the logarithm supplies the sign. The inequality, the exact step and the equality case are also checked in Lean 4.",
+        "keywords": [
+          "spin glass",
+          "quenched free energy",
+          "random-sign Ising model",
+          "arboreal gas",
+          "spanning forests",
+          "bond percolation",
+          "Sherrington-Kirkpatrick model",
+          "Lean 4 formalization"
+        ],
+        "related": {
+          "id": "zenodo-25120695",
+          "label": "Joint concavity of Gaussian spin glass pressure"
+        }
+      },
+      {
         "id": "logic-size",
         "title": "Chaotic size dependence with a single stationary ground-state pair",
         "date": "2026-12-20",
