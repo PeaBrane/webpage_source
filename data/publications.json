@@ -21,6 +21,14 @@
           "critical magnetization",
           "exponential decay",
           "Gaussian domination"
+        ],
+        "doi": "10.5281/zenodo.25507505",
+        "version": "v3",
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.05719v1"
+          }
         ]
       },
       {
@@ -184,6 +192,12 @@
           "random-cluster model",
           "planar connectivity",
           "radial expansion"
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.05728v1"
+          }
         ]
       },
       {
@@ -205,6 +219,12 @@
           "random-cluster model",
           "planar connectivity",
           "scaling exponents"
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.05720v1"
+          }
         ]
       },
       {
@@ -564,6 +584,12 @@
           "FK percolation",
           "critical exponents",
           "bond percolation"
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.05163v1"
+          }
         ]
       },
       {
@@ -675,6 +701,10 @@
           {
             "label": "alphaXiv",
             "url": "https://www.alphaxiv.org/abs/2611.potts-spin-correlations-magnetization-field"
+          },
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.05713v1"
           }
         ],
         "page": "/files/papers/spin-correlations-and-the-magnetization-field-of-the-critical-three-state-potts-model.html",
@@ -721,7 +751,13 @@
           "id": "arxiv-2609-22301",
           "label": "Blue percolation in higher dimensions"
         },
-        "doi": "10.5281/zenodo.25480702"
+        "doi": "10.5281/zenodo.25480702",
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.05723v1"
+          }
+        ]
       },
       {
         "id": "shell-readout",
@@ -823,7 +859,13 @@
         "related": {
           "id": "ea-energy",
           "label": "Energy fluctuations"
-        }
+        },
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.05721v1"
+          }
+        ]
       },
       {
         "id": "ea-energy",
@@ -849,7 +891,13 @@
         "related": {
           "id": "zenodo-25131342",
           "label": "Link overlap under disorder noise"
-        }
+        },
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.05716v1"
+          }
+        ]
       },
       {
         "id": "single-site",
@@ -931,6 +979,12 @@
           "spin glass",
           "link overlap",
           "disorder perturbations"
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.05177v1"
+          }
         ]
       },
       {
@@ -957,7 +1011,13 @@
         "related": {
           "id": "macroscopic-flips",
           "label": "Macroscopic spin flips"
-        }
+        },
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.05149v1"
+          }
+        ]
       },
       {
         "id": "zenodo-25131342",
@@ -1070,6 +1130,12 @@
           "mutual singularity",
           "link overlap",
           "conditional expectation"
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.05168v1"
+          }
         ]
       },
       {
@@ -1134,6 +1200,12 @@
           "boundary conditions",
           "Hilbert projective metric",
           "link overlap"
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.05165v1"
+          }
         ]
       },
       {
@@ -1258,6 +1330,12 @@
           "overlap order",
           "CMR percolation",
           "cluster density"
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.05156v1"
+          }
         ]
       },
       {
@@ -1479,6 +1557,10 @@
           {
             "label": "arXiv v1",
             "url": "https://arxiv.org/abs/2609.22301v1"
+          },
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.05169v1"
           }
         ],
         "page": "/publications/towards-the-spin-glass-transition-in-finite-dimensions-via-blue-percolation.html",
@@ -1735,6 +1817,12 @@
           "Brascamp-Lieb inequality",
           "Edwards-Anderson model",
           "mixed p-spin model"
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.05167v1"
+          }
         ]
       },
       {
@@ -1981,6 +2069,10 @@
           {
             "label": "Zenodo v1",
             "url": "https://doi.org/10.5281/zenodo.24520175"
+          },
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.05710v1"
           }
         ],
         "page": "/files/papers/exponential-boundary-decay-at-almost-every-uniform-field-in-the-finite-range-two-dimensional-random-field-ising-model.html",
@@ -2063,6 +2155,10 @@
           {
             "label": "arXiv v1",
             "url": "https://arxiv.org/abs/2610.06480v1"
+          },
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.05158v1"
           }
         ],
         "page": "/publications/upper-deviations-of-the-sherrington-kirkpatrick-free-energy-the-fifth-order-law-and-the-onset-of-constrained-parisi-measures.html",
@@ -2153,6 +2249,10 @@
           {
             "label": "alphaXiv",
             "url": "https://www.alphaxiv.org/abs/2611.frustration-cancellation-diluted-spin-glasses"
+          },
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.05151v1"
           }
         ],
         "page": "/files/papers/exact-frustration-cancellation-and-uniqueness-at-all-positive-temperatures-for-diluted-j-spin-glasses-slightly-above-the-percolation-threshold.html",
@@ -2280,6 +2380,10 @@
           {
             "label": "alphaXiv",
             "url": "https://www.alphaxiv.org/abs/2609.38220"
+          },
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.05717v1"
           }
         ],
         "page": "/publications/positive-temperature-spin-glass-order-on-the-three-dimensional-migdal-kadanoff-lattice.html",
@@ -2351,7 +2455,13 @@
         "related": {
           "id": "logic-size",
           "label": "Size dependence of ground states"
-        }
+        },
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.05718v1"
+          }
+        ]
       },
       {
         "id": "zenodo-25134762",
@@ -2372,6 +2482,12 @@
           "Gibbs states",
           "spin glass",
           "link overlap"
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.05729v1"
+          }
         ]
       },
       {
@@ -2688,6 +2804,10 @@
           {
             "label": "alphaXiv",
             "url": "https://www.alphaxiv.org/abs/2611.lattice-gauge-log-sobolev-inequality"
+          },
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.05159v1"
           }
         ],
         "page": "/files/papers/log-sobolev-inequality-for-two-dimensional-lattice-gauge-theories-at-all-couplings-including-u-1-and-u-n.html",
@@ -2746,6 +2866,10 @@
           {
             "label": "alphaXiv",
             "url": "https://www.alphaxiv.org/abs/2609.20866"
+          },
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.05171v1"
           }
         ],
         "page": "/publications/critical-and-near-critical-influence-bounds-for-ferromagnetic-ising-models.html",
@@ -2927,6 +3051,12 @@
           "nonamenable graphs",
           "quasi-transitive graphs",
           "two-point operator"
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.05173v1"
+          }
         ]
       },
       {
@@ -3047,6 +3177,10 @@
           {
             "label": "Earlier Zenodo record",
             "url": "https://doi.org/10.5281/zenodo.24023189"
+          },
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.05152v1"
           }
         ],
         "page": "/files/papers/critical-site-percolation-dies-on-almost-every-quasi-transitive-graph.html",
@@ -3388,7 +3522,13 @@
         "related": {
           "id": "ea-energy",
           "label": "Classical energy fluctuations"
-        }
+        },
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.05715v1"
+          }
+        ]
       },
       {
         "id": "random-defects",
@@ -3571,6 +3711,10 @@
           {
             "label": "alphaXiv",
             "url": "https://www.alphaxiv.org/abs/2611.greens-function-windings-interacting-fermion-chains"
+          },
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.05166v1"
           }
         ],
         "page": "/files/green-s-function-windings-are-not-phase-invariants-in-interacting-fermion-chains.html",
@@ -3714,6 +3858,10 @@
           {
             "label": "Zenodo v1",
             "url": "https://doi.org/10.5281/zenodo.24396899"
+          },
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.05148v1"
           }
         ],
         "page": "/files/papers/rapid-mixing-of-path-integral-monte-carlo-for-the-two-dimensional-transverse-field-ising-model-throughout-the-disordered-phase-and-in-every-nonzero-longitudinal-field.html",
@@ -3810,6 +3958,12 @@
           "Bell pairs",
           "separable operations",
           "strong converse"
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.05160v1"
+          }
         ]
       },
       {
@@ -3824,6 +3978,10 @@
           {
             "label": "ResearchGate",
             "url": "https://www.researchgate.net/publication/418213823"
+          },
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.05147v1"
           }
         ],
         "page": "/files/papers/a-three-qubit-counterexample-to-the-non-rotated-petz-recovery-bound-for-conditional-mutual-information.html",
@@ -3862,6 +4020,12 @@
           "diamond norm",
           "tensor powers",
           "chi-squared divergence"
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.05725v1"
+          }
         ]
       },
       {
@@ -3942,6 +4106,10 @@
           {
             "label": "alphaXiv",
             "url": "https://www.alphaxiv.org/abs/2611.particle-marginals-hall-conductance"
+          },
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.05170v1"
           }
         ],
         "page": "/files/papers/fixed-order-particle-marginals-do-not-determine-the-hall-conductance.html",
@@ -4129,6 +4297,10 @@
           {
             "label": "arXiv v1",
             "url": "https://arxiv.org/abs/2602.19045v1"
+          },
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.05172v1"
           }
         ],
         "page": "/files/peapods-a-rust-accelerated-monte-carlo-package-for-ising-and-xy-spin-systems.html",
@@ -4204,6 +4376,12 @@
           "element distinctness",
           "tensor networks",
           "counting and unambiguous circuits"
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.05162v1"
+          }
         ]
       },
       {
@@ -4252,6 +4430,12 @@
           "planar graphs",
           "matrix multiplication exponent",
           "VNP"
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.05174v1"
+          }
         ]
       },
       {
@@ -4534,6 +4718,10 @@
           {
             "label": "Zenodo v1",
             "url": "https://doi.org/10.5281/zenodo.24704687"
+          },
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.05176v1"
           }
         ],
         "page": "/files/papers/go-with-situational-superko-and-a-succinct-history-is-expspace-complete-and-tight-all-ko-superko-games-are-in-pspace.html",
@@ -4576,6 +4764,10 @@
           {
             "label": "Zenodo v1",
             "url": "https://doi.org/10.5281/zenodo.24710591"
+          },
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.05726v1"
           }
         ],
         "page": "/files/papers/tetris-three-rows.html",
@@ -5028,6 +5220,12 @@
           "Gaussian channel",
           "spin glass",
           "site overlap"
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.05164v1"
+          }
         ]
       },
       {
@@ -5050,6 +5248,12 @@
           "Pinsker factor",
           "stationary random fields",
           "Edwards-Anderson model"
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.05708v1"
+          }
         ]
       },
       {
