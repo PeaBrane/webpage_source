@@ -2433,6 +2433,27 @@
     "name": "Ising models & lattice fields",
     "papers": [
       {
+        "id": "zenodo-25512251",
+        "title": "Height fluctuations around two magnetic defects in the six-vertex model",
+        "date": "2026-12-21",
+        "doi": "10.5281/zenodo.25512251",
+        "note": "Assuming a common plane limit and Gaussian free field convergence without defects, a source and a sink on one row or column add an explicit angular term to the limiting height differential.",
+        "pdf": "/files/papers/25512251.pdf",
+        "version": "v1",
+        "page": "/files/papers/height-fluctuations-around-two-magnetic-defects-in-the-six-vertex-model.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "A source and a sink in the six-vertex model force a nonzero height period around each of two points. We show when the fluctuations around these points are the same as in the unmarked plane. Take weights a = b = 1 and 1 ≤ c ≤ √2. Assume a common symmetric zero-slope plane limit in paired squares and weak convergence of its height on smooth neutral tests to a Gaussian free field. For defects on a common row or column at each scale, the height differential in the normalized marked law converges on smooth tests off the defects, jointly and with all moments, to the vacuum differential plus the difference of the two angular differentials divided by π. For arbitrary separated positions we prove a weighted version, giving the same probability limit whenever the pair weight stays comparable to a row pair at the observation scale. Reflection and a two-copy switch control the cost of the defects. A second use of reflection rules out random logarithmic terms that local Gaussian integration by parts cannot detect. The proof needs no asymptotic formula for the pair weight.",
+        "keywords": [
+          "six-vertex model",
+          "Gaussian free field",
+          "magnetic defects",
+          "reflection positivity",
+          "height fluctuations"
+        ]
+      },
+      {
         "id": "logic-contours",
         "title": "Undecidable contour closure in a fixed two-dimensional lattice model",
         "date": "2026-12-20",
