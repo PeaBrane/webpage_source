@@ -4,6 +4,33 @@
     "name": "Potts models & random clusters",
     "papers": [
       {
+        "id": "cut-counts",
+        "title": "Counting cuts of the cubic lattice with spanning trees",
+        "date": "2026-12-22",
+        "note": "The number of minimal cuts of ℤᵈ that have m edges and contain a given edge is at most d⁻¹ exp((m−1)h_d/(d−1)), where h_d is the spanning-tree entropy per site. As an application, the Potts transition is discontinuous for all integers q ≥ 157 in three dimensions and q ≥ 222 in four.",
+        "pdf": "/files/pei-2026-cut-counts.pdf",
+        "page": "/files/cut-counts.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "Let h_d be the spanning-tree entropy per site of ℤᵈ, d ≥ 2. We show that at most d⁻¹ exp((m−1)h_d/(d−1)) minimal cuts of ℤᵈ have m edges and contain a given edge. This is less than (2d)^(m/(d−1)), whose exponent for large d is about half that of the bound of Balister and Bollobás. The growth rate per edge is at most 2.309 on ℤ³ and 1.948 on ℤ⁴. We also show that a finite connected subgraph of ℤᵈ with b independent cycles has at least exp(b h_d/(d−1)) spanning trees, with the best possible constant. For planar regions without holes this is a theorem of Tapp. Both results follow from one lower bound for the probability that a uniform spanning tree avoids a given set of edges. We prove it by treating edges as vectors in a module over Laurent polynomials and bounding the covolumes of its submodules. As an application, the transition of the q-state Potts model is discontinuous for all integers q ≥ 157 in three dimensions and q ≥ 222 in four.",
+        "keywords": [
+          "minimal cuts",
+          "Peierls contours",
+          "uniform spanning tree",
+          "spanning-tree entropy",
+          "number of spanning trees",
+          "Potts model",
+          "first-order phase transition"
+        ],
+        "version": "v1",
+        "doi": "10.5281/zenodo.25537665",
+        "related": {
+          "id": "potts-discontinuity",
+          "label": "Discontinuity of the Potts transition"
+        }
+      },
+      {
         "id": "potts-discontinuity",
         "title": "Discontinuity of the Potts transition and decay of critical connectivities",
         "date": "2026-12-21",
@@ -29,7 +56,11 @@
             "label": "Hexagon v1",
             "url": "https://hexagonmath.org/2612.05719v1"
           }
-        ]
+        ],
+        "related": {
+          "id": "cut-counts",
+          "label": "Counting cuts with spanning trees"
+        }
       },
       {
         "id": "fk-connectivity-cft",
