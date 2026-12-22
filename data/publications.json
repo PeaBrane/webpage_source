@@ -1613,6 +1613,31 @@
     "name": "Spin glasses & disorder",
     "papers": [
       {
+        "id": "zenodo-25545356",
+        "title": "When a new bond weakens a spin glass correlation",
+        "date": "2026-12-22",
+        "note": "Adding a Gaussian bond across a cycle raises a mean squared spin correlation at high temperature and lowers it at low temperature. For other laws the low-temperature sign follows the hazard rate of the bond strength, under a condition on its density.",
+        "version": "v1",
+        "page": "/files/papers/when-a-new-bond-weakens-a-spin-glass-correlation.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "On a cycle with independent standard Gaussian Ising couplings, add an independent bond of the same law between opposite vertices. For two interior sites equally far along the two arms, the disorder average of the squared spin correlation increases at high temperature and decreases at low positive temperature. This includes the middle bond of two adjacent squares. For symmetric disorder whose magnitude has a bounded continuously differentiable density positive on the open half-line, we compute the first low-temperature correction by separating two kinds of near degeneracy. When the bond magnitude has a bounded, positive, continuously differentiable, nonincreasing density, a nonconstant increasing hazard rate gives a loss and a nonconstant decreasing hazard rate gives a gain. Exponential magnitudes cancel the leading change. We also construct smooth increasing hazards that give a gain when the density restriction is dropped.",
+        "keywords": [
+          "Ising spin glass",
+          "squared correlations",
+          "Gaussian disorder",
+          "hazard rate",
+          "correlation inequalities"
+        ],
+        "related": {
+          "id": "zenodo-25120695",
+          "label": "Joint concavity of Gaussian spin glass pressure"
+        },
+        "doi": "10.5281/zenodo.25545356",
+        "pdf": "/files/papers/25545356.pdf"
+      },
+      {
         "id": "zenodo-25537333",
         "title": "Weighted forests bound the quenched free energy of random-sign Ising models",
         "date": "2026-12-22",
