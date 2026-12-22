@@ -2433,6 +2433,28 @@
     "name": "Ising models & lattice fields",
     "papers": [
       {
+        "id": "zenodo-25537095",
+        "title": "The critical point of the McCoy–Wu random Ising model",
+        "date": "2026-12-22",
+        "doi": "10.5281/zenodo.25537095",
+        "note": "For independent, identically distributed ferromagnetic layers, the two-dimensional McCoy–Wu Ising model has a unique Gibbs state when the coupling along the layers is smaller on average than the dual coupling between them, and a spontaneous magnetization when it is larger. The critical point itself is not covered.",
+        "pdf": "/files/papers/25537095.pdf",
+        "version": "v1",
+        "page": "/files/papers/the-critical-point-of-the-mccoy-wu-random-ising-model.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "In the two-dimensional Ising model of McCoy and Wu the couplings are random from layer to layer and constant along each layer. They argued in 1968 that its transition sits where the couplings along the layers and the dual couplings between them balance on average. We prove this for independent and identically distributed ferromagnetic layers. Let b be the coupling along a layer and a the Kramers–Wannier dual of the coupling to the next layer, with the inverse temperature included. If 𝔼b < 𝔼a, the infinite-volume Gibbs state is almost surely unique. If 𝔼a < 𝔼b, there is almost surely a spontaneous magnetization in every layer. Under mild moment conditions this gives a single critical temperature. Both halves rest on one estimate, a decay bound across the layers which is uniform in the displacement along them. Applied to the dual model it rules out large dual circuits. Applied to the model itself, together with a lower bound on the spectral gap of the row transfer matrix of a strip, it rules out magnetization. The estimate allows couplings of both signs. If the couplings along the layers have a symmetric law and all couplings are integrable, it gives decay of the disorder average of the squared two-point function at every positive temperature, in infinite strips and uniformly in their width.",
+        "keywords": [
+          "Ising model",
+          "layered disorder",
+          "McCoy-Wu model",
+          "critical temperature",
+          "Edwards-Anderson model",
+          "random matrix products"
+        ]
+      },
+      {
         "id": "zenodo-25512251",
         "title": "Height fluctuations around two magnetic defects in the six-vertex model",
         "date": "2026-12-21",
