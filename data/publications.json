@@ -3033,6 +3033,31 @@
     "name": "Percolation & random graphs",
     "papers": [
       {
+        "id": "zenodo-25537922",
+        "title": "Continuity at the threshold for one-dimensional percolation heavier than the inverse square",
+        "date": "2026-12-22",
+        "note": "For independent percolation on ℤ with couplings J(n) that decay regularly and satisfy n²J(n) → ∞, however slowly, there is no infinite cluster at the threshold. This includes J(n) = n⁻² log log n. For irregular couplings the Bäumler–Hutchcroft conjecture remains open in general.",
+        "pdf": "/files/papers/25537922.pdf",
+        "page": "/files/papers/continuity-at-the-threshold-for-one-dimensional-percolation-heavier-than-the-inverse-square.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "In independent percolation on ℤ, join x and y with probability 1 − exp(−λJ(|x−y|)), where Σ J(n) < ∞. When J(n) is of order n⁻² the density of the infinite cluster jumps at the critical value λ_c. Bäumler and Hutchcroft conjectured that it vanishes at λ_c as soon as n²J(n) → ∞. We prove this for kernels with regular decay, namely when J(v) ≤ C(u/v)^s J(u) for all large u ≤ v and some s > 1. This includes J(n) = n⁻²g(n) for every slowly varying g → ∞, however slowly g grows. For irregular kernels we give a sufficient condition that compares the total coupling across the boundary of a block with the smallest couplings inside it.",
+        "keywords": [
+          "long-range percolation",
+          "continuous phase transition",
+          "inverse-square interaction",
+          "slowly varying function",
+          "renormalization"
+        ],
+        "version": "v1",
+        "doi": "10.5281/zenodo.25537922",
+        "related": {
+          "id": "zenodo-25536532",
+          "label": "The critical density in one-dimensional inverse-square percolation"
+        }
+      },
+      {
         "id": "zenodo-25536532",
         "title": "The critical density in one-dimensional inverse-square percolation",
         "date": "2026-12-22",
