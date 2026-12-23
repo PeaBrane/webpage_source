@@ -2862,6 +2862,32 @@
     "name": "Ising models & lattice fields",
     "papers": [
       {
+        "id": "zenodo-25583061",
+        "title": "Electric fields of the critical six-vertex model for −1 < Δ < −1/2",
+        "date": "2026-12-23",
+        "pdf": "/files/papers/25583061.pdf",
+        "note": "For −1 < Δ < −1/2, a function of the four arrows at one vertex of the six-vertex model has the plane scaling limit of a Coulomb gas electric operator, with all correlations at separated points. Its pair correlation has the order of the two-arm probability times the mixing rate of the random-cluster model. The proofs use unrefereed preprints. The convergence results depend on an OpenAI preprint whose proof a public audit disputes.",
+        "doi": "10.5281/zenodo.25583061",
+        "version": "v1",
+        "page": "/files/papers/electric-fields-of-the-critical-six-vertex-model-between-minus-one-and-minus-one-half.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "For each fixed Δ ∈ (−1, −1/2) we consider the six-vertex model on ℤ² with weights a = b = 1 and c² = 2 − 2Δ. At each vertex we define two complex conjugate functions U₊ and U₋ of the four arrows. We prove that their correlations at separated vertices converge, after one multiplicative normalization n(R) = R^(−x+o(1)) per vertex, x = π/(2 arccos Δ), to the neutral Coulomb gas product ∏_{i<l} |z_i − z_l|^(2x s_i s_l). The averages of U_± converge, jointly with the height function, to the renormalized exponentials e^(±iπH) of its Gaussian limit H. The model is coupled to the critical random-cluster model with cluster weight q = 4Δ² ∈ (1, 4). We prove an exact formula for the pair correlation in this model, and we show that the pair has the order of the product of the two-arm probability and the mixing rate of Duminil-Copin and Manolescu. As a by-product, if the mixing rate is smaller than the two-arm probability by a power of the scale, then its exponent is 3κ/8 − 1, κ = 4π/arccos Δ. This implication does not use convergence of all loops. The case Δ = −1/2 is the subject of an earlier paper of the author. The proofs use recent preprints that have not been refereed, among them three manuscripts of OpenAI, on the Gaussian limit of the height and on scaling limits of random-cluster interfaces, and three earlier preprints of the author. A public audit disputes the proof of one of the manuscripts of OpenAI, on which the convergence results depend.",
+        "keywords": [
+          "six-vertex model",
+          "random-cluster model",
+          "Gaussian free field",
+          "Coulomb gas",
+          "electric field",
+          "mixing rate"
+        ],
+        "related": {
+          "id": "zenodo-25557424",
+          "label": "Electric fields of the six-vertex model at Δ = −1/2"
+        }
+      },
+      {
         "id": "zenodo-25566658",
         "title": "Continuity of the magnetization in Ising chains heavier than the inverse square",
         "date": "2026-12-23",
