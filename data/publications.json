@@ -798,13 +798,17 @@
       {
         "id": "zenodo-24293388",
         "title": "Mixing-rate and thermal exponents for planar random-cluster models",
-        "date": "2026-12-08",
-        "doi": "10.5281/zenodo.24293388",
-        "note": "For 1 < q < 4, convergence of the full loop ensemble determines the mixing and correlation-length exponents.",
-        "pdf": "/files/papers/24293388.pdf",
-        "version": "v1",
+        "date": "2026-12-23",
+        "doi": "10.5281/zenodo.25583179",
+        "note": "For 1 < q < 4, convergence of the full loop ensemble determines the mixing and correlation-length exponents. The convergence is taken from OpenAI preprints that have not been refereed, and a public audit disputes the proof. Version 2 describes the status of all inputs; the theorems and proofs are unchanged.",
+        "pdf": "/files/papers/25583179.pdf",
+        "version": "v2",
         "arxiv": "2612.12312v1",
         "editions": [
+          {
+            "label": "Zenodo v1",
+            "url": "https://doi.org/10.5281/zenodo.24293388"
+          },
           {
             "label": "ResearchGate",
             "url": "https://www.researchgate.net/publication/417975955"
@@ -822,7 +826,7 @@
         "authors": [
           "Yan Ru Pei"
         ],
-        "abstract": "For the critical square-lattice random-cluster model with cluster weight 1 < q < 4, we derive the mixing-rate exponent ι = 3κ/8 − 1 from whole-plane convergence of the interface loops to nested CLE_κ, where √q = −2 cos(4π/κ). The estimate is uniform over the inner scale. The scaling relations then give the correlation-length exponent ν = 8/[3(8 − κ)] and, for 2 < q < 4, the specific-heat exponent α = 2 − 2ν; in particular, ν = 5/6 and α = 1/3 for the three-state Potts model. Combined with the one-arm exponent, this gives the order-parameter, susceptibility and magnetic-field exponents. We also obtain lower bounds for every alternating multi-arm probability from chordal interface convergence. The mixing-rate argument uses the loop-parity estimate of Liu, Wu and Zhuang in a random domain enclosed by a macroscopic interface. A boundary-condition comparison transfers the result to deterministic boxes. Stability of nesting order and self-duality identify the continuum parity difference, so convergence with free boundary conditions in a fixed domain is unnecessary.",
+        "abstract": "For the critical square-lattice random-cluster model with cluster weight 1 < q < 4, we derive the mixing-rate exponent ι = 3κ/8 − 1 from whole-plane convergence of the interface loops to nested CLE_κ, where √q = −2 cos(4π/κ). The estimate is uniform over the inner scale. The scaling relations then give the correlation-length exponent ν = 8/[3(8 − κ)] and, for 2 < q < 4, the specific-heat exponent α = 2 − 2ν; in particular, ν = 5/6 and α = 1/3 for the three-state Potts model. Combined with the one-arm exponent, this gives the order-parameter, susceptibility and magnetic-field exponents. We also obtain lower bounds for every alternating multi-arm probability from chordal interface convergence. The mixing-rate argument uses the loop-parity estimate of Liu, Wu and Zhuang in a random domain enclosed by a macroscopic interface. A boundary-condition comparison transfers the result to deterministic boxes. Stability of nesting order and self-duality identify the continuum parity difference, so convergence with free boundary conditions in a fixed domain is unnecessary. The convergence of the interfaces is stated as a theorem in recent preprints of OpenAI. They have not been refereed, and a public audit disputes the proof.",
         "keywords": [
           "random-cluster model",
           "mixing-rate exponent",
