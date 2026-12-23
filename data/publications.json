@@ -2693,6 +2693,34 @@
     "name": "Ising models & lattice fields",
     "papers": [
       {
+        "id": "zenodo-25565886",
+        "title": "The compact boson limit of the critical six-vertex model on the torus",
+        "date": "2026-12-23",
+        "pdf": "/files/papers/25565886.pdf",
+        "note": "For the six-vertex model with a = b = 1 and fixed √3 ≤ c < 2, the partition function, the height with its periods, and the low spectrum of the transfer matrix on large tori converge to those of the compactified free field, with consequences for the XXZ chain. Several inputs come from unrefereed preprints.",
+        "doi": "10.5281/zenodo.25565886",
+        "version": "v1",
+        "page": "/files/papers/the-compact-boson-limit-of-the-critical-six-vertex-model-on-the-torus.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "We study the six-vertex model with weights \\(a=b=1\\) and one fixed \\(c\\in[\\sqrt3,2)\\), that is \\(\\Delta=1-c^2/2\\in(-1,-\\frac12]\\), on tori of even width \\(N\\) and height \\(M\\) with \\(M/N\\to\\tau\\). We prove that the partition function, divided by \\(\\mathrm e^{fNM}\\), converges to the partition function of the compactified free field in which the height is defined modulo two and has stiffness \\(\\theta=\\arccos\\Delta\\). For even \\(M\\) the two periods of the height converge to a discrete Gaussian law. Given the periods, the height converges to a free field with covariance \\((2/\\theta)(-\\Delta)^{-1}\\) and an independent uniform additive constant modulo two. In each arrow sector the low eigenvalues of the row transfer matrix, with their signs and their translation characters, converge to the levels of the same theory. As an application we obtain the lowest energies in the sectors of fixed magnetization and the Gaussian fluctuations of the magnetization of the XXZ chain with anisotropy in \\([\\frac12,1)\\). The same constant appears in both, as Haldane's theory of one-dimensional quantum fluids predicts. The proof combines circuit estimates for level lines, the Gaussian limit of the height in the plane, Bethe roots at a fixed magnetization, and reflection positivity. Several of the inputs come from recent preprints that have not been refereed. The limit of the partition function was predicted by di Francesco, Saleur and Zuber. The variance \\(2/\\theta\\) of the plane limit is known. We do not use it as an input, and the comparison of the two directions of the torus gives a second derivation of it.",
+        "keywords": [
+          "six-vertex model",
+          "height function",
+          "Gaussian free field",
+          "compactified free field",
+          "transfer matrix",
+          "Bethe ansatz",
+          "finite-size corrections",
+          "XXZ chain"
+        ],
+        "related": {
+          "id": "zenodo-25557424",
+          "label": "Electric fields of the six-vertex model at Δ = −1/2"
+        }
+      },
+      {
         "id": "zenodo-25557424",
         "title": "Electric fields of the six-vertex model at Δ = −1/2",
         "date": "2026-12-22",
