@@ -86,7 +86,13 @@
         "related": {
           "id": "percolation-stress",
           "label": "The logarithmic stress partner of critical square-bond percolation"
-        }
+        },
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.05733v1"
+          }
+        ]
       },
       {
         "id": "percolation-local-tilts",
@@ -975,6 +981,10 @@
           {
             "label": "arXiv v1",
             "url": "https://arxiv.org/abs/2605.17338v1"
+          },
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.05731v1"
           }
         ],
         "page": "/files/at-most-two-infinite-blue-clusters-in-the-cmr-representation-of-the-edwards-anderson-spin-glass.html",
@@ -1689,7 +1699,13 @@
         "related": {
           "id": "zenodo-25126003",
           "label": "The stationary law of one spin sample"
-        }
+        },
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.05735v1"
+          }
+        ]
       },
       {
         "id": "sparse-glass",
@@ -2436,6 +2452,10 @@
           {
             "label": "alphaXiv",
             "url": "https://www.alphaxiv.org/abs/2609.37479"
+          },
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.05760v1"
           }
         ],
         "page": "/publications/vertical-and-reentrant-ferromagnetic-boundaries-below-the-nishimori-point.html",
@@ -3143,6 +3163,10 @@
           {
             "label": "alphaXiv",
             "url": "https://www.alphaxiv.org/abs/2611.01490"
+          },
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.05732v1"
           }
         ],
         "lean": [
@@ -3537,6 +3561,10 @@
           {
             "label": "alphaXiv",
             "url": "https://www.alphaxiv.org/abs/2611.effective-conductance-arboreal-gas"
+          },
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.05727v1"
           }
         ],
         "page": "/files/papers/an-effective-conductance-bound-for-the-arboreal-gas.html",
@@ -3699,7 +3727,13 @@
         "related": {
           "id": "quantum-clt",
           "label": "Quantum energy fluctuations"
-        }
+        },
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.05758v1"
+          }
+        ]
       },
       {
         "id": "quantum-clt",
@@ -4047,6 +4081,12 @@
           "percolation",
           "BK inequality",
           "cycle codes"
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.05712v1"
+          }
         ]
       },
       {
@@ -4744,6 +4784,10 @@
           {
             "label": "alphaXiv",
             "url": "https://www.alphaxiv.org/abs/2611.random-ksat-exact-interpolation-bounds"
+          },
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.05722v1"
           }
         ],
         "page": "/files/papers/upper-bounds-on-the-random-k-sat-threshold-for-k-4-5-6-7-from-exact-interpolation-certificates.html",
