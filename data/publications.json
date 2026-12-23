@@ -2719,6 +2719,31 @@
     "name": "Ising models & lattice fields",
     "papers": [
       {
+        "id": "zenodo-25566658",
+        "title": "Continuity of the magnetization in Ising chains heavier than the inverse square",
+        "date": "2026-12-23",
+        "note": "For Ising chains on ℤ with n²J(n) → ∞, the spontaneous magnetization vanishes at the critical temperature if J is comparable to a regularly decaying envelope on a positive proportion of distances. This includes J(n) = n⁻² log log n.",
+        "pdf": "/files/papers/25566658.pdf",
+        "page": "/files/papers/continuity-of-the-magnetization-in-ising-chains-heavier-than-the-inverse-square.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "Consider the ferromagnetic Ising chain on ℤ with summable couplings J(n) ≥ 0. If n²J(n) has a limit in (0, ∞), the spontaneous magnetization jumps at the critical temperature. We prove that it vanishes there if n²J(n) → ∞, provided that J lies below a regularly decaying sequence and is comparable to it on a set of distances of positive lower density. This includes J(n) = n⁻² log log n, and J(n) = n⁻²g(n) for every slowly varying g → ∞. Reflection positivity is not assumed. The proof combines the pressure method of Bhattacharya for the inverse-square chain with a block argument from percolation. What is special to the Ising model is the Lee–Yang theorem. It controls the response of the pressure to the removal of a thin layer of couplings. For the Potts model with q ≥ 3 states the magnetization can be a discontinuous function of the temperature under the same assumptions, by a theorem of Biskup, Chayes and Crawford.",
+        "keywords": [
+          "long-range Ising model",
+          "continuous phase transition",
+          "inverse-square interaction",
+          "random-cluster model",
+          "Lee–Yang theorem"
+        ],
+        "version": "v1",
+        "doi": "10.5281/zenodo.25566658",
+        "related": {
+          "id": "zenodo-25537922",
+          "label": "Continuity at the threshold for one-dimensional percolation heavier than the inverse square"
+        }
+      },
+      {
         "id": "zenodo-25565886",
         "title": "The compact boson limit of the critical six-vertex model on the torus",
         "date": "2026-12-23",
