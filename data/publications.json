@@ -3394,6 +3394,34 @@
     "name": "Percolation & random graphs",
     "papers": [
       {
+        "id": "zenodo-25566776",
+        "title": "Near-critical percolation and the minimal spanning tree on the square lattice",
+        "date": "2026-12-23",
+        "note": "Bond percolation on ℤ² near its critical point, critical dynamical percolation and the minimal spanning tree have the scaling limits which Garban, Pete and Schramm constructed on the triangular lattice, up to an explicit change of scale in the parameter and in time. The critical input is an OpenAI preprint that has not been refereed, and a public audit disputes its proof.",
+        "version": "v1",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "We prove scaling limits for bond percolation on the square lattice near its critical point. The near-critical ensemble, in which the edge probability moves through the critical window, and critical dynamical percolation both converge, as processes in the space of quad crossings. The limits are those which Garban, Pete and Schramm constructed for site percolation on the triangular lattice, with the parameter and the time multiplied by an explicit constant, the ratio √3 of the numbers of edges and sites per unit area. The minimal spanning tree of the square lattice with independent uniform labels converges to the same limit as the one on the triangular lattice, and here no constant appears. Garban, Pete and Schramm expected such results once the critical scaling limit is known on the square lattice. For that we take as given a theorem on the interface loops of critical percolation in the plane, from a recent preprint of OpenAI. It is not yet refereed, and a public audit disputes its proof. From this theorem we derive the convergence of all quad crossings and of the measures that count pivotal edges. The passage to the critical window then uses estimates at the critical point only. Along the way we add a missing case to the proof of Garban, Pete and Schramm for the minimal spanning tree on the triangular lattice. Their theorem stands.",
+        "keywords": [
+          "near-critical percolation",
+          "dynamical percolation",
+          "minimal spanning tree",
+          "bond percolation",
+          "square lattice",
+          "scaling limit",
+          "pivotal measure",
+          "conformal loop ensemble"
+        ],
+        "related": {
+          "id": "zenodo-25549968",
+          "label": "Exceptional times of critical dynamical percolation on the square lattice"
+        },
+        "doi": "10.5281/zenodo.25566776",
+        "page": "/files/papers/near-critical-percolation-and-the-minimal-spanning-tree-on-the-square-lattice.html",
+        "pdf": "/files/papers/25566776.pdf"
+      },
+      {
         "id": "zenodo-25557665",
         "title": "The time constant of critical first-passage percolation on the square lattice",
         "date": "2026-12-23",
