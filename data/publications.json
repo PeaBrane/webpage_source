@@ -3398,7 +3398,7 @@
         "title": "Near-critical percolation and the minimal spanning tree on the square lattice",
         "date": "2026-12-23",
         "note": "Bond percolation on ℤ² near its critical point, critical dynamical percolation and the minimal spanning tree have the scaling limits which Garban, Pete and Schramm constructed on the triangular lattice, up to an explicit change of scale in the parameter and in time. The critical input is an OpenAI preprint that has not been refereed, and a public audit disputes its proof.",
-        "version": "v1",
+        "version": "v2",
         "authors": [
           "Yan Ru Pei"
         ],
@@ -3417,9 +3417,15 @@
           "id": "zenodo-25549968",
           "label": "Exceptional times of critical dynamical percolation on the square lattice"
         },
-        "doi": "10.5281/zenodo.25566776",
+        "doi": "10.5281/zenodo.25566933",
         "page": "/files/papers/near-critical-percolation-and-the-minimal-spanning-tree-on-the-square-lattice.html",
-        "pdf": "/files/papers/25566776.pdf"
+        "pdf": "/files/papers/25566933.pdf",
+        "editions": [
+          {
+            "label": "Zenodo v1",
+            "url": "https://doi.org/10.5281/zenodo.25566776"
+          }
+        ]
       },
       {
         "id": "zenodo-25557665",
