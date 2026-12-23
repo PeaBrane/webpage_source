@@ -4,6 +4,33 @@
     "name": "Potts models & random clusters",
     "papers": [
       {
+        "id": "zenodo-25583069",
+        "title": "Exponential decay and mass of the critical planar three-state Potts model in a magnetic field",
+        "date": "2026-12-23",
+        "note": "In the critical three-state Potts model on ℤ², a magnetic field H > 0 on one colour makes correlations decay exponentially, with correlation length H^(−15/28+o(1)). In the scaling limit the mass is exactly C h^(15/28). The lattice theorem does not use the OpenAI preprint on random-cluster loops. The scaling limit does; that preprint has not been refereed, and a public audit disputes its proof.",
+        "version": "v1",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "At its critical temperature the three-state Potts model on the square lattice has correlations that decay like a power of the distance. We show that a magnetic field H > 0 which favours one of the three colours makes them decay exponentially, and that the correlation length is H^(−15/28+o(1)) as H → 0. More precisely, the correlation length is of the order of the length L at which H L² π(L) = 1, where π is the one-arm probability of the critical random-cluster model. For the Ising model this is a theorem of Camia, Jiang and Newman. Our proof covers both models. It works on the lattice with crossing estimates, and it uses neither scaling limits nor the correlation inequalities that are special to the Ising model. Only the value of the exponent rests on more, namely on the one-arm exponent 2/15, which is known from recent preprints. The proof uses the fact that, with high probability, a bounded number of large clusters surrounds a box in such a way that consecutive ones are joined by a lattice edge. For rectangles this is a theorem of Duminil-Copin, Manolescu and Tassion, for which we give another proof. For the three-state model we then show that the magnetization field has a scaling limit in a field of strength h, and that its mass is exactly C h^(15/28) with 0 < C < ∞. We also find the limit of the magnetization, divided by the one-arm probability at the natural scale. This second part uses a theorem on the loops of the random-cluster model from a recent preprint of OpenAI. It is not yet refereed, and a public audit disputes its proof.",
+        "keywords": [
+          "Potts model",
+          "magnetic field",
+          "random-cluster model",
+          "exponential decay",
+          "correlation length",
+          "mass gap",
+          "near-critical scaling limit"
+        ],
+        "related": {
+          "id": "zenodo-24289951",
+          "label": "Spin correlations and the magnetization field of the critical three-state Potts model"
+        },
+        "doi": "10.5281/zenodo.25583069",
+        "pdf": "/files/papers/25583069.pdf",
+        "page": "/files/papers/critical-three-state-potts-model-in-a-magnetic-field.html"
+      },
+      {
         "title": "Minkowski content of the CLE₄ carpets from two-valued sets",
         "date": "2026-12-23",
         "note": "A short proof that the carpets of a nested CLE₄, in a disc or in the plane, have a Minkowski content of dimension 15/8, with a power rate in L² in a fixed domain. The convergence is part of a theorem of Miller and Yuan for 8/3 < κ < 8. The proof here iterates two-valued sets of the Gaussian free field. It also shows that the conformal Minkowski content of the CLE₄ carpet exists, which Schoug, Sepúlveda and Viklund had left open.",
