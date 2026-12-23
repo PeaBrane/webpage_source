@@ -2666,6 +2666,32 @@
     "name": "Ising models & lattice fields",
     "papers": [
       {
+        "id": "logic-cooling",
+        "title": "Uniform ground states on finite tori and an undecidable magnetization limit",
+        "date": "2026-12-22",
+        "note": "Every periodic sample of these Ising models has only the two uniform ground states. In the infinite plane, the magnetization left after cooling is still one or zero, and no algorithm can tell which.",
+        "version": "v1",
+        "page": "/files/papers/uniform-ground-states-on-finite-tori-and-an-undecidable-magnetization-limit.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "We construct periodic finite-range Ising models on the square lattice with integer pair couplings and no field. On every torus of whole unit cells the only ground configurations are all plus and all minus. Nevertheless the spontaneous magnetization tends to either one or zero as the temperature decreases to zero, and no algorithm can decide which. The same alternative holds for the mean squared magnetization on L×L cell tori whenever the inverse temperature tends to infinity and is o(L). Cooling each fixed torus first always gives one. The construction encodes a plane tiling in configurations with zero spin sum in every cell and positive entropy per spin. Aperiodicity excludes these configurations from every torus, but the energy cost of closing a square grows at most linearly in its side. A uniform field equal to one tenth of the temperature gives the same undecidable alternative for the signed mean spin.",
+        "keywords": [
+          "Ising model",
+          "spontaneous magnetization",
+          "residual entropy",
+          "zero temperature",
+          "Wang tiles",
+          "undecidability"
+        ],
+        "related": {
+          "id": "logic-contours",
+          "label": "Undecidable contour closure"
+        },
+        "doi": "10.5281/zenodo.25550098",
+        "pdf": "/files/papers/25550098.pdf"
+      },
+      {
         "id": "zenodo-25537095",
         "title": "The critical point of the McCoy–Wu random Ising model",
         "date": "2026-12-22",
