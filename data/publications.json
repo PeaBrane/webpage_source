@@ -3309,6 +3309,32 @@
     "name": "Percolation & random graphs",
     "papers": [
       {
+        "id": "zenodo-25557665",
+        "title": "The time constant of critical first-passage percolation on the square lattice",
+        "date": "2026-12-23",
+        "note": "For critical first-passage percolation on ℤ² with edge times 0 or 1, the time from the origin to the boundary of the box [−n, n]², divided by log n, tends to 1/(2√3 π), and its variance divided by log n to 2/(3√3 π) − 1/(2π²). General critical laws multiply these by I and I². The values are Yao's from the triangular lattice. The convergence of percolation loops to CLE₆ is taken from an OpenAI preprint that has not been refereed.",
+        "version": "v1",
+        "page": "/files/papers/the-time-constant-of-critical-first-passage-percolation-on-the-square-lattice.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "Give each edge of the square lattice an independent passage time that is \\(0\\) or \\(1\\) with probability \\(1/2\\) each. We show that the first-passage time from the origin to the boundary of the box \\([-n,n]^2\\), divided by \\(\\log n\\), converges to \\(1/(2\\sqrt3\\pi)\\) almost surely and in mean, and that its variance divided by \\(\\log n\\) converges to \\(2/(3\\sqrt3\\pi)-1/(2\\pi^2)\\). For a general distribution function \\(F\\) with \\(F(0)=1/2\\) the two constants are multiplied by \\(I\\) and \\(I^2\\), where \\(I\\) is the infimum of the \\(x>0\\) with \\(F(x)>1/2\\). The almost sure limit needs no moment condition. These are the values that Yao found for sites of the triangular lattice, and we take them from his theorem. Damron, Hanson and Lam proved the extension to general laws on the triangular lattice. They also stated, without a written proof, that it holds on the square lattice, under suitable moment assumptions, once the limits are known there for one law. The new input is a recent preprint of OpenAI, not yet refereed, whose result we take as given: the interface loops of critical bond percolation on the square lattice converge to the conformal loop ensemble CLE\\(_6\\). We use it only to compare the two lattices.",
+        "keywords": [
+          "first-passage percolation",
+          "critical percolation",
+          "time constant",
+          "square lattice",
+          "conformal loop ensemble",
+          "arm events"
+        ],
+        "related": {
+          "id": "zenodo-25549968",
+          "label": "Exceptional times of critical dynamical percolation on the square lattice"
+        },
+        "doi": "10.5281/zenodo.25557665",
+        "pdf": "/files/papers/25557665.pdf"
+      },
+      {
         "id": "zenodo-25549968",
         "title": "Exceptional times of critical dynamical percolation on the square lattice",
         "date": "2026-12-22",
