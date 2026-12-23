@@ -4,6 +4,34 @@
     "name": "Potts models & random clusters",
     "papers": [
       {
+        "id": "zenodo-25576210",
+        "title": "The critical Potts and random-cluster models on the torus: finite-size spectrum and homology of clusters",
+        "date": "2026-12-23",
+        "pdf": "/files/papers/25576210.pdf",
+        "note": "For the critical three-state Potts model, the central charge 4/5 and every scaling dimension are obtained from the leading eigenvalues of the transfer matrix of a finite ring. For the random-cluster model with fixed 1 ≤ q < 4, percolation included, the homology and the number of the winding clusters on a large torus have an explicit limit law. The proof uses a theorem on the six-vertex model from a recent unrefereed preprint of the author.",
+        "doi": "10.5281/zenodo.25576210",
+        "version": "v1",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "We study the critical \\(q\\)-state Potts model and the critical random-cluster model on large tori of the square lattice. For the three-state Potts model, which is not a free-fermion model, we prove that the leading eigenvalues of the diagonal transfer matrix on a ring have the finite-size corrections predicted by conformal field theory. They give the central charge \\(4/5\\) and every scaling dimension, with its multiplicity and its representation of the group of colour permutations. The same proof covers \\(q=2\\), where the result is known in substance from the exact solution of the Ising model. For every fixed real \\(1\\le q<4\\), critical percolation included, we prove that the joint law of the homology class and the number of the non-contractible clusters converges in total variation. The limits for the homology are the formulas of Pinson and Arguin. For the number of clusters we give a product formula, whose generating function is implicit in the Coulomb gas. The partition function converges to the Coulomb gas partition function of di Francesco, Saleur and Zuber. So the limits were predicted in physics. What is new is the proof and, as far as we know, the closed form of the law of the number of clusters. The proof uses an exact relation with the six-vertex model, which goes back to Baxter, Kelland and Wu and to Dubédat, an inversion of this relation, and a theorem on the winding sectors of the six-vertex model from a recent preprint of the author. That preprint has not been refereed. Its proof uses other unrefereed preprints, which were checked with AI assistance on the parts used.",
+        "keywords": [
+          "Potts model",
+          "random-cluster model",
+          "percolation",
+          "transfer matrix",
+          "central charge",
+          "scaling dimensions",
+          "six-vertex model",
+          "torus"
+        ],
+        "related": {
+          "id": "zenodo-25565886",
+          "label": "The compact boson limit of the critical six-vertex model on the torus"
+        },
+        "page": "/files/papers/the-critical-potts-and-random-cluster-models-on-the-torus-finite-size-spectrum-and-homology-of-clusters.html"
+      },
+      {
         "id": "zenodo-25566154",
         "title": "Critical random-cluster loops with free boundary conditions converge to nested CLE in Jordan domains",
         "date": "2026-12-23",
