@@ -4,6 +4,32 @@
     "name": "Potts models & random clusters",
     "papers": [
       {
+        "id": "zenodo-25576917",
+        "title": "An interface of the critical three-state Potts model with fixed and free boundary arcs",
+        "date": "2026-12-23",
+        "note": "Critical three-state Potts model on ℤ² in any bounded Jordan domain, with one spin fixed on a boundary arc and free boundary elsewhere: the interface converges to SLE_10/3(−1). The same proof covers the fuzzy Potts model for real 2 ≤ q < 4. For q ≠ 2 the loop limit in the whole plane is taken from an OpenAI preprint that has not been refereed and whose proof a public audit disputes.",
+        "version": "v1",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "We consider the critical three-state Potts model on the square lattice in a bounded Jordan domain. One spin value is fixed on a boundary arc, and the rest of the boundary is free. We show that the interface between the clusters attached to the fixed arc and the other two spin values converges to SLE_κ(ρ) with κ = 10/3 and ρ = −1. The same proof gives SLE_κ(3κ/2 − 6) for the critical fuzzy Potts model with one fixed spin and any real 2 ≤ q < 4. For the Ising model this is known. The proof starts from a theorem of Köhler-Schindler and Lehmkuehler for free boundary conditions on the whole boundary, which assumes that the loops of the random-cluster model converge. For q ≠ 2 we know this only from a theorem on the loops in the whole plane in a recent preprint of OpenAI. It is not yet refereed, and a public audit disputes its proof. We take the theorem as given. We explore one interface of the free model close to the fixed arc. What is left is a model with one fixed arc in a slightly different domain, and the model in the given domain lies between two such models by monotonicity.",
+        "keywords": [
+          "Potts model",
+          "fuzzy Potts model",
+          "spin interface",
+          "Schramm-Loewner evolution",
+          "free boundary conditions",
+          "scaling limit"
+        ],
+        "related": {
+          "id": "zenodo-25566154",
+          "label": "Critical random-cluster loops with free boundary conditions converge to nested CLE in Jordan domains"
+        },
+        "doi": "10.5281/zenodo.25576917",
+        "pdf": "/files/papers/25576917.pdf",
+        "page": "/files/papers/an-interface-of-the-critical-three-state-potts-model-with-fixed-and-free-boundary-arcs.html"
+      },
+      {
         "id": "zenodo-25576706",
         "title": "Connection probabilities of critical random-cluster models in polygons",
         "date": "2026-12-23",
