@@ -15,6 +15,8 @@ Put two spins close together in the critical three-state Potts model. You can as
 
 The central charge \(c\) measures the strength of fluctuations of the stress tensor, the field that records how correlations respond to a local change of coordinates. In my proof of the three-state Potts conformal field theory, the step that fixes \(c\) comes down to the squared length of a single vector. I want to explain where that vector comes from, and why knowing its length helps us count fields.
 
+The proof rests on results from two preprints. One is the convergence of the loops of the critical random-cluster model, from an [OpenAI preprint](https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Square-lattice-FK-interfaces-and-nested-loops-for-1-leq-q-lt-4-September-23-2026/paper.pdf) that is not refereed and whose proof a [public audit](https://doi.org/10.5281/zenodo.23748731) disputes. The other is a set of analytic results on conformal blocks, from a preprint of [Moriwaki](https://arxiv.org/abs/2209.10443).
+
 ## What can a distant observer see?
 
 Give the three colours the values \(1,\omega,\omega^2\), where \(\omega\) is a cube root of unity different from 1. Write \(\sigma\) for this spin. Changing all the colours cyclically multiplies \(\sigma\) by \(\omega\) and its conjugate \(\bar\sigma\) by \(\omega^{-1}\). The product of the two is neutral. It can therefore have a nonzero average even when each spin averages to zero.
