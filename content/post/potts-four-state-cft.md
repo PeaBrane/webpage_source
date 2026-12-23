@@ -23,6 +23,8 @@ The unnormalized signs on the lattice take values \(\pm1\). The continuum normal
 
 Chen and Xia's formula gives correlations involving any number of copies of a *single* sign. All three signs obey that formula. The challenge is to find out how they behave together. In my proof, the way to compute the three-point constant is to introduce a **fourth point**.
 
+The proof assumes two results from recent preprints: this [formula of Chen and Xia](https://arxiv.org/abs/2605.31374), and the convergence of the square-lattice cluster loops to the conformal loop ensemble CLE₄, by [Hansen and Manolescu](https://arxiv.org/abs/2611.00425).
+
 ## A subtraction that counts clusters
 
 First we need a way to compare \(X\) and \(Y\). In the random-cluster representation, give each cluster an independent uniform colour. Every mark on that cluster inherits the same two coin tosses.
