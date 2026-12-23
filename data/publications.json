@@ -2749,16 +2749,16 @@
       {
         "id": "zenodo-25557424",
         "title": "Electric fields of the six-vertex model at Δ = −1/2",
-        "date": "2026-12-22",
-        "pdf": "/files/papers/25557424.pdf",
-        "note": "At Δ = −1/2 (weights a = b = 1, c = √3), a function of the four arrows at one vertex of the six-vertex model has the plane scaling limit of a Coulomb gas electric operator, with all correlations at separated points, and its pair correlation is an exact combination of pivotal probabilities in critical bond percolation. The limit theorem uses three inputs from unrefereed preprints.",
-        "doi": "10.5281/zenodo.25557424",
-        "version": "v1",
+        "date": "2026-12-23",
+        "pdf": "/files/papers/25566396.pdf",
+        "note": "At Δ = −1/2 (weights a = b = 1, c = √3), a function of the four arrows at one vertex of the six-vertex model has the plane scaling limit of a Coulomb gas electric operator, with all correlations at separated points, and its pair correlation is an exact combination of pivotal probabilities in critical bond percolation. The limit theorem uses three inputs from unrefereed preprints. Two of them come from an OpenAI preprint whose proof a public audit disputes.",
+        "doi": "10.5281/zenodo.25566396",
+        "version": "v2",
         "page": "/files/papers/electric-fields-of-the-six-vertex-model.html",
         "authors": [
           "Yan Ru Pei"
         ],
-        "abstract": "At each vertex of the six-vertex model with weights \\(a=b=1\\), \\(c=\\sqrt3\\) we define two complex conjugate functions \\(U_+\\) and \\(U_-\\) of the four arrows. We prove that their correlations at separated vertices converge, after one multiplicative normalization \\(n(R)=R^{-3/4+o(1)}\\) per vertex, to the neutral Coulomb gas product \\(\\prod_{i<l}|z_i-z_l|^{\\frac32s_is_l}\\). The averages of \\(U_\\pm\\) converge, jointly with the height function, to the renormalized exponentials \\(\\mathrm e^{\\pm\\mathrm i\\pi H}\\) of its Gaussian limit \\(H\\). We also prove an exact formula for the pair correlation on the lattice. The model is coupled to critical bond percolation, and \\(\\mathbf E[U_+(v)U_-(w)]\\) is \\(\\frac32\\) times the probability that \\(v\\) is pivotal for the position of the loop at \\(w\\), plus \\(\\frac12\\) times the probability that \\(v\\) is pivotal for a connection between the ends of \\(w\\). Three inputs come from recent preprints that have not been refereed: the existence of a Gaussian limit of the height function in the plane, the convergence of one chordal percolation interface to \\(\\mathrm{SLE}_6\\), and the one-arm exponent. We derive the variance of the Gaussian limit from the last two.",
+        "abstract": "At each vertex of the six-vertex model with weights \\(a=b=1\\), \\(c=\\sqrt3\\) we define two complex conjugate functions \\(U_+\\) and \\(U_-\\) of the four arrows. We prove that their correlations at separated vertices converge, after one multiplicative normalization \\(n(R)=R^{-3/4+o(1)}\\) per vertex, to the neutral Coulomb gas product \\(\\prod_{i<l}|z_i-z_l|^{\\frac32s_is_l}\\). The averages of \\(U_\\pm\\) converge, jointly with the height function, to the renormalized exponentials \\(\\mathrm e^{\\pm\\mathrm i\\pi H}\\) of its Gaussian limit \\(H\\). We also prove an exact formula for the pair correlation on the lattice. The model is coupled to critical bond percolation, and \\(\\mathbf E[U_+(v)U_-(w)]\\) is \\(\\frac32\\) times the probability that \\(v\\) is pivotal for the position of the loop at \\(w\\), plus \\(\\frac12\\) times the probability that \\(v\\) is pivotal for a connection between the ends of \\(w\\). Three inputs come from recent preprints that have not been refereed: the existence of a Gaussian limit of the height function in the plane, the convergence of one chordal percolation interface to \\(\\mathrm{SLE}_6\\), and the one-arm exponent. We derive the variance of the Gaussian limit from the last two. These two come from the same preprint of OpenAI, and a public audit disputes its proof.",
         "keywords": [
           "six-vertex model",
           "critical percolation",
@@ -2770,7 +2770,13 @@
         "related": {
           "id": "zenodo-25556989",
           "label": "Nesting and one-arm exponents: a second proof through the height function"
-        }
+        },
+        "editions": [
+          {
+            "label": "Zenodo v1",
+            "url": "https://doi.org/10.5281/zenodo.25557424"
+          }
+        ]
       },
       {
         "id": "zenodo-25557350",
@@ -3366,13 +3372,13 @@
         "id": "zenodo-25557665",
         "title": "The time constant of critical first-passage percolation on the square lattice",
         "date": "2026-12-23",
-        "note": "For critical first-passage percolation on ℤ² with edge times 0 or 1, the time from the origin to the boundary of the box [−n, n]², divided by log n, tends to 1/(2√3 π), and its variance divided by log n to 2/(3√3 π) − 1/(2π²). General critical laws multiply these by I and I². The values are Yao's from the triangular lattice. The convergence of percolation loops to CLE₆ is taken from an OpenAI preprint that has not been refereed.",
-        "version": "v1",
+        "note": "For critical first-passage percolation on ℤ² with edge times 0 or 1, the time from the origin to the boundary of the box [−n, n]², divided by log n, tends to 1/(2√3 π), and its variance divided by log n to 2/(3√3 π) − 1/(2π²). General critical laws multiply these by I and I². The values are Yao's from the triangular lattice. The convergence of percolation loops to CLE₆ is taken from an OpenAI preprint that has not been refereed and whose proof a public audit disputes.",
+        "version": "v2",
         "page": "/files/papers/the-time-constant-of-critical-first-passage-percolation-on-the-square-lattice.html",
         "authors": [
           "Yan Ru Pei"
         ],
-        "abstract": "Give each edge of the square lattice an independent passage time that is \\(0\\) or \\(1\\) with probability \\(1/2\\) each. We show that the first-passage time from the origin to the boundary of the box \\([-n,n]^2\\), divided by \\(\\log n\\), converges to \\(1/(2\\sqrt3\\pi)\\) almost surely and in mean, and that its variance divided by \\(\\log n\\) converges to \\(2/(3\\sqrt3\\pi)-1/(2\\pi^2)\\). For a general distribution function \\(F\\) with \\(F(0)=1/2\\) the two constants are multiplied by \\(I\\) and \\(I^2\\), where \\(I\\) is the infimum of the \\(x>0\\) with \\(F(x)>1/2\\). The almost sure limit needs no moment condition. These are the values that Yao found for sites of the triangular lattice, and we take them from his theorem. Damron, Hanson and Lam proved the extension to general laws on the triangular lattice. They also stated, without a written proof, that it holds on the square lattice, under suitable moment assumptions, once the limits are known there for one law. The new input is a recent preprint of OpenAI, not yet refereed, whose result we take as given: the interface loops of critical bond percolation on the square lattice converge to the conformal loop ensemble CLE\\(_6\\). We use it only to compare the two lattices.",
+        "abstract": "Give each edge of the square lattice an independent passage time that is \\(0\\) or \\(1\\) with probability \\(1/2\\) each. We show that the first-passage time from the origin to the boundary of the box \\([-n,n]^2\\), divided by \\(\\log n\\), converges to \\(1/(2\\sqrt3\\pi)\\) almost surely and in mean, and that its variance divided by \\(\\log n\\) converges to \\(2/(3\\sqrt3\\pi)-1/(2\\pi^2)\\). For a general distribution function \\(F\\) with \\(F(0)=1/2\\) the two constants are multiplied by \\(I\\) and \\(I^2\\), where \\(I\\) is the infimum of the \\(x>0\\) with \\(F(x)>1/2\\). The almost sure limit needs no moment condition. These are the values that Yao found for sites of the triangular lattice, and we take them from his theorem. Damron, Hanson and Lam proved the extension to general laws on the triangular lattice. They also stated, without a written proof, that it holds on the square lattice, under suitable moment assumptions, once the limits are known there for one law. The new input is a recent preprint of OpenAI. It is not yet refereed, and a public audit disputes its proof. We take its result as given: the interface loops of critical bond percolation on the square lattice converge to the conformal loop ensemble CLE\\(_6\\). We use it only to compare the two lattices.",
         "keywords": [
           "first-passage percolation",
           "critical percolation",
@@ -3385,20 +3391,26 @@
           "id": "zenodo-25549968",
           "label": "Exceptional times of critical dynamical percolation on the square lattice"
         },
-        "doi": "10.5281/zenodo.25557665",
-        "pdf": "/files/papers/25557665.pdf"
+        "doi": "10.5281/zenodo.25566397",
+        "pdf": "/files/papers/25566397.pdf",
+        "editions": [
+          {
+            "label": "Zenodo v1",
+            "url": "https://doi.org/10.5281/zenodo.25557665"
+          }
+        ]
       },
       {
         "id": "zenodo-25549968",
         "title": "Exceptional times of critical dynamical percolation on the square lattice",
-        "date": "2026-12-22",
-        "note": "In critical dynamical bond percolation on ℤ², the random times with an infinite open cluster have Hausdorff dimension 31/36. Times with both an infinite open and an infinite dual cluster have dimension 2/3, and the half-plane gives 5/9. The arm exponents and Cardy's formula are taken from an OpenAI preprint that has not been refereed.",
-        "version": "v1",
+        "date": "2026-12-23",
+        "note": "In critical dynamical bond percolation on ℤ², the random times with an infinite open cluster have Hausdorff dimension 31/36. Times with both an infinite open and an infinite dual cluster have dimension 2/3, and the half-plane gives 5/9. The arm exponents and Cardy's formula are taken from an OpenAI preprint that has not been refereed and whose proof a public audit disputes.",
+        "version": "v2",
         "page": "/files/papers/exceptional-times-of-critical-dynamical-percolation-on-the-square-lattice.html",
         "authors": [
           "Yan Ru Pei"
         ],
-        "abstract": "In dynamical percolation on the square lattice every edge is resampled at rate one, independently of the others. At the critical density 1/2 there is almost surely no infinite open cluster at a given time, but Garban, Pete and Schramm proved that there are random exceptional times at which one exists. We show that the set of these times has Hausdorff dimension 31/36. The times at which an infinite open cluster and an infinite dual cluster coexist have dimension 2/3, and for dynamical percolation in a half-plane the exceptional times have dimension 5/9. These are the values known for site percolation on the triangular lattice. On the square lattice Tassion and Vanneuville had proved the lower bounds 3/4 and 1/2 for the first two. The methods are those of Schramm and Steif, of Garban, Pete and Schramm, and of Tassion and Vanneuville. The new input is a recent preprint of OpenAI, not yet refereed, whose results we take as given: the exponents for one arm and for even numbers of alternating arms in critical bond percolation on the square lattice, and Cardy's formula. We also find the expected number of pivotal edges of the three arm events up to factors R^(o(1)).",
+        "abstract": "In dynamical percolation on the square lattice every edge is resampled at rate one, independently of the others. At the critical density 1/2 there is almost surely no infinite open cluster at a given time, but Garban, Pete and Schramm proved that there are random exceptional times at which one exists. We show that the set of these times has Hausdorff dimension 31/36. The times at which an infinite open cluster and an infinite dual cluster coexist have dimension 2/3, and for dynamical percolation in a half-plane the exceptional times have dimension 5/9. These are the values known for site percolation on the triangular lattice. On the square lattice Tassion and Vanneuville had proved the lower bounds 3/4 and 1/2 for the first two. The methods are those of Schramm and Steif, of Garban, Pete and Schramm, and of Tassion and Vanneuville. The new input is a recent preprint of OpenAI. It is not yet refereed, and a public audit disputes its proof. We take its results as given: the exponents for one arm and for even numbers of alternating arms in critical bond percolation on the square lattice, and Cardy's formula. We also find the expected number of pivotal edges of the three arm events up to factors R^(o(1)).",
         "keywords": [
           "dynamical percolation",
           "exceptional times",
@@ -3411,8 +3423,14 @@
           "id": "zenodo-25003968",
           "label": "Random walk on supercritical dynamical percolation"
         },
-        "doi": "10.5281/zenodo.25549968",
-        "pdf": "/files/papers/25549968.pdf"
+        "doi": "10.5281/zenodo.25566395",
+        "pdf": "/files/papers/25566395.pdf",
+        "editions": [
+          {
+            "label": "Zenodo v1",
+            "url": "https://doi.org/10.5281/zenodo.25549968"
+          }
+        ]
       },
       {
         "id": "zenodo-25537922",
