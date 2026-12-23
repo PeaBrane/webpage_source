@@ -15,6 +15,8 @@ The difficulty with tracing is knowing where to look. A single sweep of a \(128 
 
 <!--more-->
 
+[Read the 14-page preprint](/files/rattle-ising.html) · [PDF](/files/pei-2026-rattle-ising.pdf) · [Source and data on Zenodo](https://doi.org/10.5281/zenodo.25581885)
+
 ## Where the factor of two comes from
 
 In [Peapods](/post/peapods/), a spin \(s_i\) is either \(+1\) or \(-1\). Put one at each site of a square lattice. A bond \(J_{ij}=+1\) favors agreement between neighbors, \(-1\) favors disagreement, and zero removes the interaction. Counting each bond once gives the energy
@@ -240,3 +242,24 @@ The [public pilot and benchmark tables](https://github.com/PeaBrane/peapods/tree
 ## Coming back to the missing two
 
 If all I checked was the symmetry between two runs, the version with the missing factor of two would pass too. **Half the right answer is just as symmetric as the right answer.** That's why I still want the check that counts the bonds.
+
+## What if both implementations agree?
+
+I tried this with a cluster move on a square of four spins. Three bonds favor agreement. The fourth favors disagreement. Try drawing the four spins on a napkin and satisfying all four bonds. Whichever way you start, you come back to a contradiction.
+
+Now put **two copies** of the spins on that square. A bond that both copies satisfy can turn blue. A bond that just one copy satisfies can turn red. Starting from one site, I need to know how far I can get following only blue bonds, and how far I can get following either color. Those two sets tell me which spins to flip.
+
+One implementation colors the whole square first. The other makes decisions only as it reaches each bond. I gave each bond a four-sided die, numbered 0 through 3. A blue opportunity succeeds on 0, 1 or 2. A red one succeeds on 0 or 1.
+
+There are only 256 ways to set the eight spins and 256 ways to roll the four dice. I can check every one. For each starting configuration and seed site, both searches gave exactly the same distribution of the two sets.
+
+Then I changed the red rule in both programs. **Only a roll of 0 would now succeed.** The comparison still passed.
+
+| Red succeeds on | Searches agree | Stationary energy per copy |
+| --- | --- | ---: |
+| 0 or 1 | Yes | −1.2000 |
+| 0 only | Yes | −1.3484 |
+
+The temperature I wanted was the same in both cases. I could calculate its target energy, −1.2, directly from the spin configurations. To see where each program actually settled, I counted the transitions and solved for the probabilities that stay unchanged after one move.
+
+The change was deliberate. It made a condition in the proof visible. The red and blue probabilities have to fit together for the balance argument to work. Rattle checked that argument for a fixed compatible coloring. The [four-site calculation](https://github.com/PeaBrane/peapods/tree/a2d846ab266f3bdb8ed3fd0130047cad348b35ce/experiments/rattle/results) let me ask a separate question about what happens when I break the condition. Section 7 of the [paper](/files/rattle-ising.html) also tries a much smaller perturbation, rounding the probabilities at six different precisions.
