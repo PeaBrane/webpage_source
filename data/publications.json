@@ -1623,6 +1623,29 @@
     "name": "Spin glasses & disorder",
     "papers": [
       {
+        "id": "zenodo-25549428",
+        "title": "Upper Hessian edges near the ground state of spherical spin glasses with odd interactions",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "date": "2026-12-22",
+        "abstract": "We study mixed spherical spin glasses without external field whose interactions may have even and odd degrees. We prove that at every point with energy close enough to the ground state, the largest eigenvalue of the spherical Hessian is close to one explicit number λ₊ ≤ 0, which is given by the minimizer of the zero-temperature Parisi formula. This holds for all such points at once, with probability exponentially close to one. For even mixtures it is a theorem of Sellke. With odd interactions the covariance need not be convex at negative overlaps, and the remainder in the interpolation bound for two coupled replicas no longer has an evident sign. We recover the sign along the path of 2×2 overlap matrices used by Sellke, because the matrix overlaps between replicas are asymptotically positive semidefinite. As in his proof, a first-order expansion along this path then gives the value of the edge. If λ₊ < 0, the points of nearly maximal energy lie in separated wells on which the Hamiltonian is strictly concave. At sufficiently low temperature, Langevin dynamics started at any sufficiently deep point stays near it for a time exponential in the dimension. The theorem applies to an interval of mixtures of degrees 3 and 20 that have two-step replica symmetry breaking and λ₊ < 0.",
+        "note": "In mixed spherical spin glasses without external field, odd interactions allowed, the largest Hessian eigenvalue at every point close enough to the ground-state energy is close to one explicit number given by the zero-temperature Parisi formula. When this number is negative, these points lie in separated wells where Langevin dynamics at low temperature stays for an exponentially long time.",
+        "keywords": [
+          "spherical spin glass",
+          "Hessian",
+          "ground state",
+          "Parisi formula",
+          "replica symmetry breaking",
+          "overlap synchronization",
+          "Langevin dynamics"
+        ],
+        "version": "v1",
+        "doi": "10.5281/zenodo.25549428",
+        "page": "/files/papers/upper-hessian-edges-of-spherical-spin-glasses-with-odd-interactions.html",
+        "pdf": "/files/papers/25549428.pdf"
+      },
+      {
         "id": "zenodo-25545356",
         "title": "When a new bond weakens a spin glass correlation",
         "date": "2026-12-22",
