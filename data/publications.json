@@ -4,6 +4,27 @@
     "name": "Potts models & random clusters",
     "papers": [
       {
+        "title": "Minkowski content of the CLE₄ carpets from two-valued sets",
+        "date": "2026-12-23",
+        "note": "A short proof that the carpets of a nested CLE₄, in a disc or in the plane, have a Minkowski content of dimension 15/8, with a power rate in L² in a fixed domain. The convergence is part of a theorem of Miller and Yuan for 8/3 < κ < 8. The proof here iterates two-valued sets of the Gaussian free field. It also shows that the conformal Minkowski content of the CLE₄ carpet exists, which Schoug, Sepúlveda and Viklund had left open.",
+        "version": "v1",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "We give a short proof that the carpets of a nested CLE₄, in a disc or in the plane, have a Minkowski content of dimension 15/8. Almost surely, for every loop, the area of the r-neighbourhood of its carpet inside any dyadic square, divided by r^(1/8), converges as r → 0 through all real values. The limit is a constant, the same for all carpets, times a measure normalized by its mean. The limit measures are finite, nonzero, without atoms, local and conformally covariant. The convergence itself is part of a theorem of Miller and Yuan for CLE_κ with 8/3 < κ < 8. The proof here is specific to κ = 4, relies on the coupling with the Gaussian free field, and gives a power rate in L² in a fixed domain. The carpet is explored by iterating the two-valued set with values ±λ. A two-point quantity built from the cosine of the field loses at least a factor two at each double step, and this controls all second moments. The same proof applies with the conformal radius in place of the distance. This shows that the conformal Minkowski content of the two-valued set with values ±2λ exists, a question left open by Schoug, Sepúlveda and Viklund.",
+        "keywords": [
+          "conformal loop ensemble",
+          "CLE4",
+          "Minkowski content",
+          "Gaussian free field",
+          "two-valued sets"
+        ],
+        "doi": "10.5281/zenodo.25582977",
+        "id": "zenodo-25582977",
+        "pdf": "/files/papers/25582977.pdf",
+        "page": "/files/papers/minkowski-content-of-the-cle4-carpets-from-two-valued-sets.html"
+      },
+      {
         "id": "zenodo-25582967",
         "title": "Spin correlations of the critical three-state Potts model in Jordan domains",
         "date": "2026-12-23",
