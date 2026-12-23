@@ -995,13 +995,13 @@
       },
       {
         "id": "zenodo-24289951",
-        "title": "Spin correlations and the magnetization field of the critical three-state Potts model",
-        "date": "2026-11-16",
-        "doi": "10.5281/zenodo.24289951",
-        "note": "All mixed spin correlations and the magnetization field have scaling limits with spin dimension 2/15.",
-        "pdf": "/files/papers/24289951.pdf",
-        "version": "v1",
+        "page": "/files/papers/spin-correlations-and-the-magnetization-field-of-the-critical-three-state-potts-model.html",
+        "note": "All mixed spin correlations and the magnetization field have scaling limits with spin dimension 2/15. The loop limit in the plane is taken from an OpenAI preprint that has not been refereed; its proof shares a step with an earlier OpenAI preprint, where a public audit disputes it. The value 2/15 and the gasket representation also use a theorem from a preprint of Miller and Yuan that has not been refereed. Version 2 says what each result rests on; the theorems and proofs are unchanged.",
         "editions": [
+          {
+            "label": "Zenodo v1",
+            "url": "https://doi.org/10.5281/zenodo.24289951"
+          },
           {
             "label": "ResearchGate",
             "url": "https://www.researchgate.net/publication/417977327"
@@ -1015,11 +1015,14 @@
             "url": "https://hexagonmath.org/2612.05713v1"
           }
         ],
-        "page": "/files/papers/spin-correlations-and-the-magnetization-field-of-the-critical-three-state-potts-model.html",
+        "title": "Spin correlations and the magnetization field of the critical three-state Potts model",
+        "date": "2026-12-23",
+        "version": "v2",
+        "doi": "10.5281/zenodo.25583342",
+        "pdf": "/files/papers/25583342.pdf",
         "authors": [
           "Yan Ru Pei"
         ],
-        "abstract": "We prove that the critical three-state Potts model on the square lattice has whole-plane limits for all mixed spin correlations and for its magnetization field, normalized by the FK one-arm probability. The correlations and the field are Möbius covariant with spin dimension 2/15. The field converges in law in H⁻ˢ_loc(ℂ) for every s > 1 and is represented by the interior-gasket measures of a uniformly two-coloured nested CLE with parameter 24/5, with independent cube-root marks on primal clusters. For FK weights 1 ≤ q < 4, we first factor the increasing event that prescribed blocks are connected, allowing blocks to merge. Möbius inversion then gives the probabilities of exact connectivity partitions. A two-point estimate yields the field through ball averages and identifies its canonical gasket representation without requiring convergence of the individual lattice cluster measures.",
         "keywords": [
           "three-state Potts model",
           "Fortuin–Kasteleyn percolation",
@@ -1028,7 +1031,8 @@
           "conformal loop ensemble",
           "Möbius covariance",
           "Delfino–Viti ratio"
-        ]
+        ],
+        "abstract": "We prove that the critical three-state Potts model on the square lattice has whole-plane limits for all mixed spin correlations and for its magnetization field, normalized by the FK one-arm probability. The correlations and the field are Möbius covariant with spin dimension 2/15. The field converges in law in H⁻ˢ_loc(ℂ) for every s > 1 and is represented by the interior-gasket measures of a uniformly two-coloured nested CLE with parameter 24/5, with independent cube-root marks on primal clusters. These results rest on a theorem on the convergence of the FK loops in the whole plane, from a recent preprint of OpenAI, which we take as given. It is not yet refereed. Its proof shares a step with an earlier preprint of OpenAI, and a public audit disputes this step there. The value 2/15 and the representation by gasket measures also use a theorem of Miller and Yuan, from a preprint that is not yet refereed. For FK weights 1 ≤ q < 4, we first factor the increasing event that prescribed blocks are connected, allowing blocks to merge. Möbius inversion then gives the probabilities of exact connectivity partitions. A two-point estimate yields the field through ball averages and identifies its canonical gasket representation without requiring convergence of the individual lattice cluster measures."
       }
     ]
   },
