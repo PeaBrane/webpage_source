@@ -4,6 +4,33 @@
     "name": "Potts models & random clusters",
     "papers": [
       {
+        "id": "zenodo-25556989",
+        "title": "Nesting and one-arm exponents of critical random-cluster models on the square lattice: a second proof through the height function",
+        "date": "2026-12-22",
+        "pdf": "/files/papers/25556989.pdf",
+        "note": "A second proof of the known nesting and one-arm exponents of the critical random-cluster model on the square lattice for 1 ≤ q < 4 (one-arm exponent 5/48 for bond percolation), through the Gaussian limit of the six-vertex height function. No exponent is new, and the Gaussian limit is taken from two unrefereed preprints.",
+        "doi": "10.5281/zenodo.25556989",
+        "version": "v1",
+        "page": "/files/papers/nesting-and-one-arm-exponents-through-the-height-function.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "For the critical random-cluster model on \\(\\mathbb Z^2\\) with cluster weight \\(1\\le q<4\\), let \\(N(r,R)\\) be the number of interface loops that surround the ball of radius \\(r\\) and stay in the ball of radius \\(R\\). We give a second proof that \\(\\mathbb E[s^{N(r,R)}]\\) is a power of \\(r/R\\) with an explicit exponent for \\(0<s\\le 2/\\sqrt q\\), and that the one-arm exponent is \\((8-\\kappa)(3\\kappa-8)/(32\\kappa)\\), where \\(\\sqrt q=-2\\cos(4\\pi/\\kappa)\\); this is \\(5/48\\) for bond percolation. The exponents are not new: they are in two preprints of the OpenAI Math Release, from which the one-arm estimate also follows with the same uniformity. Our proof goes through the Gaussian limit of the height function of the six-vertex model. It uses no convergence of interfaces, and it is uniform over annuli. We also record the asymptotics of the mean of \\(N(1,n)\\), which is \\((2\\sqrt3\\,\\pi)^{-1}\\log n\\) to leading order for bond percolation, and large-deviation bounds at speed \\(\\log n\\) that match on an explicit range. The Gaussian limit comes from two unrefereed preprints. An appendix lists the statements we use, the repairs their proofs need, and how they were checked. A supplement proves two propositions for one of the preprints: a variational principle that is quoted there from the literature, and a replacement for one lemma.",
+        "keywords": [
+          "random-cluster model",
+          "FK percolation",
+          "nesting of loops",
+          "one-arm exponent",
+          "large deviations",
+          "six-vertex model",
+          "Gaussian free field"
+        ],
+        "related": {
+          "id": "zenodo-25133735",
+          "label": "Few surrounding loops in the critical planar random-cluster model"
+        }
+      },
+      {
         "id": "cut-counts",
         "title": "Counting cuts of the cubic lattice with spanning trees",
         "date": "2026-12-22",
