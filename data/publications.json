@@ -4,6 +4,28 @@
     "name": "Potts models & random clusters",
     "papers": [
       {
+        "id": "zenodo-25583534",
+        "title": "The power saving for mixed second differences in “Square-lattice FK interfaces and nested loops for 1 ≤ q < 4”",
+        "date": "2026-12-23",
+        "note": "A public audit disputes one estimate in OpenAI's preprint on random-cluster loops. This note writes out the proof of the estimate, assuming other statements of the preprint, and explains why we do not agree with the objection. No person has checked the mathematics yet.",
+        "version": "v1",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "Theorem 1.1 of the preprint by OpenAI (September 23, 2026) states that the interfaces and loops of the critical random-cluster model on ℤ² with 1 ≤ q < 4 converge to SLE and CLE. A public audit by J. Jardine objects to one estimate in its proof, the power saving (9.7): its derivation, says the audit, never uses the mixed second differences that it is meant to estimate, so it would also apply to the undifferenced function and give a contradiction. We write out the proof of (9.7) for the differences, from other statements of the preprint which we do not prove, and mark each step which uses the differences. We then explain why the argument does not apply to the function itself, report a numerical test, and list other repairs to the proof of Theorem 1.1(ii) which we found.",
+        "keywords": [
+          "random-cluster model",
+          "FK percolation",
+          "conformal loop ensemble",
+          "scaling limit",
+          "six-vertex model",
+          "Cauchy-Schwarz inequality"
+        ],
+        "doi": "10.5281/zenodo.25583534",
+        "pdf": "/files/papers/25583534.pdf",
+        "page": "/files/papers/power-saving-for-mixed-differences-in-the-random-cluster-preprint.html"
+      },
+      {
         "id": "zenodo-25583069",
         "title": "Exponential decay and mass of the critical planar three-state Potts model in a magnetic field",
         "date": "2026-12-23",
