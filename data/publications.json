@@ -766,6 +766,32 @@
     "name": "Edwards–Anderson model",
     "papers": [
       {
+        "id": "zenodo-25549452",
+        "title": "Information shared across a cut of a spin glass",
+        "date": "2026-12-22",
+        "note": "With ±J couplings, two halves of a box joined by m bonds share a number of bits of order m at every low temperature, ground states included. With couplings that have no atoms, the ground states share exactly one bit. The constants in the lower bound are extremely small.",
+        "version": "v1",
+        "page": "/files/papers/information-shared-across-a-cut-of-a-spin-glass.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "Split the sites of a box in ℤ^d, d ≥ 2, into two parts joined by m nearest-neighbor bonds. How many bits do the spins on the two sides share in an Ising spin glass with independent symmetric couplings and no field? The Markov property gives the upper bound m. We show that at zero temperature the answer depends on whether the law of the couplings has atoms. If it has an atom and is not concentrated at zero, as for couplings ±J, then for each cut fixed in advance the two sides share at least cm bits, simultaneously at all temperatures below any given bound and in the uniform measure on ground states. This holds outside an event of probability at most exp(−κm), with positive constants c and κ that do not depend on the size of the box or on the cut. In the ground states at least cm bonds across the cut have fixed relative signs, and the spins on them form a string that can be read from either side and has min-entropy at least cm. If the law has no atoms, the two sides share exactly one bit at zero temperature, for every cut. The main step of the proof is a finite pattern of couplings around a given bond that forces its two spins to agree in every ground state, leaves both common values possible, and does so for every configuration outside. It consists of nested layers of frustrated squares in which any excess of broken bonds has to double from one layer to the next.",
+        "keywords": [
+          "Edwards-Anderson model",
+          "spin glass",
+          "ground states",
+          "mutual information",
+          "common information",
+          "area law"
+        ],
+        "related": {
+          "id": "cold-glass",
+          "label": "Low-energy configurations in the Gaussian Edwards-Anderson model"
+        },
+        "doi": "10.5281/zenodo.25549452",
+        "pdf": "/files/papers/25549452.pdf"
+      },
+      {
         "id": "blue-percolation-six",
         "title": "Blue percolation in dimension six by sequential forcing",
         "authors": [
