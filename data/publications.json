@@ -510,17 +510,17 @@
       {
         "id": "fk-cluster-measures",
         "title": "From point connectivities to cluster measures in the planar random-cluster model",
-        "date": "2026-12-16",
+        "date": "2026-12-23",
+        "doi": "10.5281/zenodo.25583277",
         "pdf": "/files/pei-2026-fk-cluster-measures.pdf",
-        "note": "Under a moment bound, point connection probabilities determine the joint law of cluster measures weighted by squared mass.",
+        "note": "Under a moment bound, point connection probabilities determine the joint law of cluster measures weighted by squared mass. For critical random-cluster models with 1 ≤ q < 4 the limit is the same on the square lattice and on bi-periodic isoradial graphs. This part rests on two preprint theorems that have not been refereed, and a public audit disputes a step which the proof of one of them shares with an earlier preprint.",
         "post": "/post/fk-cluster-measures/",
-        "doi": "10.5281/zenodo.25422913",
-        "version": "v1",
+        "version": "v2",
         "page": "/files/fk-cluster-measures.html",
         "authors": [
           "Yan Ru Pei"
         ],
-        "abstract": "Suppose we know the probabilities that specified groups of marked points lie in common clusters, allowing different groups to share a cluster. What do these data tell us about the random collection of cluster masses? We prove a reconstruction theorem for countable families of measures on a compact space. Integrated connection data with at least two marks per group determine the limiting law of the family weighted by squared mass, under a factorial bound on the moments of the sum of squared masses. The law detects any loss of quadratic mass into vanishing clusters. For planar random-cluster models with \\(1\\le q<4\\), we prove universality of the measured collections on fixed bi-periodic isoradial graphs. We compare disk events before normalizing each marked vertex. The resulting point limits and arm bounds transfer the joint cluster measures in finitely many windows from the square lattice to a fixed bi-periodic isoradial graph. Only the reference lattice needs a separate bound on the number of large clusters.",
+        "abstract": "Suppose we know the probabilities that specified groups of marked points lie in common clusters, allowing different groups to share a cluster. What do these data tell us about the random collection of cluster masses? We prove a reconstruction theorem for countable families of measures on a compact space. Integrated connection data with at least two marks per group determine the limiting law of the family weighted by squared mass, under a factorial bound on the moments of the sum of squared masses. The law detects any loss of quadratic mass into vanishing clusters. We then consider the critical planar random-cluster model with \\(1\\le q<4\\) on the square lattice and on a fixed bi-periodic isoradial graph, and show that the joint cluster measures in finitely many windows have the same limit on both graphs. This second result rests on two theorems from recent preprints, which are not yet refereed and which we take as given. One is a theorem of Hansen and Manolescu that compares the loops on the two graphs. The other is the convergence of the loops on the square lattice, from a preprint of OpenAI. Its proof shares a step with an earlier preprint of OpenAI, and a public audit disputes this step there. We also use earlier preprints of the author. The reconstruction theorem depends on none of these. For the second result we compare disk events before normalizing each marked vertex. Only the reference lattice needs a separate bound on the number of large clusters.",
         "keywords": [
           "random-cluster model",
           "cluster measures",
@@ -528,6 +528,10 @@
           "isoradial graphs"
         ],
         "editions": [
+          {
+            "label": "Zenodo v1",
+            "url": "https://doi.org/10.5281/zenodo.25422913"
+          },
           {
             "label": "Hexagon v1",
             "url": "https://hexagonmath.org/2612.06269v1"
