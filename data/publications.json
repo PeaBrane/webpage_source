@@ -3818,6 +3818,32 @@
     "name": "Quantum physics & information",
     "papers": [
       {
+        "id": "zenodo-25556314",
+        "title": "Classical prediction of single quantum echoes in weakly perturbed Clifford circuits",
+        "date": "2026-12-22",
+        "pdf": "/files/papers/25556314.pdf",
+        "note": "For random Clifford circuits on a square lattice with weak extra gates, a randomized polynomial-time classical algorithm predicts the echo of almost every single circuit, eight-point echoes included. The weak gates must get weaker as the system grows, so the circuits of the recent experiments are not covered.",
+        "doi": "10.5281/zenodo.25556314",
+        "version": "v1",
+        "page": "/files/papers/classical-prediction-of-single-quantum-echoes.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "A quantum echo runs a circuit forwards, applies a local operator, and runs the circuit backwards. In the eight-point echoes of recent experiments the same circuit is used several times in both directions, and the value depends on the individual circuit. We prove that a classical computer can predict such values, circuit by circuit, for a family of random circuits in two dimensions. The circuits consist of layers of random two-qubit Clifford gates on a square lattice of \\(n\\) qubits. After each layer comes a layer of arbitrary weak one- and two-qubit gates, which need not commute or be equal. Each weak gate may differ from the identity by a constant times \\(\\sqrt{\\log n/N}\\), where \\(N\\) is the number of qubits times the number of layers. For every \\(p\\) there is a randomized polynomial-time algorithm that takes the description of one circuit and returns its echo with root mean square error at most \\(n^{-p}\\), averaged over the random Clifford gates and the coin tosses of the algorithm. The depth can be any power of \\(n\\), and the number of forward and backward runs can be any fixed number. The accuracy is enough to see how the echo differs from one circuit to another: for identical rotations by an angle \\(\\eta/\\sqrt N\\) with small \\(\\eta\\), and depth at least of order \\(\\sqrt n\\), the variance over circuits is at least \\(\\eta^4/(20N)\\). The proof sorts the paths of Pauli operators into groups that are uncorrelated with each other. The random Clifford gates spread every Pauli operator over many qubits, and this makes all but polynomially many groups negligible. The theorem does not apply to circuits with strong non-Clifford gates throughout, such as those of the experiments.",
+        "keywords": [
+          "out-of-time-order correlators",
+          "quantum echoes",
+          "random quantum circuits",
+          "Clifford circuits",
+          "classical simulation",
+          "operator spreading"
+        ],
+        "related": {
+          "id": "quantum-echoes",
+          "label": "A classically solvable family of eight-point quantum echoes on a square lattice"
+        }
+      },
+      {
         "id": "zenodo-25534883",
         "title": "The transverse matrix element of the odd XXZ ring at Δ=−1/2 and the amplitude of its spin correlations",
         "date": "2026-12-22",
