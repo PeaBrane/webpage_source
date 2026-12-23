@@ -2889,6 +2889,32 @@
     "name": "Ising models & lattice fields",
     "papers": [
       {
+        "id": "zenodo-25583122",
+        "title": "Transverse correlations of the XXZ chain and split edges in the critical six-vertex model",
+        "date": "2026-12-23",
+        "pdf": "/files/papers/25583122.pdf",
+        "note": "In the ground state of the XXZ chain at anisotropy 1/2 ≤ Δ′ < 1, the correlations of any fixed number of spin flips, suitably normalized, converge to the Coulomb gas products. At Δ′ = 1/2 the constant predicted by Lukyanov and Zamolodchikov is proved. In the six-vertex model the flips are split edges. The proofs use preprints that have not been refereed, among them earlier papers of the author and an OpenAI manuscript.",
+        "doi": "10.5281/zenodo.25583122",
+        "version": "v1",
+        "page": "/files/papers/transverse-correlations-of-the-xxz-chain-and-split-edges-in-the-critical-six-vertex-model.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "We study the ground state of the XXZ chain at a fixed anisotropy 1/2 ≤ Δ′ < 1, with K = π/(2π − 2 arccos Δ′). We prove that the transverse correlation t(r) = (−1)^r ⟨S⁺₀ S⁻ᵣ⟩ satisfies t(λr)/t(r) → λ^(−1/(2K)) for every λ > 0. The correlations of any fixed number of spin flips at large distances, divided by one factor t(R)^(1/2) for each flip, converge to the products of powers of the distances that the Coulomb gas predicts. At Δ′ = 1/2 we also prove that r^(2/3) t(r) converges to 9 Γ(2/3)²/(4 π^(2/3) Γ(1/3)²), the value predicted by Lukyanov and Zamolodchikov. A spin flip of the chain is a split edge of the six-vertex model with weights a = b = 1 and √3 ≤ c < 2, that is, a point around which the height function increases or decreases by two. We prove that the correlations of any fixed number of split edges converge, on tori of any aspect ratio, to the magnetic correlations of the compactified free field, and that in the plane they converge to rotation invariant products. The proof combines a bound for many split edges by reflection positivity, the limit of the height near one split edge, the comparison of the two directions of a torus, and an exchange argument between two tori. The inputs that have not been refereed are our earlier papers on the torus without split edges and on odd rings, and the preprints on which the first of them rests, namely arXiv:2603.06268, arXiv:2610.07454, an OpenAI manuscript on the plane limit, and our note on the uniqueness of the plane law.",
+        "keywords": [
+          "XXZ chain",
+          "six-vertex model",
+          "Coulomb gas",
+          "magnetic operators",
+          "transverse correlations",
+          "reflection positivity"
+        ],
+        "related": {
+          "id": "zenodo-25565886",
+          "label": "The compact boson limit of the critical six-vertex model on the torus"
+        }
+      },
+      {
         "id": "zenodo-25583061",
         "title": "Electric fields of the critical six-vertex model for −1 < Δ < −1/2",
         "date": "2026-12-23",
