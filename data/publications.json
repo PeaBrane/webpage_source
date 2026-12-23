@@ -3650,6 +3650,28 @@
     "name": "Percolation & random graphs",
     "papers": [
       {
+        "id": "zenodo-25583536",
+        "title": "A criterion for discontinuous transitions in one-dimensional percolation, Ising and Potts models",
+        "date": "2026-12-23",
+        "note": "A phase transition in one-dimensional percolation, Ising and Potts models is discontinuous whenever the coupling Φ(N) between an interval of N points and one side of it is at most a multiple of log N along some sequence of N. This sharpens a recent theorem of Wang, Li, Chen and Yao, and their method also gives it.",
+        "pdf": "/files/papers/25583536.pdf",
+        "page": "/files/papers/a-criterion-for-discontinuous-transitions-in-one-dimension.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "Let J_d ≥ 0 be summable couplings on ℤ, and let Φ(N) be the total coupling between an interval of N points and one side of it. We show that in independent percolation, in the random-cluster model with q ≥ 1, and in Ising and Potts chains, a transition, if there is one, is discontinuous whenever Φ(N)/log N does not tend to infinity. More precisely, if C₋ is the lower limit of this ratio and θ > 0 is the probability that a point lies in an infinite cluster, then C₋θ² ≥ 1. This was known with the upper limit of d²J_d in place of C₋, and for the Ising chain with the upper limit of Φ(N)/log N. The proof adds up a known recursion between scales along a subsequence.",
+        "keywords": [
+          "long-range percolation",
+          "random-cluster model",
+          "Ising model",
+          "Potts model",
+          "discontinuous phase transition",
+          "Thouless effect"
+        ],
+        "version": "v1",
+        "doi": "10.5281/zenodo.25583536"
+      },
+      {
         "id": "zenodo-25582860",
         "title": "The Cardy–Ziff law for the areas of critical planar clusters",
         "date": "2026-12-23",
