@@ -2693,6 +2693,32 @@
     "name": "Ising models & lattice fields",
     "papers": [
       {
+        "id": "zenodo-25557424",
+        "title": "Electric fields of the six-vertex model at Δ = −1/2",
+        "date": "2026-12-22",
+        "pdf": "/files/papers/25557424.pdf",
+        "note": "At Δ = −1/2 (weights a = b = 1, c = √3), a function of the four arrows at one vertex of the six-vertex model has the plane scaling limit of a Coulomb gas electric operator, with all correlations at separated points, and its pair correlation is an exact combination of pivotal probabilities in critical bond percolation. The limit theorem uses three inputs from unrefereed preprints.",
+        "doi": "10.5281/zenodo.25557424",
+        "version": "v1",
+        "page": "/files/papers/electric-fields-of-the-six-vertex-model.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "At each vertex of the six-vertex model with weights \\(a=b=1\\), \\(c=\\sqrt3\\) we define two complex conjugate functions \\(U_+\\) and \\(U_-\\) of the four arrows. We prove that their correlations at separated vertices converge, after one multiplicative normalization \\(n(R)=R^{-3/4+o(1)}\\) per vertex, to the neutral Coulomb gas product \\(\\prod_{i<l}|z_i-z_l|^{\\frac32s_is_l}\\). The averages of \\(U_\\pm\\) converge, jointly with the height function, to the renormalized exponentials \\(\\mathrm e^{\\pm\\mathrm i\\pi H}\\) of its Gaussian limit \\(H\\). We also prove an exact formula for the pair correlation on the lattice. The model is coupled to critical bond percolation, and \\(\\mathbf E[U_+(v)U_-(w)]\\) is \\(\\frac32\\) times the probability that \\(v\\) is pivotal for the position of the loop at \\(w\\), plus \\(\\frac12\\) times the probability that \\(v\\) is pivotal for a connection between the ends of \\(w\\). Three inputs come from recent preprints that have not been refereed: the existence of a Gaussian limit of the height function in the plane, the convergence of one chordal percolation interface to \\(\\mathrm{SLE}_6\\), and the one-arm exponent. We derive the variance of the Gaussian limit from the last two.",
+        "keywords": [
+          "six-vertex model",
+          "critical percolation",
+          "Gaussian free field",
+          "Coulomb gas",
+          "electric operator",
+          "pivotal bonds"
+        ],
+        "related": {
+          "id": "zenodo-25556989",
+          "label": "Nesting and one-arm exponents: a second proof through the height function"
+        }
+      },
+      {
         "id": "zenodo-25557350",
         "title": "Pfaffian boundary correlations in the critical planar φ⁴ model with deep wells",
         "date": "2026-12-22",
