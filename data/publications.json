@@ -215,7 +215,7 @@
         "title": "The spin-generated conformal field theory of the critical four-state Potts model",
         "date": "2026-12-16",
         "doi": "10.5281/zenodo.25278029",
-        "note": "The three balanced spins generate an orbifold theory that determines all their joint moments at distinct points in the plane.",
+        "note": "Assuming two recent preprints, the three balanced spins generate an orbifold theory that determines all their joint moments at distinct points in the plane.",
         "version": "v1",
         "pdf": "/files/pei-2026-potts-four-state-cft.pdf",
         "post": "/post/potts-four-state-cft/",
@@ -3337,23 +3337,23 @@
       {
         "id": "zenodo-25537922",
         "title": "Continuity at the threshold for one-dimensional percolation heavier than the inverse square",
-        "date": "2026-12-22",
-        "note": "For independent percolation on ℤ with couplings J(n) that decay regularly and satisfy n²J(n) → ∞, however slowly, there is no infinite cluster at the threshold. This includes J(n) = n⁻² log log n. For irregular couplings the Bäumler–Hutchcroft conjecture remains open in general.",
-        "pdf": "/files/papers/25537922.pdf",
+        "date": "2026-12-23",
+        "note": "For independent percolation on ℤ with n²J(n) → ∞, there is no infinite cluster at the threshold if J is comparable to a regularly decaying envelope on a positive proportion of distances. This includes J(n) = n⁻² log log n. Several classes of irregular couplings are also covered. The Bäumler–Hutchcroft conjecture remains open in general.",
+        "pdf": "/files/papers/25557743.pdf",
         "page": "/files/papers/continuity-at-the-threshold-for-one-dimensional-percolation-heavier-than-the-inverse-square.html",
         "authors": [
           "Yan Ru Pei"
         ],
-        "abstract": "In independent percolation on ℤ, join x and y with probability 1 − exp(−λJ(|x−y|)), where Σ J(n) < ∞. When J(n) is of order n⁻² the density of the infinite cluster jumps at the critical value λ_c. Bäumler and Hutchcroft conjectured that it vanishes at λ_c as soon as n²J(n) → ∞. We prove this for kernels with regular decay, namely when J(v) ≤ C(u/v)^s J(u) for all large u ≤ v and some s > 1. This includes J(n) = n⁻²g(n) for every slowly varying g → ∞, however slowly g grows. For irregular kernels we give a sufficient condition that compares the total coupling across the boundary of a block with the smallest couplings inside it.",
+        "abstract": "In independent percolation on ℤ, join x and y with probability 1 − exp(−λJ(|x−y|)), where Σ J(n) < ∞. When J(n) is of order n⁻² the density of the infinite cluster jumps at the critical value λ_c. Bäumler and Hutchcroft conjectured that it vanishes at λ_c as soon as n²J(n) → ∞. We prove this when J lies below a regularly decaying sequence and is comparable to it on a set of distances of positive lower density. This includes J(n) = n⁻²g(n) for every slowly varying g → ∞, however slowly g grows. We also treat irregular kernels, whose largest couplings may sit on a sparse set of distances. The conjecture holds for them under an explicit bound on the number of edges that leave a block. For every c > 0 it also holds if J(n) = 2⁻ʲjᶜ at the distances n = 2ʲ, while at the other distances n²J(n) tends to infinity, however slowly, and is at most (log n)ᶜ. An argument of Hutchcroft covers heavy tails that are spread over many distances. We list the simplest kernels that these results do not cover.",
         "keywords": [
           "long-range percolation",
           "continuous phase transition",
           "inverse-square interaction",
-          "slowly varying function",
+          "irregular kernels",
           "renormalization"
         ],
-        "version": "v1",
-        "doi": "10.5281/zenodo.25537922",
+        "version": "v2",
+        "doi": "10.5281/zenodo.25557743",
         "related": {
           "id": "zenodo-25536532",
           "label": "The critical density in one-dimensional inverse-square percolation"
@@ -3362,6 +3362,10 @@
           {
             "label": "Hexagon v1",
             "url": "https://hexagonmath.org/2612.06272v1"
+          },
+          {
+            "label": "Zenodo v1",
+            "url": "https://doi.org/10.5281/zenodo.25537922"
           }
         ]
       },
