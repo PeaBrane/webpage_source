@@ -4,6 +4,32 @@
     "name": "Potts models & random clusters",
     "papers": [
       {
+        "id": "zenodo-25566154",
+        "title": "Critical random-cluster loops with free boundary conditions converge to nested CLE in Jordan domains",
+        "date": "2026-12-23",
+        "note": "For the critical random-cluster model on ℤ² with 1 ≤ q < 4 and free boundary conditions in any bounded Jordan domain, the cluster boundaries converge to a nested conformal loop ensemble, jointly with the loops that touch the boundary. The loop limit in the whole plane is taken from an OpenAI preprint that has not been refereed and whose proof a public audit disputes.",
+        "version": "v1",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "We consider the critical random-cluster model on the square lattice with cluster weight 1 ≤ q < 4 and free boundary conditions in a bounded Jordan domain, whose boundary can be arbitrarily rough. We show that the boundaries of the open clusters converge to a nested conformal loop ensemble CLE_κ with κ = 4π/arccos(−√q/2), and that the loops which touch the boundary converge jointly with the other loops. This is a conjecture of Sheffield, in a form stated by Köhler-Schindler and Lehmkuehler. Together with their work and that of Liu, Sun, Yu and Zhuang it gives arm exponents of the fuzzy Potts model, for example the bichromatic one-arm exponent 4/135 of the three-state Potts model. Together with a formula of Ang, Sun, Yu and Zhuang it gives the limit of the probability that the outermost cluster around a point touches the boundary. The input is a theorem on the loops in the whole plane from a recent preprint of OpenAI. It is not yet refereed, and a public audit disputes its proof. We take the theorem as given. To pass from the plane to a domain we compare the free measure with the measures in two domains cut out of the plane by loops. Near the boundary we use only crossing estimates, which hold uniformly in rough domains.",
+        "keywords": [
+          "random-cluster model",
+          "FK percolation",
+          "free boundary conditions",
+          "conformal loop ensemble",
+          "scaling limit",
+          "fuzzy Potts model"
+        ],
+        "related": {
+          "id": "zenodo-25267725",
+          "label": "Free-boundary FK loops in a square from whole-plane convergence"
+        },
+        "doi": "10.5281/zenodo.25566154",
+        "pdf": "/files/papers/25566154.pdf",
+        "page": "/files/papers/critical-random-cluster-loops-with-free-boundary-conditions-in-jordan-domains.html"
+      },
+      {
         "id": "zenodo-25556989",
         "title": "Nesting and one-arm exponents of critical random-cluster models on the square lattice: a second proof through the height function",
         "date": "2026-12-22",
