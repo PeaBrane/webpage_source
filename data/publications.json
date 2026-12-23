@@ -28,7 +28,13 @@
         "related": {
           "id": "potts-discontinuity",
           "label": "Discontinuity of the Potts transition"
-        }
+        },
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.06262v1"
+          }
+        ]
       },
       {
         "id": "potts-discontinuity",
@@ -305,6 +311,12 @@
           "cluster measures",
           "point connectivities",
           "isoradial graphs"
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.06269v1"
+          }
         ]
       },
       {
@@ -347,6 +359,12 @@
           "Schramm-Loewner evolution",
           "double points",
           "Hausdorff dimension"
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.06280v1"
+          }
         ]
       },
       {
@@ -766,6 +784,32 @@
     "name": "Edwards–Anderson model",
     "papers": [
       {
+        "id": "zenodo-25549655",
+        "title": "Decay of correlations in spin-glass strips with occasional stiff columns",
+        "date": "2026-12-22",
+        "note": "At a fixed positive temperature, spins on an Ising spin-glass strip of width m decorrelate over a length of at most exp(o(m)) when the couplings inside each column share an independent, unbounded random strength. With power-law strengths and Gaussian couplings between columns the length is at most a power of m, and very heavy tails rule out spin-glass order on squares.",
+        "version": "v1",
+        "page": "/files/papers/decay-of-correlations-in-spin-glass-strips-with-occasional-stiff-columns.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "We study Ising spin glasses at a fixed positive temperature on strips with N columns of m sites. The couplings between columns are independent, sub-Gaussian and of mean zero. Whatever the couplings inside the columns are, correlations decay along the strip on a length of at most exp(Cm), by an elementary estimate. We show that the length is at most exp(o(m)) when the couplings inside each column are independent and identically distributed nonzero variables of any sign, multiplied by an independent random strength which is common to the column and unbounded. Their law does not change with m. If the strength has a power-law tail, the independent factors are symmetric with a bounded density and the couplings between the columns are Gaussian, the length is at most a power of m. For very heavy tails the replica overlap then tends to zero on m × m squares at every positive temperature. The proof looks at rare columns in which nearly all bonds are strong. Such a column can take few shapes, which makes its interaction with a similar neighbour much weaker than in the worst case. A column in which all bonds are very strong acts as one spin, and Gaussian isoperimetry shows that its effective coupling to the next such column is at most one in modulus with probability at least of order m^(−1/2). For independent couplings with one fixed law the method gives nothing better than exp(Cm), and for Gaussian or ±1 couplings the absence of spin-glass order on squares at low temperature remains open.",
+        "keywords": [
+          "spin glass",
+          "Edwards-Anderson model",
+          "strips",
+          "decay of correlations",
+          "heavy-tailed disorder",
+          "Gaussian isoperimetry"
+        ],
+        "related": {
+          "id": "zenodo-25113102",
+          "label": "Uniform decorrelation on logarithmic-width Ising spin-glass strips"
+        },
+        "doi": "10.5281/zenodo.25549655",
+        "pdf": "/files/papers/25549655.pdf"
+      },
+      {
         "id": "zenodo-25549452",
         "title": "Information shared across a cut of a spin glass",
         "date": "2026-12-22",
@@ -896,7 +940,13 @@
         "related": {
           "id": "zenodo-24177687",
           "label": "Atoms and critical droplets"
-        }
+        },
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.06268v1"
+          }
+        ]
       },
       {
         "id": "cold-glass",
@@ -1224,6 +1274,12 @@
           "link overlap",
           "ergodic theory",
           "Gaussian noise"
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.06277v1"
+          }
         ]
       },
       {
@@ -1780,7 +1836,13 @@
         "related": {
           "id": "quantum-clt",
           "label": "Transverse-field fluctuations"
-        }
+        },
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.06274v1"
+          }
+        ]
       },
       {
         "id": "tunneling",
@@ -1860,6 +1922,12 @@
           "disorder chaos",
           "hypergraphs",
           "Gaussian noise"
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.06278v1"
+          }
         ]
       },
       {
@@ -1902,6 +1970,12 @@
           "spin-glass susceptibility",
           "cavity method",
           "exponential decay"
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.06266v1"
+          }
         ]
       },
       {
@@ -2256,6 +2330,12 @@
           "replica overlap",
           "outerplanar graphs",
           "stable polynomials"
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.06271v1"
+          }
         ]
       },
       {
@@ -3149,7 +3229,13 @@
         "related": {
           "id": "zenodo-25536532",
           "label": "The critical density in one-dimensional inverse-square percolation"
-        }
+        },
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.06272v1"
+          }
+        ]
       },
       {
         "id": "zenodo-25536532",
@@ -3174,7 +3260,13 @@
         "related": {
           "id": "zenodo-24330775",
           "label": "Critical long-range percolation with logarithmically enhanced interactions"
-        }
+        },
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.06261v1"
+          }
+        ]
       },
       {
         "id": "weighted-wheel-forests",
@@ -3982,6 +4074,12 @@
           "Ising model",
           "pathwidth",
           "marginal maximization"
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.06270v1"
+          }
         ]
       },
       {
@@ -4037,6 +4135,12 @@
           "Pauli measurements",
           "homological percolation",
           "sharp thresholds"
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.06267v1"
+          }
         ]
       },
       {
@@ -4093,6 +4197,10 @@
           {
             "label": "Zenodo v1",
             "url": "https://doi.org/10.5281/zenodo.25026623"
+          },
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.06276v1"
           }
         ],
         "page": "/files/papers/certified-bit-flip-thresholds-for-the-concatenated-steane-code.html",
@@ -4699,6 +4807,12 @@
           "switch polynomials",
           "six-vertex model",
           "planar graphs"
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.06263v1"
+          }
         ]
       },
       {
@@ -5000,6 +5114,12 @@
           "formula games",
           "planar graphs",
           "token sliding"
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.06264v1"
+          }
         ]
       },
       {
@@ -5644,6 +5764,12 @@
           "Morse lemma",
           "body-centred cubic lattice",
           "face-centred cubic lattice"
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.06275v1"
+          }
         ]
       },
       {
