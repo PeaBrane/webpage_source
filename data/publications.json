@@ -755,16 +755,14 @@
       {
         "id": "zenodo-24840545",
         "title": "The backbone exponent of planar random-cluster models",
-        "date": "2026-12-04",
-        "doi": "10.5281/zenodo.24840545",
-        "note": "Whole-plane loop convergence identifies the two-path backbone exponent with the SLE bubble exponent.",
-        "pdf": "/files/papers/24840545.pdf",
-        "version": "v1",
+        "date": "2026-12-23",
+        "note": "For the critical random-cluster model on ℤ² with 1 ≤ q < 4, the probability of two edge-disjoint open paths to a large distance decays with the exponent computed by Nolin, Qian, Sun and Zhuang. The loop limit in the plane is taken from an OpenAI preprint that has not been refereed and whose proof a public audit disputes. Version 2 corrects a false remark of version 1 and proves the bound it was meant to justify.",
+        "version": "v2",
         "page": "/files/papers/the-backbone-exponent-of-planar-random-cluster-models.html",
         "authors": [
           "Yan Ru Pei"
         ],
-        "abstract": "The backbone exponent measures how unlikely a point is to be joined to distance R by two disjoint paths of its critical cluster. Nolin, Qian, Sun and Zhuang computed it for site percolation on the triangular lattice, where it equals the SLE(6) bubble exponent 0.3566668367..., and expected their argument to extend to random-cluster models with cluster weight q in [1,4). We carry out this extension for the critical random-cluster model on Z^2, conditionally on one input: convergence of its plane loop collection to nested whole-plane CLE(kappa), Theorem 1.1(ii) of an AI-produced, unrefereed manuscript of the OpenAI Math Release, used as stated without checking its proof. Under this input, for every q in [1,4) the probability pi(r,R) of two edge-disjoint open paths from the box of radius r to distance R is (r/R)^(xi(kappa)+o(1)) as R/r tends to infinity, uniformly in r >= 1, where kappa = kappa(q) and xi(kappa) is their bubble exponent. The same holds for dual arms and for arms from a vertex. The values are 0.3566668367... for bond percolation on Z^2, 0.2678678166... for FK-Ising clusters and 0.2059232891... for FK clusters of the three-state Potts model. The proof replaces their box with monochromatic boundary conditions by a random reference loop whose interior has an exact wired or free law, and the outer boundary of a continuum loop by the frontier of a lattice loop, obtained by closing its bridges. Edge-disjoint six-arm bounds and a comparison of lattice and continuum shields transfer the continuum exponent to the lattice.",
+        "abstract": "The backbone exponent measures how unlikely a point is to be joined to distance R by two disjoint paths of its critical cluster. Nolin, Qian, Sun and Zhuang computed it for site percolation on the triangular lattice, where it equals the SLE_6 bubble exponent 0.3566668367…, and expected their argument to extend to random-cluster models with cluster weight q ∈ [1,4). We carry out this extension for the critical random-cluster model on ℤ². For every q ∈ [1,4) the probability π(r,R) of two edge-disjoint open paths from the box of radius r to distance R is (r/R)^(ξ(κ)+o(1)) as R/r → ∞, uniformly in r ≥ 1, where κ=κ(q) and ξ(κ) is their bubble exponent. The same holds for dual arms and for arms from a vertex. The values are 0.3566668367… for bond percolation on ℤ², 0.2678678166… for FK-Ising clusters and 0.2059232891… for FK clusters of the three-state Potts model. The proof replaces their box with monochromatic boundary conditions by a random reference loop whose interior has an exact wired or free law, and the outer boundary of a continuum loop by the frontier of a lattice loop, obtained by closing its bridges. Edge-disjoint six-arm bounds and a comparison of lattice and continuum shields transfer the continuum exponent to the lattice. The main input is the convergence of the plane loop collection to nested whole-plane CLE_κ, Theorem 1.1(ii) of a recent AI-produced preprint of the OpenAI Math Release. It is not yet refereed, and a public audit disputes its proof. We take the theorem as given.",
         "keywords": [
           "backbone exponent",
           "random-cluster model",
@@ -774,10 +772,16 @@
           "critical exponents",
           "bond percolation"
         ],
+        "doi": "10.5281/zenodo.25577101",
+        "pdf": "/files/papers/25577101.pdf",
         "editions": [
           {
             "label": "Hexagon v1",
             "url": "https://hexagonmath.org/2612.05163v1"
+          },
+          {
+            "label": "Zenodo v1",
+            "url": "https://doi.org/10.5281/zenodo.24840545"
           }
         ]
       },
