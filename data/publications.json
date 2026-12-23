@@ -766,8 +766,8 @@
         "id": "zenodo-24840545",
         "title": "The backbone exponent of planar random-cluster models",
         "date": "2026-12-23",
-        "note": "For the critical random-cluster model on ℤ² with 1 ≤ q < 4, the probability of two edge-disjoint open paths to a large distance decays with the exponent computed by Nolin, Qian, Sun and Zhuang. The loop limit in the plane is taken from an OpenAI preprint that has not been refereed and whose proof a public audit disputes. Version 2 corrects a false remark of version 1 and proves the bound it was meant to justify.",
-        "version": "v2",
+        "note": "For the critical random-cluster model on ℤ² with 1 ≤ q < 4, the probability of two edge-disjoint open paths to a large distance decays with the exponent computed by Nolin, Qian, Sun and Zhuang. The loop limit in the plane is taken from an OpenAI preprint that has not been refereed and whose proof a public audit disputes. Version 2 corrects a false remark of version 1 and proves the bound it was meant to justify. Version 3 corrects one sentence about the proof in that preprint.",
+        "version": "v3",
         "page": "/files/papers/the-backbone-exponent-of-planar-random-cluster-models.html",
         "authors": [
           "Yan Ru Pei"
@@ -782,12 +782,16 @@
           "critical exponents",
           "bond percolation"
         ],
-        "doi": "10.5281/zenodo.25577101",
-        "pdf": "/files/papers/25577101.pdf",
+        "doi": "10.5281/zenodo.25582845",
+        "pdf": "/files/papers/25582845.pdf",
         "editions": [
           {
             "label": "Hexagon v1",
             "url": "https://hexagonmath.org/2612.05163v1"
+          },
+          {
+            "label": "Zenodo v2",
+            "url": "https://doi.org/10.5281/zenodo.25577101"
           },
           {
             "label": "Zenodo v1",
