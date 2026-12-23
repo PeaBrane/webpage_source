@@ -4,6 +4,29 @@
     "name": "Potts models & random clusters",
     "papers": [
       {
+        "id": "zenodo-25582967",
+        "title": "Spin correlations of the critical three-state Potts model in Jordan domains",
+        "date": "2026-12-23",
+        "note": "Critical three-state Potts model on ℤ² in any bounded Jordan domain, with free boundary or one spin fixed on the whole boundary: all spin correlations have conformally covariant limits with exponent 2/15. The random-cluster model with real 1 ≤ q < 4 is covered too, with an explicit ratio of the free and the wired one-point function. For q ≠ 2 the loop limit in the whole plane is taken from an OpenAI preprint that has not been refereed and whose proof a public audit disputes.",
+        "version": "v1",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "We consider the critical three-state Potts model on the square lattice in a bounded Jordan domain, with free boundary conditions or with one spin value fixed on the whole boundary. We show that all correlations of the spins at distinct interior points, divided by a power of the magnetization at the centre of a disc, have scaling limits. The limits are conformally covariant with exponent 2/15 at every point. The proof is for the critical random-cluster model with real cluster weight 1 ≤ q < 4, where we obtain the limits of all connection probabilities between points and the boundary. For the probability that a point is connected to the boundary the limits are explicit powers of the conformal radius. The ratio of this probability for free and for wired boundary conditions converges to √q tan(π(κ − 4)/8) with κ = 4π/arccos(−√q/2), for every point and every domain. The proof combines a mixing theorem for the random-cluster model near a point with the convergence of its loops in Jordan domains. For q ≠ 2 we know this convergence only from a theorem on the loops in the whole plane in a recent preprint of OpenAI. It is not yet refereed, and a public audit disputes its proof. We take the theorem as given. The mixing theorem and the step from the plane to Jordan domains are from earlier preprints of the author, which are not refereed either.",
+        "keywords": [
+          "Potts model",
+          "random-cluster model",
+          "connection probabilities",
+          "spin correlations",
+          "conformal covariance",
+          "conformal loop ensemble",
+          "scaling limit"
+        ],
+        "doi": "10.5281/zenodo.25582967",
+        "pdf": "/files/papers/25582967.pdf",
+        "page": "/files/papers/spin-correlations-of-the-critical-three-state-potts-model-in-jordan-domains.html"
+      },
+      {
         "id": "zenodo-25576917",
         "title": "An interface of the critical three-state Potts model with fixed and free boundary arcs",
         "date": "2026-12-23",
