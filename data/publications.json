@@ -3207,6 +3207,32 @@
     "name": "Percolation & random graphs",
     "papers": [
       {
+        "id": "zenodo-25549968",
+        "title": "Exceptional times of critical dynamical percolation on the square lattice",
+        "date": "2026-12-22",
+        "note": "In critical dynamical bond percolation on ℤ², the random times with an infinite open cluster have Hausdorff dimension 31/36. Times with both an infinite open and an infinite dual cluster have dimension 2/3, and the half-plane gives 5/9. The arm exponents and Cardy's formula are taken from an OpenAI preprint that has not been refereed.",
+        "version": "v1",
+        "page": "/files/papers/exceptional-times-of-critical-dynamical-percolation-on-the-square-lattice.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "In dynamical percolation on the square lattice every edge is resampled at rate one, independently of the others. At the critical density 1/2 there is almost surely no infinite open cluster at a given time, but Garban, Pete and Schramm proved that there are random exceptional times at which one exists. We show that the set of these times has Hausdorff dimension 31/36. The times at which an infinite open cluster and an infinite dual cluster coexist have dimension 2/3, and for dynamical percolation in a half-plane the exceptional times have dimension 5/9. These are the values known for site percolation on the triangular lattice. On the square lattice Tassion and Vanneuville had proved the lower bounds 3/4 and 1/2 for the first two. The methods are those of Schramm and Steif, of Garban, Pete and Schramm, and of Tassion and Vanneuville. The new input is a recent preprint of OpenAI, not yet refereed, whose results we take as given: the exponents for one arm and for even numbers of alternating arms in critical bond percolation on the square lattice, and Cardy's formula. We also find the expected number of pivotal edges of the three arm events up to factors R^(o(1)).",
+        "keywords": [
+          "dynamical percolation",
+          "exceptional times",
+          "bond percolation",
+          "square lattice",
+          "arm exponents",
+          "Hausdorff dimension"
+        ],
+        "related": {
+          "id": "zenodo-25003968",
+          "label": "Random walk on supercritical dynamical percolation"
+        },
+        "doi": "10.5281/zenodo.25549968",
+        "pdf": "/files/papers/25549968.pdf"
+      },
+      {
         "id": "zenodo-25537922",
         "title": "Continuity at the threshold for one-dimensional percolation heavier than the inverse square",
         "date": "2026-12-22",
