@@ -9,13 +9,13 @@ math = true
 
 Put two spins close together in the critical three-state Potts model. You can ask how quickly the rest of the system forgets about them as you shrink the pair. You can also ask how the answer changes as you rotate the pair. The first question gives a lower bound on the central charge. A measurement of the surrounding loops gives an upper bound. They meet at **4/5**.
 
-[Read the paper (PDF, 48 pages)](/files/pei-2026-potts-three-state-cft.pdf)
+[Read the paper (PDF, 59 pages)](/files/pei-2026-three-state-potts-cft.pdf)
 
 <!--more-->
 
 The central charge \(c\) measures the strength of fluctuations of the stress tensor, the field that records how correlations respond to a local change of coordinates. In my proof of the three-state Potts conformal field theory, the step that fixes \(c\) comes down to the squared length of a single vector. I want to explain where that vector comes from, and why knowing its length helps us count fields.
 
-The proof rests on results from two preprints. One is the convergence of the loops of the critical random-cluster model, from an [OpenAI preprint](https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Square-lattice-FK-interfaces-and-nested-loops-for-1-leq-q-lt-4-September-23-2026/paper.pdf) that is not refereed and whose proof a [public audit](https://doi.org/10.5281/zenodo.23748731) disputes. The other is a set of analytic results on conformal blocks, from a preprint of [Moriwaki](https://arxiv.org/abs/2209.10443).
+The proof rests on the convergence of the loops of the critical random-cluster model. I take it from an [OpenAI preprint](https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Square-lattice-FK-interfaces-and-nested-loops-for-1-leq-q-lt-4-September-23-2026/paper.pdf) that is not refereed and whose proof a [public audit](https://doi.org/10.5281/zenodo.23748731) disputes. It also uses six other preprints, three of them mine, listed in Section 1.2 of the paper. An earlier version also assumed some analytic results on conformal blocks. The paper now proves what it needs in an appendix.
 
 ## What can a distant observer see?
 
@@ -32,7 +32,7 @@ Here is a useful way to measure the size of \(W\). Put it inside a circle, refle
   <figcaption>Reflect once, then leave the outer marks alone. The correlation on the left gives the squared length of the pair state. On the right it measures how much of that state survives a change of scale.</figcaption>
 </figure>
 
-Write \(D_r\) for shrinking the inside by a factor \(r\), including the scaling factors of its spins. The [lattice estimates](/files/pei-2026-potts-three-state-cft.pdf#page=2) give, for a fixed starting pair and small \(r\),
+Write \(D_r\) for shrinking the inside by a factor \(r\), including the scaling factors of its spins. The [lattice estimates](/files/pei-2026-three-state-potts-cft.pdf#page=5) give, for a fixed starting pair and small \(r\),
 
 \[
   a\,r^{4/5}\leq \langle W,D_r W\rangle
@@ -49,7 +49,7 @@ Average over the two ways of assigning the conjugate spins to the sites. Now rot
 
 An angular frequency alone cannot tell us how strongly that field acts on a distant spin. To fix the scale, I use the random-cluster description of the model. I keep the cluster boundaries and the spin field together in the limit, so I can measure how the spins respond to the shape of a loop.
 
-The [loop calculation](/files/pei-2026-potts-three-state-cft.pdf#page=16) weights small surrounding loops by their shape and selects the same second angular harmonic. Conditioning on a loop lets us map the region containing the observed spins to a standard domain. Part of the coordinate change is a global conformal symmetry and drops out. The first remaining term measures the response to the infinitesimal change \(z\mapsto z+\delta z^3\). This is the stress response, also called a Ward identity.
+The [loop calculation](/files/pei-2026-three-state-potts-cft.pdf#page=18) weights small surrounding loops by their shape and selects the same second angular harmonic. Conditioning on a loop lets us map the region containing the observed spins to a standard domain. Part of the coordinate change is a global conformal symmetry and drops out. The first remaining term measures the response to the infinitesimal change \(z\mapsto z+\delta z^3\). This is the stress response, also called a Ward identity.
 
 The same loop measurement paired with its reflection has limiting squared length \(2/5\). Keeping only the part detectable by spin observations is an orthogonal projection, so its length can only decrease. For the stress state \(T\) in the spin space this gives
 
@@ -61,7 +61,7 @@ The same loop measurement paired with its reflection has limiting squared length
 
 This is where the thermal field comes back. The operators \(L_n\) are the modes of the stress tensor, obtained by integrating it around a circle. There are two ways to raise the scaling dimension of \(\varepsilon\) by two units on the holomorphic side. Apply \(L_{-2}\) once, or apply \(L_{-1}\) twice.
 
-How close are the two resulting vectors? The thermal field has left and right weights \(2/5\) each. Substituting the left weight into the stress commutation relations gives the following [three inner products](/files/pei-2026-potts-three-state-cft.pdf#page=32). Write \(u=L_{-2}\varepsilon\) and \(v=L_{-1}^2\varepsilon\).
+How close are the two resulting vectors? The thermal field has left and right weights \(2/5\) each. Substituting the left weight into the stress commutation relations gives the following [three inner products](/files/pei-2026-three-state-potts-cft.pdf#page=34). Write \(u=L_{-2}\varepsilon\) and \(v=L_{-1}^2\varepsilon\).
 
 \[
  \begin{aligned}
@@ -88,12 +88,12 @@ Knowing \(c\) still leaves a counting problem. A primary is a starting state for
 
 Suppose a new family first appears at length \(n\). Test an \(n\)-spin product against that primary. When two spins approach each other, every term that would reduce the test to a shorter spin product must vanish. This restriction applies to **every pair**, so there are \(n(n-1)/2\) restrictions on the same function.
 
-The [growth argument](/files/pei-2026-potts-three-state-cft.pdf#page=40) moves the points along a complex line. Each pair now collides at a different value of one variable. Divide out the powers forced at those collisions. The functions that encode the possible intermediate fields are called conformal blocks. After the division, the norm of the vector of blocks stays bounded at every collision. If too many powers were required, this norm would also decay at infinity. The maximum principle would force it to vanish everywhere. Combining this bound with the allowed weights, and checking the few remaining cases, rules out a first appearance beyond two spins.
+The [growth argument](/files/pei-2026-three-state-potts-cft.pdf#page=41) moves the points along a complex line. Each pair now collides at a different value of one variable. Divide out the powers forced at those collisions. The functions that encode the possible intermediate fields are called conformal blocks. After the division, the norm of the vector of blocks stays bounded at every collision. If too many powers were required, this norm would also decay at infinity. The maximum principle would force it to vanish everywhere. Combining this bound with the allowed weights, and checking the few remaining cases, rules out a first appearance beyond two spins.
 
-Finally, exchanging points in four-spin correlations tells us which pair projections are independent. This gives the [twelve primary lines of the D₄ spectrum](/files/pei-2026-potts-three-state-cft.pdf#page=42), grouped into six sectors of the extended symmetry algebra. Matching the normalizations then determines all separated spin correlations and the products of the generated fields between finite-energy states on the sphere.
+Finally, exchanging points in four-spin correlations tells us which pair projections are independent. This gives the [twelve primary lines of the D₄ spectrum](/files/pei-2026-three-state-potts-cft.pdf#page=44), grouped into six sectors of the extended symmetry algebra. Matching the normalizations then determines all separated spin correlations and the products of the generated fields between finite-energy states on the sphere.
 
 In the [four-state model](/post/potts-four-state-cft/), the difficulty is already visible with three different ways of assigning signs to the colours. How do we tell whether the three measurements see the same field?
 
 ---
 
-*Yan Ru Pei · [Preprint](/files/pei-2026-potts-three-state-cft.pdf) · [Original edition on Zenodo](https://doi.org/10.5281/zenodo.25277965). This paper has not been peer reviewed.*
+*Yan Ru Pei · [Preprint](/files/pei-2026-three-state-potts-cft.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.25577577). This paper has not been peer reviewed.*
