@@ -2693,6 +2693,29 @@
     "name": "Ising models & lattice fields",
     "papers": [
       {
+        "id": "zenodo-25557350",
+        "title": "Pfaffian boundary correlations in the critical planar φ⁴ model with deep wells",
+        "date": "2026-12-22",
+        "pdf": "/files/papers/25557350.pdf",
+        "note": "For the φ⁴ model on the square lattice with deep double wells, at the critical temperature and with free boundary conditions, the correlations of spins on the edge of a half-plane are asymptotically the Pfaffian of critical Ising edge correlations, up to one constant factor per spin and with a rate in the spacing. This answers, for deep wells, a question of Gunaratnam, Panagiotis, Panis and Severo, but the depth that is needed is not computed.",
+        "doi": "10.5281/zenodo.25557350",
+        "version": "v1",
+        "page": "/files/papers/pfaffian-boundary-correlations-in-the-critical-planar-phi4-model.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "We consider real spins on the square lattice with nearest-neighbour ferromagnetic coupling and single-site weight \\(\\exp(-\\kappa(\\phi^2-1)^2)\\). At the critical inverse temperature \\(\\beta_c(\\kappa)\\) of the plane, and in the half-plane with free boundary conditions, we prove that the correlations of spins on the boundary row satisfy the Pfaffian relations asymptotically. For every \\(0<\\theta<1\\) and every \\(\\kappa\\ge\\kappa_0(\\theta)\\), the correlation of \\(m\\) boundary spins with minimal spacing \\(d\\) equals \\(Z_\\sigma^m\\) times the Pfaffian of the boundary two-point function of a critical nearest-neighbour Ising model, with an error of at most \\(m!\\,C_\\theta^m\\kappa^{-1}d^{-m/2-\\theta}\\). The Ising model has slightly different couplings along the wall and across it, and these couplings, \\(Z_\\sigma\\) and \\(\\beta_c(\\kappa)\\) are within \\(O_\\theta(\\kappa^{-1})\\) of their values at infinite depth. For deep wells this answers a question of Gunaratnam, Panagiotis, Panis and Severo. The amplitudes \\(|\\phi_x|\\) are integrated out by an exact change of Grassmann variables which leaves the boundary insertions unchanged. The resulting interaction has unbounded range and degree. We control it by a renormalization group iteration that is uniform on cylinders of height \\(M\\) and arbitrary circumference \\(L\\ge M\\). This uniformity identifies the state obtained with the one defined through free rectangles.",
+        "keywords": [
+          "phi4 lattice model",
+          "Ising universality",
+          "boundary correlations",
+          "Pfaffian",
+          "renormalization group",
+          "Grassmann integral",
+          "random cluster model"
+        ]
+      },
+      {
         "id": "logic-cooling",
         "title": "Uniform ground states on finite tori and an undecidable magnetization limit",
         "date": "2026-12-22",
