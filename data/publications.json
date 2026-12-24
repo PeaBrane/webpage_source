@@ -3158,6 +3158,34 @@
     "name": "Ising models & lattice fields",
     "papers": [
       {
+        "id": "zenodo-25613221",
+        "title": "Gibbs states of Ising models with random ferromagnetic couplings",
+        "date": "2026-12-24",
+        "note": "Ising ferromagnets on ℤ^d with random couplings, the dilute model included: at every temperature the free state is the equal mixture of the plus and the minus state, and the free and wired random-cluster measures agree. This proves a conjecture stated by Bodineau, Graham and Wouts for the dilute model. If the couplings have a finite mean, the averaged energy has no jump. If they are independent or have a finite mean, every translation-covariant Gibbs state is a mixture of plus and minus. Whether the magnetization vanishes at the critical point stays open. In two dimensions the results on the free state, the energy and the magnetization are not claimed as new.",
+        "version": "v1",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "We consider the Ising model on ℤ^d with random couplings J_e ≥ 0 of finite range, whose law is stationary and ergodic. We assume that the edges with J_e > 0 form at most one infinite cluster. This includes all independent and identically distributed nearest-neighbour couplings, in particular the dilute Ising model. We prove that at every temperature, for almost every choice of the couplings, the free state is the equal mixture of the plus and the minus state, and the free and the wired random-cluster measures agree. Wouts had proved that the averaged random-cluster measures agree at all but countably many temperatures. That there are no exceptional temperatures was stated as a conjecture by Bodineau, Graham and Wouts, and several results on phase coexistence in the dilute model exclude these temperatures. It follows that the averaged magnetization is a continuous function of the temperature except possibly at the critical point, and that for couplings with a finite mean the averaged energy is continuous at all temperatures. If the couplings are independent and identically distributed, or have a finite mean, then every translation-covariant Gibbs state is a mixture of the plus and the minus state with a constant weight, and every translation-covariant metastate is supported on such mixtures. This is a counterpart at positive temperature of a theorem of Wehr and Wasielak on ground states. The proofs extend an argument with random currents by Raoufi. No lower bound on the couplings is needed, because the argument is carried out for the joint law of the couplings and the currents.",
+        "keywords": [
+          "Ising model",
+          "random couplings",
+          "dilute Ising model",
+          "disordered ferromagnets",
+          "Gibbs states",
+          "metastates",
+          "random currents",
+          "random-cluster model"
+        ],
+        "related": {
+          "id": "zenodo-25612029",
+          "label": "The free state of semi-infinite and layered Ising models"
+        },
+        "doi": "10.5281/zenodo.25613221",
+        "pdf": "/files/papers/25613221.pdf",
+        "page": "/files/papers/gibbs-states-of-ising-models-with-random-ferromagnetic-couplings.html"
+      },
+      {
         "id": "zenodo-25612029",
         "title": "The free state of semi-infinite and layered Ising models",
         "date": "2026-12-24",
