@@ -8,7 +8,7 @@ ShowToc = true
 
 Take two pairs of marked points. Require each pair to be connected, allowing all four points to belong to a single cluster. Divide the joint probability by the product of the two pair probabilities and subtract one. What is the first term as one pair comes together?
 
-[Read the paper (PDF, version 2, 10 pages)](/files/pei-2026-fk-thermal-logarithms.pdf)
+[Read the paper (PDF, version 3, 10 pages)](/files/pei-2026-fk-thermal-logarithms.pdf)
 
 <!--more-->
 

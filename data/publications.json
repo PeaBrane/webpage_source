@@ -335,6 +335,10 @@
         },
         "editions": [
           {
+            "label": "Zenodo v3",
+            "url": "https://doi.org/10.5281/zenodo.25583600"
+          },
+          {
             "label": "Zenodo v2",
             "url": "https://doi.org/10.5281/zenodo.25507960"
           },
@@ -344,10 +348,10 @@
           }
         ],
         "title": "The conformal field theory of critical random-cluster connectivities",
-        "date": "2026-12-23",
-        "doi": "10.5281/zenodo.25583600",
+        "date": "2026-12-24",
+        "doi": "10.5281/zenodo.25593859",
         "pdf": "/files/pei-2026-fk-connectivity-cft.pdf",
-        "version": "v3",
+        "version": "v4",
         "authors": [
           "Yan Ru Pei"
         ],
@@ -488,6 +492,10 @@
         "note": "A finite set of radial modes approximates connection probabilities with exponentially small error, even at widely separated scales, if the probabilities have the radial expansions and the holomorphic extension that the paper assumes. Version 2 states these assumptions in the abstract and says which preprints the densities rest on; the proofs are unchanged.",
         "editions": [
           {
+            "label": "Zenodo v2",
+            "url": "https://doi.org/10.5281/zenodo.25583478"
+          },
+          {
             "label": "Zenodo v1",
             "url": "https://doi.org/10.5281/zenodo.25422902"
           },
@@ -497,9 +505,9 @@
           }
         ],
         "title": "Convergent operator products for planar random-cluster connectivities",
-        "date": "2026-12-23",
-        "version": "v2",
-        "doi": "10.5281/zenodo.25583478",
+        "date": "2026-12-24",
+        "version": "v3",
+        "doi": "10.5281/zenodo.25593855",
         "pdf": "/files/pei-2026-fk-operator-products.pdf",
         "authors": [
           "Yan Ru Pei"
@@ -519,6 +527,10 @@
         "note": "One set of exponents describes how connection probabilities change as any finite group of marked points shrinks together. The point limits are taken as given. They rest on preprints that have not been refereed. A public audit disputes a step which the proof of one of them shares with an earlier preprint.",
         "editions": [
           {
+            "label": "Zenodo v2",
+            "url": "https://doi.org/10.5281/zenodo.25583605"
+          },
+          {
             "label": "Zenodo v1",
             "url": "https://doi.org/10.5281/zenodo.25422906"
           },
@@ -528,10 +540,10 @@
           }
         ],
         "title": "A discrete radial spectrum for planar random-cluster connectivities",
-        "date": "2026-12-23",
-        "doi": "10.5281/zenodo.25583605",
+        "date": "2026-12-24",
+        "doi": "10.5281/zenodo.25593873",
         "pdf": "/files/pei-2026-fk-radial-spectrum.pdf",
-        "version": "v2",
+        "version": "v3",
         "authors": [
           "Yan Ru Pei"
         ],
@@ -551,15 +563,19 @@
         "note": "Under stated assumptions on the plane model, the thermal contribution to the covariance of two connections has an explicit coefficient that equals 1/4 at the Ising point. The plane densities rest on preprints that have not been refereed. A public audit disputes a step which the proof of one of them shares with an earlier preprint.",
         "editions": [
           {
+            "label": "Zenodo v2",
+            "url": "https://doi.org/10.5281/zenodo.25583609"
+          },
+          {
             "label": "Zenodo v1",
             "url": "https://doi.org/10.5281/zenodo.25422908"
           }
         ],
         "title": "Thermal degeneracy and logarithmic correlations in the critical random-cluster model",
-        "date": "2026-12-23",
-        "doi": "10.5281/zenodo.25583609",
+        "date": "2026-12-24",
+        "doi": "10.5281/zenodo.25593880",
         "pdf": "/files/pei-2026-fk-thermal-logarithms.pdf",
-        "version": "v2",
+        "version": "v3",
         "authors": [
           "Yan Ru Pei"
         ],
@@ -610,14 +626,18 @@
         "note": "Six points already reveal a squared logarithm in the four-state model, and larger configurations a family of such terms, if the connection probabilities have the properties that the paper assumes, among them radial expansions and local estimates. Version 2 states these assumptions in the abstract and says which preprints the result rests on; the proof is unchanged.",
         "editions": [
           {
+            "label": "Zenodo v2",
+            "url": "https://doi.org/10.5281/zenodo.25583477"
+          },
+          {
             "label": "Zenodo v1",
             "url": "https://doi.org/10.5281/zenodo.25422917"
           }
         ],
         "title": "Quadratic logarithms in the geometric sector of the four-state Potts model",
-        "date": "2026-12-23",
-        "version": "v2",
-        "doi": "10.5281/zenodo.25583477",
+        "date": "2026-12-24",
+        "version": "v3",
+        "doi": "10.5281/zenodo.25593850",
         "pdf": "/files/pei-2026-potts-four-state-logarithms.pdf",
         "authors": [
           "Yan Ru Pei"
@@ -667,15 +687,19 @@
         },
         "editions": [
           {
+            "label": "Zenodo v2",
+            "url": "https://doi.org/10.5281/zenodo.25583603"
+          },
+          {
             "label": "Zenodo v1",
             "url": "https://doi.org/10.5281/zenodo.25267725"
           }
         ],
         "title": "Free-boundary FK loops in a square from whole-plane convergence",
-        "date": "2026-12-23",
-        "doi": "10.5281/zenodo.25583603",
-        "pdf": "/files/papers/25583603.pdf",
-        "version": "v2",
+        "date": "2026-12-24",
+        "doi": "10.5281/zenodo.25593861",
+        "pdf": "/files/papers/25593861.pdf",
+        "version": "v3",
         "authors": [
           "Yan Ru Pei"
         ],
@@ -694,15 +718,19 @@
         "note": "For three states, the probability of six alternating paths across an annulus decays with exponent 56/15. The proof takes results from recent preprints as given. They have not been refereed, and a public audit disputes the proof of one of them.",
         "editions": [
           {
+            "label": "Zenodo v2",
+            "url": "https://doi.org/10.5281/zenodo.25583601"
+          },
+          {
             "label": "Zenodo v1",
             "url": "https://doi.org/10.5281/zenodo.25267518"
           }
         ],
         "title": "Six alternating arms for the critical three-state random-cluster model",
-        "date": "2026-12-23",
-        "doi": "10.5281/zenodo.25583601",
-        "pdf": "/files/papers/25583601.pdf",
-        "version": "v2",
+        "date": "2026-12-24",
+        "doi": "10.5281/zenodo.25593860",
+        "pdf": "/files/papers/25593860.pdf",
+        "version": "v3",
         "authors": [
           "Yan Ru Pei"
         ],
@@ -1031,6 +1059,10 @@
         "note": "A Gaussian identity for conformal loop ensembles with charges summing to zero on possibly overlapping circles, and the three-point nesting ratio of critical random-cluster loops. Both rest on OpenAI preprints that have not been refereed; a public audit disputes the proof of one of them, on the loop limit in the plane. Version 2 says what each result rests on; the theorems and proofs are unchanged.",
         "editions": [
           {
+            "label": "Zenodo v2",
+            "url": "https://doi.org/10.5281/zenodo.25583476"
+          },
+          {
             "label": "Zenodo v1",
             "url": "https://doi.org/10.5281/zenodo.24292816"
           },
@@ -1044,10 +1076,10 @@
           }
         ],
         "title": "Coulomb-gas identities for conformal loop ensembles and lattice three-point nesting",
-        "date": "2026-12-23",
-        "version": "v2",
-        "doi": "10.5281/zenodo.25583476",
-        "pdf": "/files/papers/25583476.pdf",
+        "date": "2026-12-24",
+        "version": "v3",
+        "doi": "10.5281/zenodo.25593843",
+        "pdf": "/files/papers/25593843.pdf",
         "authors": [
           "Yan Ru Pei"
         ],
@@ -3776,11 +3808,33 @@
     "name": "Percolation & random graphs",
     "papers": [
       {
+        "id": "zenodo-25595369",
+        "title": "Percolation on the integers with regular couplings at the powers of two",
+        "date": "2026-12-24",
+        "note": "For one-dimensional percolation with couplings only at the distances 1, 2, 4, 8, ..., the phase transition is continuous exactly when 2^j J_{2^j} tends to infinity, however slowly. This holds for regular sequences, for example J_{2^j} = j^{−2} or 2^{−j} log log j.",
+        "pdf": "/files/papers/25595369.pdf",
+        "page": "/files/papers/percolation-with-regular-couplings-at-the-powers-of-two.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "In independent percolation on ℤ, join x and y with probability 1 − exp(−λJ_{|x−y|}), where Σ_n J_n < ∞. Let J_n = 0 unless n is a power of two, and write J_{2^j} = 2^{−j}u_j. We show that for regular sequences there is no infinite cluster at the critical value λ_c if and only if u_j → ∞. Regular means that J_{2^j} is eventually nonincreasing, u_j is eventually nondecreasing, and J_{2^{j+1}}/J_{2^j} and log(1/J_{2^j})/log j have limits, the second possibly infinite. So u_j may grow as slowly as one likes, while on the hierarchical lattice the critical growth is log j. The reason is that on ℤ two neighbouring blocks are also joined by shorter edges near their common end. At the other end of the scale the result covers J_{2^j} = j^{−b}, where the case 1 < b < 2 is due to Hutchcroft, and J_{2^j} = exp(−j^γ) with 0 < γ < 1. The proofs combine a renormalization with overlapping blocks, isoperimetry and concentration on the cube of binary digits, and a lemma on random subsets of the cube from which a further set of proportion of order 1/m is removed, where m is the dimension.",
+        "keywords": [
+          "long-range percolation",
+          "one-dimensional percolation",
+          "critical point",
+          "continuity of the phase transition",
+          "isoperimetric inequality on the hypercube",
+          "renormalization"
+        ],
+        "version": "v1",
+        "doi": "10.5281/zenodo.25595369"
+      },
+      {
         "id": "zenodo-25588683",
         "title": "Continuity at the threshold for one-dimensional percolation with couplings at the powers of two",
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "note": "In one-dimensional percolation, couplings at the distances 1, 2, 4, 8, ... alone can make the phase transition continuous, for example J_d = (j+1)2^{−j} at d = 2^j and zero elsewhere. If instead 2^j J_{2^j} stays bounded and all other couplings vanish, the transition, if there is one, is discontinuous.",
-        "pdf": "/files/papers/25588683.pdf",
+        "pdf": "/files/papers/25595370.pdf",
         "page": "/files/papers/continuity-for-percolation-with-couplings-at-the-powers-of-two.html",
         "authors": [
           "Yan Ru Pei"
@@ -3794,8 +3848,14 @@
           "isoperimetric inequality on the hypercube",
           "renormalization"
         ],
-        "version": "v1",
-        "doi": "10.5281/zenodo.25588683"
+        "version": "v2",
+        "doi": "10.5281/zenodo.25595370",
+        "editions": [
+          {
+            "label": "Zenodo v1",
+            "url": "https://doi.org/10.5281/zenodo.25588683"
+          }
+        ]
       },
       {
         "id": "zenodo-25583536",
@@ -4102,14 +4162,18 @@
         "note": "The chance that two pairs of points form distinct clusters contains a logarithmic term that fixes the bulk coupling at −5, if the connection probabilities have the transfer, Ward, comparison and continuity properties that the paper assumes. Version 2 states these assumptions in the abstract and says which preprints the result rests on; the proof is unchanged.",
         "editions": [
           {
+            "label": "Zenodo v2",
+            "url": "https://doi.org/10.5281/zenodo.25583479"
+          },
+          {
             "label": "Zenodo v1",
             "url": "https://doi.org/10.5281/zenodo.25422926"
           }
         ],
         "title": "The logarithmic stress partner of critical square-bond percolation",
-        "date": "2026-12-23",
-        "version": "v2",
-        "doi": "10.5281/zenodo.25583479",
+        "date": "2026-12-24",
+        "version": "v3",
+        "doi": "10.5281/zenodo.25593856",
         "pdf": "/files/pei-2026-percolation-stress.pdf",
         "authors": [
           "Yan Ru Pei"

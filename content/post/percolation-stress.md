@@ -8,7 +8,7 @@ ShowToc = true
 
 At central charge zero, the stress tensor can have zero pairing with itself and still pair nontrivially with another field. [Vasseur, Gainutdinov, Jacobsen and Saleur](https://arxiv.org/abs/1110.1327) predicted a bulk coupling of −5 for this pairing. How can one see it in a cluster probability?
 
-[Read the paper (PDF, version 2, 8 pages)](/files/pei-2026-percolation-stress.pdf)
+[Read the paper (PDF, version 3, 8 pages)](/files/pei-2026-percolation-stress.pdf)
 
 <!--more-->
 

@@ -8,7 +8,7 @@ ShowToc = true
 
 Mark a few points in a small disc and a few more outside it. Specify exactly which marks belong to the same cluster. As the disc shrinks, do we need a new list of scaling exponents every time we add another mark?
 
-[Read the paper (PDF, version 2, 17 pages)](/files/pei-2026-fk-radial-spectrum.pdf)
+[Read the paper (PDF, version 3, 17 pages)](/files/pei-2026-fk-radial-spectrum.pdf)
 
 <!--more-->
 

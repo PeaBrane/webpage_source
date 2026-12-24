@@ -8,7 +8,7 @@ ShowToc = true
 
 Two functions can agree to every order near a collision and still differ at every positive separation. For example, adding exp(−1/ρ) changes none of the power-series coefficients at ρ = 0. What extra control lets us recover a connectivity from its expansion?
 
-[Read the paper (PDF, version 2, 10 pages)](/files/pei-2026-fk-operator-products.pdf)
+[Read the paper (PDF, version 3, 10 pages)](/files/pei-2026-fk-operator-products.pdf)
 
 <!--more-->
 

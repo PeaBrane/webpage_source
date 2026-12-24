@@ -8,7 +8,7 @@ ShowToc = true
 
 Mark three points in each of two discs. Connect two marks on each side to form one cluster of four. Put the remaining two marks in a second cluster. Under assumptions that the paper lists and does not prove, this six-point event detects a squared logarithm in the continuum four-state model.
 
-[Read the paper (PDF, version 2, 8 pages)](/files/pei-2026-potts-four-state-logarithms.pdf)
+[Read the paper (PDF, version 3, 8 pages)](/files/pei-2026-potts-four-state-logarithms.pdf)
 
 <!--more-->
 
