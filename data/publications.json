@@ -1086,6 +1086,33 @@
     "name": "Edwards–Anderson model",
     "papers": [
       {
+        "id": "zenodo-25594359",
+        "title": "Gibbs states of short-range spin glasses in the half-plane at positive temperature",
+        "date": "2026-12-24",
+        "note": "Edwards–Anderson spin glass on the half-plane with a free boundary, any law of independent couplings, any positive temperature: the Gibbs states of periodic boxes converge without a subsequence, to one pure state or to an equal mixture of a flip pair. Counterpart of the 2010 theorem of Arguin, Damron, Newman and Stein at zero temperature. It does not decide whether there is long-range order or whether there are infinitely many pure states, and it does not cover the full plane.",
+        "version": "v1",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "We consider the Edwards–Anderson Ising spin glass on the half-plane with a free boundary and no field, at any positive temperature. The couplings are independent with a common law, which is arbitrary. We prove that the Gibbs states of boxes with periodic sides and free top and bottom converge in probability, without passing to a subsequence. The limit is either one pure state or an equal mixture of two pure states related by the global spin flip. Every Gibbs state that is chosen in a horizontally translation-covariant way is a mixture of the same two pure states. The number of all pure states is almost surely one, two or infinite. For arbitrary boundary conditions at the sides and the top, which may depend on the couplings, the correlations of even numbers of spins near the free bottom row agree with those of the limit, up to an error that tends to zero, at all but a vanishing fraction of the horizontal positions. At zero temperature, Arguin, Damron, Newman and Stein proved in 2010 that the corresponding limit is a single pair of ground states. We follow their planar argument. In place of the theorem of Newman and Stein on ground states in the full plane we use the Burton–Keane theorem for the overlap of two replicas, together with van den Berg’s disagreement percolation. The results do not decide whether there is long-range order, because the two pure states may coincide, and they do not exclude infinitely many pure states. They do not apply to the full plane or to zero temperature.",
+        "keywords": [
+          "Edwards–Anderson model",
+          "spin glass",
+          "half-plane",
+          "Gibbs states",
+          "metastate",
+          "disagreement percolation",
+          "Burton–Keane theorem"
+        ],
+        "related": {
+          "id": "zenodo-24145086",
+          "label": "Some results on periodic–antiperiodic domain walls in Edwards–Anderson ground states"
+        },
+        "doi": "10.5281/zenodo.25594359",
+        "pdf": "/files/papers/25594359.pdf",
+        "page": "/files/papers/gibbs-states-of-short-range-spin-glasses-in-the-half-plane-at-positive-temperature.html"
+      },
+      {
         "id": "zenodo-25549655",
         "title": "Decay of correlations in spin-glass strips with occasional stiff columns",
         "date": "2026-12-22",
