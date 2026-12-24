@@ -3699,6 +3699,28 @@
     "name": "Percolation & random graphs",
     "papers": [
       {
+        "id": "zenodo-25588683",
+        "title": "Continuity at the threshold for one-dimensional percolation with couplings at the powers of two",
+        "date": "2026-12-23",
+        "note": "In one-dimensional percolation, couplings at the distances 1, 2, 4, 8, ... alone can make the phase transition continuous, for example J_d = (j+1)2^{−j} at d = 2^j and zero elsewhere. If instead 2^j J_{2^j} stays bounded and all other couplings vanish, the transition, if there is one, is discontinuous.",
+        "pdf": "/files/papers/25588683.pdf",
+        "page": "/files/papers/continuity-for-percolation-with-couplings-at-the-powers-of-two.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "In independent percolation on ℤ, join x and y with probability 1 − exp(−λJ_{|x−y|}), where Σ_n J_n < ∞. Bäumler and Hutchcroft conjectured that there is no infinite cluster at the critical value λ_c if n²J_n → ∞. We show that large enough couplings at the distances 2^j alone can give this, even if J_n = 0 at all other distances. An example is J_n = (j+1)2^{−j} for n = 2^j. More generally, write J_{2^j} = 2^{−j}u_j. If J lives on the powers of two and u_j is bounded, the transition, if there is one, is discontinuous. We prove continuity if u_j grows at least like j^a for some a > 0, under a bound on the total coupling between neighbouring blocks along a sequence of scales, and also for regular sequences that grow at least like a fixed power of log j, up to u_j = 2^{(1−σ)j} with 0 < σ < 1. The proof uses the coupling at each single distance to show that two large clusters coincide, combines this with an isoperimetric inequality on the cube of binary digits, and then renormalizes at a slightly smaller value of λ. Apart from standard inequalities it is self-contained.",
+        "keywords": [
+          "long-range percolation",
+          "one-dimensional percolation",
+          "critical point",
+          "continuity of the phase transition",
+          "isoperimetric inequality on the hypercube",
+          "renormalization"
+        ],
+        "version": "v1",
+        "doi": "10.5281/zenodo.25588683"
+      },
+      {
         "id": "zenodo-25583536",
         "title": "A criterion for discontinuous transitions in one-dimensional percolation, Ising and Potts models",
         "date": "2026-12-23",
