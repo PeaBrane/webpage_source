@@ -4,6 +4,30 @@
     "name": "Potts models & random clusters",
     "papers": [
       {
+        "id": "zenodo-25595023",
+        "title": "Fixed-angle estimates for rotational invariance of critical random-cluster models: complete proofs",
+        "date": "2026-12-24",
+        "doi": "10.5281/zenodo.25595023",
+        "note": "A companion to the papers of Duminil-Copin, Kozlowski, Krachun, Manolescu and Oulamara (arXiv:2012.11672) and of Hansen and Manolescu (arXiv:2611.00425). It gives complete proofs, for fixed angles, of the steps which are printed there in outline or need a further argument. No new theorem is claimed, and nothing is said about bounds which are uniform as an angle tends to 0 or π.",
+        "pdf": "/files/papers/25595023.pdf",
+        "version": "v1",
+        "page": "/files/papers/fixed-angle-estimates-for-rotational-invariance-of-critical-random-cluster-models-complete-proofs.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "Duminil-Copin, Kozlowski, Krachun, Manolescu and Oulamara proved that critical planar random-cluster models with cluster weight 1 ≤ q ≤ 4 are asymptotically invariant under rotations. Some steps of their proof are printed as outlines, and some need a further argument. This note is meant as a service to its readers. For lattices with fixed angles, and for the bi-periodic isoradial graphs to which Hansen and Manolescu extended the result, it says which steps these are and gives complete proofs. It treats box crossing for all sequences of row angles in a compact set, the incipient infinite cluster in a half-plane with a rate, the stability of mesoscopic clusters under track exchanges, the comparison of two lattices up to a linear map, the equality of the two drifts, and the fact that all these linear maps are the identity. It then adds the arguments needed for the isoradial graphs of Hansen and Manolescu. The statements and the method are those of the cited papers, and no new theorem is claimed. Nothing is said about bounds which are uniform as an angle tends to 0 or π.",
+        "keywords": [
+          "random-cluster model",
+          "FK percolation",
+          "rotational invariance",
+          "isoradial graphs",
+          "star-triangle transformation",
+          "box crossing",
+          "incipient infinite cluster",
+          "universality"
+        ]
+      },
+      {
         "id": "zenodo-25583534",
         "title": "The power saving for mixed second differences in “Square-lattice FK interfaces and nested loops for 1 ≤ q < 4”",
         "date": "2026-12-23",
