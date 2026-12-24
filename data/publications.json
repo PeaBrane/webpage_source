@@ -3889,6 +3889,32 @@
     "name": "Percolation & random graphs",
     "papers": [
       {
+        "id": "zenodo-25610510",
+        "title": "Continuity for one-dimensional percolation with irregular couplings heavier than the inverse square",
+        "date": "2026-12-24",
+        "note": "If the coupling J_n of one-dimensional percolation satisfies n²J_n → ∞, however slowly and irregularly, and is at most a power of log n above n^{−2}, there is no infinite cluster at the critical point. This is part of a conjecture of Bäumler and Hutchcroft. At sparse distances much larger couplings are allowed.",
+        "pdf": "/files/papers/25610510.pdf",
+        "page": "/files/papers/percolation-with-irregular-couplings-heavier-than-the-inverse-square.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "In independent percolation on ℤ, join x and y with probability 1 − exp(−λJ_{|x−y|}), where Σ_n J_n < ∞. Bäumler and Hutchcroft conjectured that there is no infinite cluster at the critical value λ_c whenever n²J_n → ∞. We prove this if, in addition, n²J_n ≤ (log n)^C for some C and all large n. Nothing is assumed about the regularity of J, and n²J_n may tend to infinity as slowly as one likes. Much larger couplings are allowed at sparse distances: if n_{i+1} ≥ n_i^{1+a} with a > 0, then J_{n_i} may be as large as n_i^{−1+o(1)}. For example, one may take J_n = n^{−2} log log n and raise it to exp((log log n)²)/n at the distances n = 2^{2^i}. A second theorem treats heavy tails that sit on few distances, for example J_n = 2^{−i} at n = 2^{2^i}. In the proof of the first theorem blocks are joined level by level inside a much longer interval. A failure to join two blocks is charged to a chain of nested blocks around the place of the failure. Therefore the probability of a failure at a single level need not be small compared with the reciprocal of the number of levels. The large couplings are harmless because a small cluster rarely crosses an interval that is much longer than their distances. It would have to pass many places that are filled by large clusters.",
+        "keywords": [
+          "long-range percolation",
+          "one-dimensional percolation",
+          "critical point",
+          "continuity of the phase transition",
+          "inverse-square interaction",
+          "renormalization"
+        ],
+        "version": "v1",
+        "doi": "10.5281/zenodo.25610510",
+        "related": {
+          "id": "zenodo-25537922",
+          "label": "Continuity at the threshold for one-dimensional percolation heavier than the inverse square"
+        }
+      },
+      {
         "id": "zenodo-25604335",
         "title": "Uniqueness of the infinite cluster without invariance in one direction",
         "date": "2026-12-24",
@@ -3937,7 +3963,11 @@
           "renormalization"
         ],
         "version": "v1",
-        "doi": "10.5281/zenodo.25595369"
+        "doi": "10.5281/zenodo.25595369",
+        "related": {
+          "id": "zenodo-25610510",
+          "label": "Continuity for one-dimensional percolation with irregular couplings heavier than the inverse square"
+        }
       },
       {
         "id": "zenodo-25588683",
@@ -3965,7 +3995,11 @@
             "label": "Zenodo v1",
             "url": "https://doi.org/10.5281/zenodo.25588683"
           }
-        ]
+        ],
+        "related": {
+          "id": "zenodo-25610510",
+          "label": "Continuity for one-dimensional percolation with irregular couplings heavier than the inverse square"
+        }
       },
       {
         "id": "zenodo-25583536",
@@ -4142,7 +4176,7 @@
         "id": "zenodo-25537922",
         "title": "Continuity at the threshold for one-dimensional percolation heavier than the inverse square",
         "date": "2026-12-23",
-        "note": "For independent percolation on ℤ with n²J(n) → ∞, there is no infinite cluster at the threshold if J is comparable to a regularly decaying envelope on a positive proportion of distances. This includes J(n) = n⁻² log log n. Several classes of irregular couplings are also covered. The Bäumler–Hutchcroft conjecture remains open in general.",
+        "note": "For independent percolation on ℤ with n²J(n) → ∞, there is no infinite cluster at the threshold if J is comparable to a regularly decaying envelope on a positive proportion of distances. This includes J(n) = n⁻² log log n. Several classes of irregular couplings are also covered. The Bäumler–Hutchcroft conjecture remains open in general. A later paper settles two of the three examples that are listed here as open.",
         "pdf": "/files/papers/25557743.pdf",
         "page": "/files/papers/continuity-at-the-threshold-for-one-dimensional-percolation-heavier-than-the-inverse-square.html",
         "authors": [
