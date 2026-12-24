@@ -3885,6 +3885,35 @@
     "name": "Percolation & random graphs",
     "papers": [
       {
+        "id": "zenodo-25604335",
+        "title": "Uniqueness of the infinite cluster without invariance in one direction",
+        "date": "2026-12-24",
+        "note": "Percolation on ℤ^d (d ≥ 2) or on a half-space that is invariant in all directions but one, with positive insertion probabilities that are bounded below at infinitely many heights (on ℤ^d in both vertical directions): at most one infinite cluster, for bonds and for one colour of a random colouring. For bonds this can also be derived from two recent papers, as the introduction explains. Invariance in d − 2 directions is not enough. If the bounds hold for every colour, there is at most one infinite one-colour cluster in the half-plane for all colours together.",
+        "version": "v1",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "Burton and Keane proved that a translation-invariant percolation process on ℤ^d with finite energy has at most one infinite cluster. For d ≥ 2 we consider processes on ℤ^d and on the half-space ℤ^(d−1) × {0,1,2,…} that are invariant only under the translations in d − 1 directions, such as models with a boundary or with layered disorder. We show that there is at most one infinite cluster if every edge can be opened with a conditional probability that is bounded below. For bonds this can also be derived by combining a recent theorem of Hutchcroft and Pan with an argument of Gunaratnam, Panagiotis, Panis and Severo. We give a short self-contained proof, which also covers the clusters of one colour in a random colouring. Lower bounds at infinitely many heights are enough, on ℤ^d in both vertical directions, if all other insertion probabilities are positive. Neither independence nor positive association is assumed. Invariance in d − 2 directions is not enough, for any d ≥ 3, and positive insertion probabilities without a lower bound are not enough either. If the lower bounds hold for every colour, then in the half-plane there is at most one infinite one-colour cluster for all colours together. We apply the results to random-cluster models for all q > 0, to Ising and Potts models with boundary fields or random couplings, and to the overlap clusters of the Edwards–Anderson spin glass.",
+        "keywords": [
+          "percolation",
+          "uniqueness of the infinite cluster",
+          "Burton–Keane argument",
+          "insertion tolerance",
+          "half-space",
+          "half-plane",
+          "layered disorder",
+          "random-cluster model",
+          "spin glass"
+        ],
+        "related": {
+          "id": "zenodo-25596361",
+          "label": "Spin-glass order and percolation of two-replica clusters in the half-plane"
+        },
+        "doi": "10.5281/zenodo.25604335",
+        "pdf": "/files/papers/25604335.pdf",
+        "page": "/files/papers/uniqueness-of-the-infinite-cluster-without-invariance-in-one-direction.html"
+      },
+      {
         "id": "zenodo-25595369",
         "title": "Percolation on the integers with regular couplings at the powers of two",
         "date": "2026-12-24",
