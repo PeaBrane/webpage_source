@@ -599,8 +599,12 @@
         "id": "fk-thermal-logarithms",
         "post": "/post/fk-thermal-logarithms/",
         "page": "/files/fk-thermal-logarithms.html",
-        "note": "Under stated assumptions on the plane model, the thermal contribution to the covariance of two connections has an explicit coefficient that equals 1/4 at the Ising point. The plane densities rest on preprints that have not been refereed. A public audit disputes a step which the proof of one of them shares with an earlier preprint.",
+        "note": "The thermal contribution to the covariance of two connections has an explicit coefficient that equals 1/4 at the Ising point, and partitions of 2r+4 sites contain a logarithm. The results rest on preprints that have not been refereed. A public audit disputes the proof of one of them.",
         "editions": [
+          {
+            "label": "Zenodo v3",
+            "url": "https://doi.org/10.5281/zenodo.25593880"
+          },
           {
             "label": "Zenodo v2",
             "url": "https://doi.org/10.5281/zenodo.25583609"
@@ -612,13 +616,13 @@
         ],
         "title": "Thermal degeneracy and logarithmic correlations in the critical random-cluster model",
         "date": "2026-12-24",
-        "doi": "10.5281/zenodo.25593880",
+        "doi": "10.5281/zenodo.25604592",
         "pdf": "/files/pei-2026-fk-thermal-logarithms.pdf",
-        "version": "v3",
+        "version": "v4",
         "authors": [
           "Yan Ru Pei"
         ],
-        "abstract": "We compute the thermal coefficient of the covariance of two connections in the critical planar random-cluster model. In the ordinary connectivity sector the coefficient is a ratio of gamma functions and equals 1/4 at the Ising point. The argument reduces a geometric rank bound to a level-two null equation and fixes its solution by two different cluster limits. For every r ≥ 2, the same equation forces a logarithm in an exact partition of 2r+4 sites. The results are for 1 < q < 4. We assume the annular transfer and separated Ward properties stated in Section 2. The three-state case uses continuity of an isolated scalar coefficient, which is part of the assumptions. The plane densities are taken from an earlier preprint of the author. They rest on a recent preprint of OpenAI on the loops in the whole plane, which is not yet refereed. Its proof shares a step with an earlier preprint of OpenAI, and a public audit disputes this step there. The value of the point dimension also uses a preprint of Miller and Yuan.",
+        "abstract": "We compute the thermal coefficient of the covariance of two connections in the critical planar random-cluster model with cluster weight 1 < q < 4. The coefficient is a ratio of gamma functions and equals 1/4 at the Ising point. We also show that for every r ≥ 2 the level-two null equation of the thermal field forces a logarithm in the probability of an exact partition of 2r+4 sites. The earlier versions of this paper assumed several properties of the plane model. Here they are replaced by theorems from later preprints of the author, and the lowest order for r clusters that cross an annulus is proved from the exponents of alternating arms and the separation of arms. The preprints used here are not yet refereed. The preprints of the author rest on a preprint of OpenAI on the loops in the whole plane, which is not refereed either, and a public audit disputes its proof.",
         "keywords": [
           "random-cluster model",
           "thermal degeneracy",
