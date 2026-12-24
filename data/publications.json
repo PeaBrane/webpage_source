@@ -367,6 +367,10 @@
         },
         "editions": [
           {
+            "label": "Zenodo v4",
+            "url": "https://doi.org/10.5281/zenodo.25593859"
+          },
+          {
             "label": "Zenodo v3",
             "url": "https://doi.org/10.5281/zenodo.25583600"
           },
@@ -381,9 +385,9 @@
         ],
         "title": "The conformal field theory of critical random-cluster connectivities",
         "date": "2026-12-24",
-        "doi": "10.5281/zenodo.25593859",
+        "doi": "10.5281/zenodo.25603596",
         "pdf": "/files/pei-2026-fk-connectivity-cft.pdf",
-        "version": "v4",
+        "version": "v5",
         "authors": [
           "Yan Ru Pei"
         ],
@@ -626,17 +630,17 @@
       {
         "id": "fk-cluster-measures",
         "title": "From point connectivities to cluster measures in the planar random-cluster model",
-        "date": "2026-12-23",
-        "doi": "10.5281/zenodo.25583277",
+        "date": "2026-12-24",
+        "doi": "10.5281/zenodo.25603598",
         "pdf": "/files/pei-2026-fk-cluster-measures.pdf",
         "note": "Under a moment bound, point connection probabilities determine the joint law of cluster measures weighted by squared mass. For critical random-cluster models with 1 ≤ q < 4 the limit is the same on the square lattice and on bi-periodic isoradial graphs. This part rests on two preprint theorems that have not been refereed, and a public audit disputes a step which the proof of one of them shares with an earlier preprint.",
         "post": "/post/fk-cluster-measures/",
-        "version": "v2",
+        "version": "v3",
         "page": "/files/fk-cluster-measures.html",
         "authors": [
           "Yan Ru Pei"
         ],
-        "abstract": "Suppose we know the probabilities that specified groups of marked points lie in common clusters, allowing different groups to share a cluster. What do these data tell us about the random collection of cluster masses? We prove a reconstruction theorem for countable families of measures on a compact space. Integrated connection data with at least two marks per group determine the limiting law of the family weighted by squared mass, under a factorial bound on the moments of the sum of squared masses. The law detects any loss of quadratic mass into vanishing clusters. We then consider the critical planar random-cluster model with \\(1\\le q<4\\) on the square lattice and on a fixed bi-periodic isoradial graph, and show that the joint cluster measures in finitely many windows have the same limit on both graphs. This second result rests on two theorems from recent preprints, which are not yet refereed and which we take as given. One is a theorem of Hansen and Manolescu that compares the loops on the two graphs. The other is the convergence of the loops on the square lattice, from a preprint of OpenAI. Its proof shares a step with an earlier preprint of OpenAI, and a public audit disputes this step there. We also use earlier preprints of the author. The reconstruction theorem depends on none of these. For the second result we compare disk events before normalizing each marked vertex. Only the reference lattice needs a separate bound on the number of large clusters.",
+        "abstract": "Suppose we know the probabilities that specified groups of marked points lie in common clusters, allowing different groups to share a cluster. What do these data tell us about the random collection of cluster masses? We prove a reconstruction theorem for countable families of measures on a compact space. Integrated connection data with at least two marks per group determine the limiting law of the family weighted by squared mass, under a factorial bound on the moments of the sum of squared masses. The law detects any loss of quadratic mass into vanishing clusters. We then consider the critical planar random-cluster model with \\(1\\le q<4\\) on the square lattice and on a fixed bi-periodic isoradial graph, and show that the joint cluster measures in finitely many windows have the same limit on both graphs. This second result rests on two theorems from recent preprints, which are not yet refereed. One is a theorem of Hansen and Manolescu that compares the loops on the two graphs. We use its proof together with additional arguments from a separate note. The other is the convergence of the loops on the square lattice, from a preprint of OpenAI, which we take as given. Its proof shares a step with an earlier preprint of OpenAI, and a public audit disputes this step there. We also use earlier preprints of the author. The reconstruction theorem depends on none of these. For the second result we compare disk events before normalizing each marked vertex. Only the reference lattice needs a separate bound on the number of large clusters.",
         "keywords": [
           "random-cluster model",
           "cluster measures",
@@ -644,6 +648,10 @@
           "isoradial graphs"
         ],
         "editions": [
+          {
+            "label": "Zenodo v2",
+            "url": "https://doi.org/10.5281/zenodo.25583277"
+          },
           {
             "label": "Zenodo v1",
             "url": "https://doi.org/10.5281/zenodo.25422913"
@@ -4228,8 +4236,12 @@
         "id": "percolation-stress",
         "page": "/files/percolation-stress.html",
         "post": "/post/percolation-stress/",
-        "note": "The chance that two pairs of points form distinct clusters contains a logarithmic term that fixes the bulk coupling at −5, if the connection probabilities have the transfer, Ward, comparison and continuity properties that the paper assumes. Version 2 states these assumptions in the abstract and says which preprints the result rests on; the proof is unchanged.",
+        "note": "The chance that two pairs of points form distinct clusters contains a logarithmic term that fixes the bulk coupling at −5, if the connection probabilities have the transfer, Ward, comparison and continuity properties that the paper assumes. A later preprint proves the same coefficient without these assumptions. Both papers rest on preprints that have not been refereed.",
         "editions": [
+          {
+            "label": "Zenodo v3",
+            "url": "https://doi.org/10.5281/zenodo.25593856"
+          },
           {
             "label": "Zenodo v2",
             "url": "https://doi.org/10.5281/zenodo.25583479"
@@ -4241,8 +4253,8 @@
         ],
         "title": "The logarithmic stress partner of critical square-bond percolation",
         "date": "2026-12-24",
-        "version": "v3",
-        "doi": "10.5281/zenodo.25593856",
+        "version": "v4",
+        "doi": "10.5281/zenodo.25603597",
         "pdf": "/files/pei-2026-percolation-stress.pdf",
         "authors": [
           "Yan Ru Pei"
@@ -4253,7 +4265,7 @@
           "logarithmic conformal field theory",
           "cluster connectivity"
         ],
-        "abstract": "We construct a logarithmic partner of the vacuum stress in the paired space of critical square-bond connectivity coefficients. The result is conditional. We assume transfer and Ward properties of this space, comparison estimates and interchanges of limits for bounded loop observables near the marks, and continuity in the cluster weight with uniform bounds on the generating functions. We list these assumptions explicitly and do not prove them here. The construction identifies the bulk coupling b = −5 through a linear logarithm in the probability that two specified pairs form distinct clusters. The key step is to exclude a second coefficient at the vacuum level by testing a Möbius flow on a bounded loop observable. The continuity is needed only for ordinary connectivity samples. The construction takes place in the plane after the mesh limit. The plane densities are taken from an earlier preprint of the author. They rest on a theorem on the loops in the whole plane from a recent preprint of OpenAI, which we take as given. It is not yet refereed. Its proof shares a step with an earlier preprint of OpenAI, and a public audit disputes this step there."
+        "abstract": "We construct a logarithmic partner of the vacuum stress in the paired space of critical square-bond connectivity coefficients. The argument given here is conditional. We assume transfer and Ward properties of this space, comparison estimates and interchanges of limits for bounded loop observables near the marks, and continuity in the cluster weight with uniform bounds on the generating functions. We list these assumptions explicitly and do not prove them here. A later preprint of the author proves the same coefficient and the same coupling without them. The construction identifies the bulk coupling b = −5 through a linear logarithm in the probability that two specified pairs form distinct clusters. The key step is to exclude a second coefficient at the vacuum level by testing a Möbius flow on a bounded loop observable. The continuity is needed only for ordinary connectivity samples. The construction takes place in the plane after the mesh limit. The plane densities are taken from an earlier preprint of the author. They rest on a theorem on the loops in the whole plane from a recent preprint of OpenAI, which we take as given. It is not yet refereed. Its proof shares a step with an earlier preprint of OpenAI, and a public audit disputes this step there."
       },
       {
         "id": "zenodo-25218494",

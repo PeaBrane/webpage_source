@@ -8,7 +8,7 @@ ShowToc = true
 
 A cluster can pass through two observation windows. If we record its mass in each window separately, we can lose the information that both pieces belonged to the same cluster. Can connection probabilities at finitely many points recover that correspondence?
 
-[Read the paper (PDF, version 2, 11 pages)](/files/pei-2026-fk-cluster-measures.pdf)
+[Read the paper (PDF, version 3, 12 pages)](/files/pei-2026-fk-cluster-measures.pdf)
 
 <!--more-->
 
@@ -22,6 +22,6 @@ Under a factorial moment bound, the data at all finite orders determine the law 
 
 ## Comparing lattices
 
-For 1 ≤ *q* < 4, I obtain the same limiting collection on the square lattice and on each fixed bi-periodic isoradial graph. This result rests on two theorems from preprints that are not yet refereed, and I take both as given. Hansen and Manolescu compare the loops on the two graphs. OpenAI proves convergence of the loops on the square lattice; a public audit disputes a step that this proof shares with an earlier OpenAI preprint. The reconstruction theorem above needs neither. Version 1 of the paper, and of this post, did not state these conditions.
+For 1 ≤ *q* < 4, I obtain the same limiting collection on the square lattice and on each fixed bi-periodic isoradial graph. This result rests on two theorems from preprints that are not yet refereed. Hansen and Manolescu compare the loops on the two graphs. I use their proof together with additional arguments from a [separate note](/files/papers/fixed-angle-estimates-for-rotational-invariance-of-critical-random-cluster-models-complete-proofs.html). OpenAI proves convergence of the loops on the square lattice, which I take as given; a public audit disputes a step that this proof shares with an earlier OpenAI preprint. The reconstruction theorem above needs neither. Version 1 of the paper, and of this post, did not state these conditions.
 
 The normalization accounts for the area represented by a vertex and its probability of reaching a fixed Euclidean distance. In this application no quadratic mass disappears at zero. The limit keeps the restrictions of each positive cluster to all of the chosen windows together.

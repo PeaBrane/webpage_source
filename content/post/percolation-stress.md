@@ -8,7 +8,7 @@ ShowToc = true
 
 At central charge zero, the stress tensor can have zero pairing with itself and still pair nontrivially with another field. [Vasseur, Gainutdinov, Jacobsen and Saleur](https://arxiv.org/abs/1110.1327) predicted a bulk coupling of −5 for this pairing. How can one see it in a cluster probability?
 
-[Read the paper (PDF, version 3, 8 pages)](/files/pei-2026-percolation-stress.pdf)
+[Read the paper (PDF, version 4, 8 pages)](/files/pei-2026-percolation-stress.pdf)
 
 <!--more-->
 
@@ -22,6 +22,6 @@ Under the assumptions described below, and with *T* equal to minus the logarithm
 
 ## Where the partner lives
 
-I construct the partner in the paired space of continuum connectivity coefficients for critical square-bond percolation. The result is conditional: the transfer, Ward, comparison and continuity properties listed in Section 2 are assumed, and the paper does not prove them. The construction concerns plane observables after the lattice limit.
+I construct the partner in the paired space of continuum connectivity coefficients for critical square-bond percolation. The result is conditional: the transfer, Ward, comparison and continuity properties listed in Section 2 are assumed, and the paper does not prove them. A [later preprint of mine](/files/fk-connectivity-cft.html) proves the same coefficient and the same coupling without these assumptions. It rests on other preprints that are not refereed. The construction concerns plane observables after the lattice limit.
 
 The scaling limits of the connection probabilities are taken from an earlier paper of mine. They rest on an OpenAI preprint that is not yet refereed; a public audit disputes a step that its proof shares with an earlier OpenAI preprint. Version 1 of the paper, and of this post, did not say that the properties are assumed or that the limits rest on this preprint.
