@@ -4,6 +4,32 @@
     "name": "Potts models & random clusters",
     "papers": [
       {
+        "id": "zenodo-25596285",
+        "title": "Alternating arm exponents of critical planar random-cluster models",
+        "date": "2026-12-24",
+        "note": "For critical random-cluster percolation on ℤ² with 1 ≤ q < 4, the probability of 2j alternating arms between two boxes decays with the exponent predicted by conformal field theory, for every j. The loop limit in the whole plane is taken from an OpenAI preprint that has not been refereed and whose proof a public audit disputes.",
+        "version": "v1",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "We consider the critical random-cluster model on the square lattice with cluster weight 1 ≤ q < 4. We show that the probability of 2j disjoint arms between the boundaries of two concentric boxes of radii r < R, alternately open and dual-open, is (r/R)^(A+o(1)) with A = (16j² − (4−κ)²)/(8κ) and κ = 4π/arccos(−√q/2), for every j ≥ 1. For the nested conformal loop ensemble CLE_κ in the plane, 4 < κ ≤ 6, the corresponding probability is of order (r/R)^A up to constants. The proof uses the convergence of the loops of the model to CLE_κ, a theorem from a preprint in the OpenAI Math Release. It is not yet refereed, and a public audit disputes its proof. We also use three theorems on multiple SLE_κ and CLE_κ from a preprint of Ambrosio, Miller and Yuan. The new part is an estimate for multiple SLE_κ that is uniform in the starting points of the curves. In the upper bound it makes a separation of the arms at the outer boundary unnecessary.",
+        "keywords": [
+          "random-cluster model",
+          "FK percolation",
+          "arm exponents",
+          "conformal loop ensemble",
+          "multiple SLE",
+          "scaling limit"
+        ],
+        "related": {
+          "id": "zenodo-25576706",
+          "label": "Connection probabilities of critical random-cluster models in polygons"
+        },
+        "doi": "10.5281/zenodo.25596285",
+        "pdf": "/files/papers/25596285.pdf",
+        "page": "/files/papers/alternating-arm-exponents-of-critical-planar-random-cluster-models.html"
+      },
+      {
         "id": "zenodo-25595023",
         "title": "Fixed-angle estimates for rotational invariance of critical random-cluster models: complete proofs",
         "date": "2026-12-24",
@@ -1158,6 +1184,32 @@
     "id": "ea",
     "name": "Edwards–Anderson model",
     "papers": [
+      {
+        "id": "zenodo-25596361",
+        "title": "Spin-glass order and percolation of two-replica clusters in the half-plane",
+        "date": "2026-12-24",
+        "note": "Edwards–Anderson spin glass on the half-plane with a free boundary, any law of independent couplings, any positive temperature: a flip pair of pure states exists if and only if clusters of two replicas percolate (clusters of constant overlap, or the blue clusters of the Chayes–Machta–Redner representation), and then there is exactly one infinite cluster. It does not decide whether the spin glass orders, and it does not cover the full plane.",
+        "version": "v1",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "We consider the Edwards–Anderson Ising spin glass on the half-plane with a free boundary row and no field, at any positive temperature. The couplings are independent with a common law, which is arbitrary. By an earlier result of the author, the Gibbs states of boxes with periodic sides and a free top converge in probability to one pure state or to an equal mixture of two pure states related by the global spin flip. We prove that the following statements are equivalent: the limit is a mixture of two different pure states; the clusters of constant overlap of two replicas percolate; the blue clusters of the Chayes–Machta–Redner representation percolate; the averages of the squared two-point function, over the couplings and along the boundary row, do not tend to zero. If they hold, there is exactly one infinite overlap cluster and exactly one infinite blue cluster, and otherwise there is none. The question of how spin-glass order is reflected in the percolation of two-replica clusters was studied by Machta, Newman and Stein, who proposed a difference between the densities of the infinite clusters as the signature. In the half-plane there is at most one infinite cluster of each kind, so percolation alone is a signature. We do not decide whether the spin glass orders at any positive temperature. In the half-plane the results replace this question by one about percolation. They do not apply to the full plane.",
+        "keywords": [
+          "Edwards–Anderson model",
+          "spin glass",
+          "half-plane",
+          "percolation",
+          "replica overlap",
+          "Chayes–Machta–Redner representation"
+        ],
+        "related": {
+          "id": "zenodo-25594359",
+          "label": "Gibbs states of short-range spin glasses in the half-plane at positive temperature"
+        },
+        "doi": "10.5281/zenodo.25596361",
+        "pdf": "/files/papers/25596361.pdf",
+        "page": "/files/papers/spin-glass-order-and-percolation-of-two-replica-clusters-in-the-half-plane.html"
+      },
       {
         "id": "zenodo-25594359",
         "title": "Gibbs states of short-range spin glasses in the half-plane at positive temperature",
