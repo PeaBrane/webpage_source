@@ -2,13 +2,13 @@
 title = "Quadratic logarithms in the geometric sector of the four-state Potts model"
 date = "2026-12-16T09:00:03-08:00"
 tags = ["statistical-mechanics","mathematics","potts-model","conformal-field-theory"]
-description = "An exact six-point cluster partition detects a squared logarithm at dimension five and angular frequency three."
+description = "Given assumed properties of the connection probabilities, an exact six-point cluster partition detects a squared logarithm at dimension five and angular frequency three."
 ShowToc = true
 +++
 
-Mark three points in each of two discs. Connect two marks on each side to form one cluster of four. Put the remaining two marks in a second cluster. This six-point event detects a squared logarithm in the continuum four-state model.
+Mark three points in each of two discs. Connect two marks on each side to form one cluster of four. Put the remaining two marks in a second cluster. Under assumptions that the paper lists and does not prove, this six-point event detects a squared logarithm in the continuum four-state model.
 
-[Read the paper (PDF, 6 pages)](/files/pei-2026-potts-four-state-logarithms.pdf)
+[Read the paper (PDF, version 2, 8 pages)](/files/pei-2026-potts-four-state-logarithms.pdf)
 
 <!--more-->
 
@@ -22,6 +22,8 @@ More generally, with *r* ≥ 2 distinct clusters crossing between the groups, a 
 
 ## Which limit produces the logarithm?
 
-The lattice spacing goes to zero first. The logarithm appears as points approach one another in the continuum. The theorem uses the radial estimates, descendant data and local comparison specified in Section 2.
+The lattice spacing goes to zero first. The logarithm appears as points approach one another in the continuum. The theorem is conditional. It assumes the radial expansions, descendant data and local estimates listed in Section 2, and the paper does not prove them.
+
+The limits of the point probabilities also rest on preprints that are not yet refereed, and I take them as given. For *q* < 4 they use a theorem of OpenAI on the convergence of the loops; a public audit disputes a step that its proof shares with an earlier OpenAI preprint. At *q* = 4 they use a theorem of Averous, Duminil-Copin, He, Lammers and Manolescu, in the form for the whole plane given by Hansen and Manolescu. Version 1 of the paper did not say this, and it did not say in the abstract that these properties are assumed. An earlier version of this post did not say it either.
 
 The exact cluster partition retains information that is lost in [ordinary spin correlations](/post/potts-four-state-cft/).
