@@ -3132,6 +3132,59 @@
     "name": "Ising models & lattice fields",
     "papers": [
       {
+        "id": "zenodo-25610928",
+        "title": "Spin correlations of the isotropic Heisenberg antiferromagnetic chain",
+        "date": "2026-12-24",
+        "note": "In the ground state of the isotropic spin-1/2 Heisenberg antiferromagnetic chain, the staggered correlations of two spins at the distances λr and r have a ratio that tends to 1/λ, and the normalized correlations of several spins have limits that the paper finds. Field theory predicts a factor (log r)^{1/2} in the correlation of two spins. The theorems allow this factor and do not prove it. All results except the energies rest on recent preprints that have not been refereed.",
+        "version": "v1",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "We study the ground state of the isotropic spin-1/2 Heisenberg antiferromagnetic chain, as the limit of rings of even length. We prove that (−1)^r⟨S_0 · S_r⟩ is positive and that its values at the distances λr and r have a ratio that tends to 1/λ. For spins at mutual distances of order R we find the limits of the correlations in units of the correlation of two spins at distance R. We do this for products of any number of spin flips, for four spins with arbitrary directions, and for any even number of spins whose directions lie in one plane through the origin. On rings the same formulas hold with chord distances. The second moment of the staggered magnetization of a ring of N sites is (3 + o(1))NL(N), where the slowly varying function L is a sum of two-spin correlations. The lowest energies in the sectors of fixed magnetization k have the finite-size corrections −π²/(12N) + π²k²/(2N), up to o(1/N). Field theory predicts a factor (log r)^{1/2} in the correlation of two spins. Our theorems allow this factor and do not prove it. The proof uses the six-vertex model with weights a = b = 1, c = 2, in which a spin flip is a split edge, that is, an edge whose two halves carry opposite arrows. We extend our earlier theorems on the height on the torus and on split edges from −1 < Δ ≤ −1/2 to Δ = −1. For the critical random-cluster model with q = 4 it follows that the probability that two edges lie on one loop has the same ratio limit 1/λ. All results except the energies rest on recent preprints that have not been refereed.",
+        "keywords": [
+          "Heisenberg chain",
+          "antiferromagnet",
+          "spin correlations",
+          "six-vertex model",
+          "random-cluster model",
+          "Bethe ansatz",
+          "height function"
+        ],
+        "related": {
+          "id": "zenodo-25610926",
+          "label": "Regularity and mixing of six-vertex height correlations at c = 2: a proof with random-cluster loops"
+        },
+        "doi": "10.5281/zenodo.25610928",
+        "pdf": "/files/papers/25610928.pdf",
+        "page": "/files/papers/spin-correlations-of-the-isotropic-heisenberg-antiferromagnetic-chain.html"
+      },
+      {
+        "id": "zenodo-25610926",
+        "title": "Regularity and mixing of six-vertex height correlations at c = 2: a proof with random-cluster loops",
+        "date": "2026-12-24",
+        "note": "A second proof, at c = 2 only, of four known estimates of Duminil-Copin, Kozlowski, Lammers and Manolescu (arXiv:2603.06268) on the regularity and mixing of height correlations in the six-vertex model. The plan of the proof is theirs, and the limit law on the cylinder is taken from their preprint, which has not been refereed. The bounds come from crossing estimates for the critical random-cluster model with q = 4.",
+        "version": "v1",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "Duminil-Copin, Kozlowski, Lammers and Manolescu proved regularity and mixing estimates for the correlations of the height function of the six-vertex model with a = b = 1 and 1 ≤ c ≤ 2 (Theorem 4.5, Corollaries 4.6 and 4.7 and Theorem 4.8 of arXiv:2603.06268). This note contains a second proof of these four known estimates at c = 2. The plan of the proof is theirs, and the existence of the limit law on the cylinder is taken from their preprint (Lemma 4.11 there). What is different is the source of the bounds. The only estimates that we use are the crossing estimates of Duminil-Copin, Sidoravicius and Tassion for the critical random-cluster model with q = 4. There are no level lines and there is no spin representation. At c = 2 the height is a sum of independent fair signs over the loops of this model, and the proof counts loops. The constants are for c = 2 only, and nothing is claimed for c < 2. The proof contains an argument with circuits of the random-cluster model for the known fact that the mean number of loops around two vertices of a domain is increasing in the domain and changes by a bounded amount when the scale of the domain is doubled.",
+        "keywords": [
+          "six-vertex model",
+          "height function",
+          "random-cluster model",
+          "crossing estimates",
+          "loops",
+          "mixing"
+        ],
+        "related": {
+          "id": "zenodo-25610928",
+          "label": "Spin correlations of the isotropic Heisenberg antiferromagnetic chain"
+        },
+        "doi": "10.5281/zenodo.25610926",
+        "pdf": "/files/papers/25610926.pdf",
+        "page": "/files/papers/regularity-and-mixing-of-six-vertex-height-correlations-at-c-2.html"
+      },
+      {
         "id": "zenodo-25593977",
         "title": "Electric and magnetic charges together in the critical six-vertex model",
         "date": "2026-12-24",
