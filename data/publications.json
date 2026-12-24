@@ -3132,6 +3132,35 @@
     "name": "Ising models & lattice fields",
     "papers": [
       {
+        "id": "zenodo-25612029",
+        "title": "The free state of semi-infinite and layered Ising models",
+        "date": "2026-12-24",
+        "note": "Ferromagnetic Ising models on ℤ^k × ℕ or ℤ^k × ℤ with couplings that depend on the height, the horizontal ones bounded below at an unbounded set of heights: the free state is the even mixture of the plus and the minus state, so even correlations and energies are continuous in the couplings. For the semi-infinite model this includes all surface transitions, and in dimension at least three the magnetization is continuous across the extraordinary transition. Whether the surface magnetization vanishes at the surface transition in three dimensions stays open.",
+        "version": "v1",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "We consider ferromagnetic nearest-neighbour Ising models on ℤ^k × ℕ and ℤ^k × ℤ, k ≥ 1, whose couplings are positive and invariant under horizontal translations, but may depend on the height in any way. We assume that the horizontal couplings are bounded below at an unbounded set of heights, in both directions for ℤ^k × ℤ. We prove that the free state is the even mixture of the plus and the minus state. It follows that the even correlations, and in particular the energy densities, are continuous functions of the couplings. For the semi-infinite model with surface coupling J and bulk coupling K this includes all transition lines: the extraordinary transition in every dimension d ≥ 3, and the surface, special and ordinary transitions, also for d = 3. In the rest of the phase diagram of this model the result is known or probably follows from known methods. For d ≥ 3 we also prove that the magnetization is a continuous function of J and K across the extraordinary transition line. Its continuity at the surface transition, at the special transition and on a part of the ordinary transition line remains open for d = 3. For K below the bulk critical value we show that all horizontally invariant Gibbs states are mixtures of the plus and the minus state. The proof follows an argument with random currents by Raoufi, who proved the statement on the free state for invariant couplings on transitive amenable graphs. The new input is a recent uniqueness theorem for percolation processes that are invariant in all directions but one.",
+        "keywords": [
+          "Ising model",
+          "semi-infinite Ising model",
+          "surface transition",
+          "extraordinary transition",
+          "layered couplings",
+          "Gibbs states",
+          "random currents",
+          "random-cluster model",
+          "correlation functions"
+        ],
+        "related": {
+          "id": "zenodo-25604335",
+          "label": "Uniqueness of the infinite cluster without invariance in one direction"
+        },
+        "doi": "10.5281/zenodo.25612029",
+        "pdf": "/files/papers/25612029.pdf",
+        "page": "/files/papers/the-free-state-of-semi-infinite-and-layered-ising-models.html"
+      },
+      {
         "id": "zenodo-25610928",
         "title": "Spin correlations of the isotropic Heisenberg antiferromagnetic chain",
         "date": "2026-12-24",
