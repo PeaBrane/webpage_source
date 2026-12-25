@@ -3347,6 +3347,35 @@
     "name": "Ising models & lattice fields",
     "papers": [
       {
+        "id": "zenodo-25628459",
+        "title": "Continuity of the magnetization in layered Ising models in four and more dimensions",
+        "date": "2026-12-24",
+        "note": "Ferromagnetic Ising models on ℤ^k × ℕ or ℤ^k × ℤ with k ≥ 3 and couplings that depend on the height in any way, random layers included, the horizontal ones bounded below at an unbounded set of heights: the magnetization is continuous in the temperature and vanishes at the critical point. For the semi-infinite model in dimension at least four it vanishes on the surface, special and ordinary transition lines, a result announced by Ge, Li, Mei and Xia. For layered models in three dimensions the question stays open.",
+        "version": "v1",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "We consider ferromagnetic nearest-neighbour Ising models on ℤ^k × ℕ and ℤ^k × ℤ, k ≥ 3, whose couplings are positive and invariant under horizontal translations, but may depend on the height in any way. We assume that the horizontal couplings are bounded below by a positive constant at an unbounded set of heights, in both directions for ℤ^k × ℤ. We prove that the plus state is a continuous function of the couplings, where convergence of the couplings means convergence at every edge. In particular, the magnetization of every layer is a continuous function of the temperature and vanishes at the critical point, if the critical temperature is finite. This includes models with random layers. For the semi-infinite model with a surface coupling and a bulk coupling it gives a proof of a result that Ge, Li, Mei and Xia stated with the proof omitted: the magnetization vanishes on the surface, special and ordinary transition lines. The proof combines the infrared bound of Fröhlich, Simon and Spencer, applied in one layer, with a recent theorem on the free state of layered models. For layered models in three dimensions the question remains open.",
+        "keywords": [
+          "Ising model",
+          "layered couplings",
+          "random layers",
+          "critical point",
+          "continuity of the magnetization",
+          "infrared bound",
+          "reflection positivity",
+          "surface transition",
+          "semi-infinite Ising model"
+        ],
+        "related": {
+          "id": "zenodo-25612029",
+          "label": "The free state of semi-infinite and layered Ising models"
+        },
+        "doi": "10.5281/zenodo.25628459",
+        "pdf": "/files/papers/25628459.pdf",
+        "page": "/files/papers/continuity-of-the-magnetization-in-layered-ising-models-in-four-and-more-dimensions.html"
+      },
+      {
         "id": "zenodo-25620995",
         "title": "The Gaussian free field limit of square ice in planar domains",
         "date": "2026-12-24",
