@@ -106,7 +106,13 @@
         },
         "doi": "10.5281/zenodo.25617083",
         "pdf": "/files/papers/25617083.pdf",
-        "page": "/files/papers/six-vertex-electric-fields-on-the-torus-and-two-arm-and-mixing-rate-exponents.html"
+        "page": "/files/papers/six-vertex-electric-fields-on-the-torus-and-two-arm-and-mixing-rate-exponents.html",
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.07482v1"
+          }
+        ]
       },
       {
         "id": "zenodo-25612621",
@@ -1247,6 +1253,10 @@
           {
             "label": "ResearchGate",
             "url": "https://www.researchgate.net/publication/418502797"
+          },
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.07444v1"
           }
         ],
         "page": "/files/papers/the-bulk-alternating-six-arm-exponent-of-critical-fk-ising-and-an-interior-three-curve-estimate-for-multiple-sle.html",
@@ -1411,7 +1421,13 @@
         },
         "doi": "10.5281/zenodo.25596361",
         "pdf": "/files/papers/25596361.pdf",
-        "page": "/files/papers/spin-glass-order-and-percolation-of-two-replica-clusters-in-the-half-plane.html"
+        "page": "/files/papers/spin-glass-order-and-percolation-of-two-replica-clusters-in-the-half-plane.html",
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.07438v1"
+          }
+        ]
       },
       {
         "id": "zenodo-25594359",
@@ -2049,6 +2065,10 @@
           {
             "label": "Zenodo v1",
             "url": "https://doi.org/10.5281/zenodo.25110728"
+          },
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.07440v1"
           }
         ],
         "page": "/files/papers/site-overlap-forces-link-fluctuations-in-the-two-dimensional-edwards-anderson-model.html",
@@ -2756,6 +2776,12 @@
           "stiffness",
           "site overlap",
           "hierarchical lattice"
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.07449v1"
+          }
         ]
       },
       {
@@ -2823,6 +2849,12 @@
           "stochastic domination",
           "log-concavity",
           "partition function"
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.07437v1"
+          }
         ]
       },
       {
@@ -3635,7 +3667,13 @@
         "related": {
           "id": "zenodo-25583122",
           "label": "Transverse correlations of the XXZ chain and split edges in the critical six-vertex model"
-        }
+        },
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.07483v1"
+          }
+        ]
       },
       {
         "id": "zenodo-25583122",
@@ -3859,7 +3897,13 @@
           "label": "Undecidable contour closure"
         },
         "doi": "10.5281/zenodo.25550098",
-        "pdf": "/files/papers/25550098.pdf"
+        "pdf": "/files/papers/25550098.pdf",
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.07439v1"
+          }
+        ]
       },
       {
         "id": "zenodo-25537095",
@@ -4504,7 +4548,13 @@
         },
         "doi": "10.5281/zenodo.25604335",
         "pdf": "/files/papers/25604335.pdf",
-        "page": "/files/papers/uniqueness-of-the-infinite-cluster-without-invariance-in-one-direction.html"
+        "page": "/files/papers/uniqueness-of-the-infinite-cluster-without-invariance-in-one-direction.html",
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.07443v1"
+          }
+        ]
       },
       {
         "id": "zenodo-25595369",
@@ -4611,7 +4661,13 @@
           "random-cluster model"
         ],
         "version": "v1",
-        "doi": "10.5281/zenodo.25582860"
+        "doi": "10.5281/zenodo.25582860",
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.07451v1"
+          }
+        ]
       },
       {
         "id": "zenodo-25576637",
@@ -4712,6 +4768,10 @@
           {
             "label": "Zenodo v1",
             "url": "https://doi.org/10.5281/zenodo.25557665"
+          },
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.07450v1"
           }
         ]
       },
@@ -4748,6 +4808,10 @@
           {
             "label": "Zenodo v1",
             "url": "https://doi.org/10.5281/zenodo.25549968"
+          },
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.07442v1"
           }
         ]
       },
@@ -5390,7 +5454,13 @@
         "related": {
           "id": "zenodo-25512251",
           "label": "Height fluctuations around two magnetic defects in the six-vertex model"
-        }
+        },
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.07441v1"
+          }
+        ]
       },
       {
         "id": "imaginary-time-bond-memory",
@@ -6053,6 +6123,10 @@
           {
             "label": "ResearchGate",
             "url": "https://www.researchgate.net/publication/418211655"
+          },
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.07448v1"
           }
         ],
         "page": "/files/papers/the-critical-point-of-the-born-rule-measurement-induced-transition-on-dynamical-quantum-trees.html",
@@ -6653,6 +6727,10 @@
           {
             "label": "alphaXiv",
             "url": "https://www.alphaxiv.org/abs/2611.low-degree-hardness-planted-3sat-recovery"
+          },
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.07447v1"
           }
         ],
         "page": "/publications/low-degree-hardness-of-recovery-below-the-kesten-stigum-threshold-in-planted-3-sat.html",
@@ -7200,7 +7278,13 @@
           "id": "two-step-losses",
           "label": "Two-step losses and tail separation"
         },
-        "doi": "10.5281/zenodo.25480659"
+        "doi": "10.5281/zenodo.25480659",
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.07446v1"
+          }
+        ]
       },
       {
         "id": "two-step-losses",
@@ -7533,6 +7617,10 @@
           {
             "label": "alphaXiv",
             "url": "https://www.alphaxiv.org/abs/2609.28503"
+          },
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.07445v1"
           }
         ],
         "lean": [
