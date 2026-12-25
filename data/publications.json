@@ -456,14 +456,14 @@
       {
         "id": "potts-discontinuity",
         "title": "Discontinuity of the Potts transition and decay of critical connectivities",
-        "date": "2026-12-21",
-        "note": "Version 4 proves a jump at the critical point for all integers d, q ≥ 3 with d ≥ 25 or q ≥ 393. Each dimension from 3 to 24 has its own bound, from q ≥ 170 at d = 3 and q ≥ 393 at d = 4 down to q ≥ 6 at d = 24. The bounds leave 803 pairs, including d = q = 3, outside the result.",
+        "date": "2026-12-24",
+        "note": "The transition has a jump at the critical point for all integers d, q ≥ 3 with d ≥ 25 or q ≥ 393. Each dimension from 3 to 24 has its own bound, from q ≥ 170 at d = 3 and q ≥ 393 at d = 4 down to q ≥ 6 at d = 24. The bounds leave 803 pairs, including d = q = 3, outside the result. Version 5 adds a section on coexistence at the transition of an ergodic state with magnetization exactly zero and the q ordered states.",
         "pdf": "/files/pei-2026-potts-discontinuity.pdf",
         "page": "/files/potts-discontinuity.html",
         "authors": [
           "Yan Ru Pei"
         ],
-        "abstract": "We consider the zero-field nearest-neighbor ferromagnetic q-state Potts model on ℤᵈ for integers d, q ≥ 3. If d ≥ 25 or q ≥ 393, the normalized spontaneous magnetization at the critical point is at least 10⁻³, the pressure has a derivative jump and critical free random-cluster connectivities decay exponentially. In most dimensions fewer colors suffice. Our bounds are q ≥ 170 for d = 3, q ≥ 87 for d = 5 and q ≥ 39 for d = 6, and they fall to q ≥ 6 at d = 24. They leave 803 pairs untreated, including the three-state model in three dimensions. In three dimensions we count oriented cuts around components of one color. In higher dimensions we follow a shortest open path. Its shortcuts must stay closed, which pays for part of the Gaussian cost of giving one color to all its sites. For 4 ≤ d ≤ 24 we sum over the paths one step at a time, weighting each step by its interaction with the earlier part of the path.",
+        "abstract": "We consider the zero-field nearest-neighbor ferromagnetic q-state Potts model on ℤᵈ for integers d, q ≥ 3. If d ≥ 25 or q ≥ 393, the normalized spontaneous magnetization at the critical point is at least 10⁻³, the pressure has a derivative jump and critical free random-cluster connectivities decay exponentially. Hence at this point an ergodic Gibbs state with magnetization exactly zero coexists with q ordered ones. In most dimensions fewer colors suffice. Our bounds are q ≥ 170 for d = 3, q ≥ 87 for d = 5 and q ≥ 39 for d = 6, and they fall to q ≥ 6 at d = 24. They leave 803 pairs untreated, including the three-state model in three dimensions. A separate paper improves the bounds for d = 3, 4 and reduces this number to 619. In three dimensions we count oriented cuts around components of one color. In higher dimensions we follow a shortest open path. Its shortcuts must stay closed, which pays for part of the Gaussian cost of giving one color to all its sites. For 4 ≤ d ≤ 24 we sum over the paths one step at a time, weighting each step by its interaction with the earlier part of the path.",
         "keywords": [
           "Potts model",
           "random-cluster model",
@@ -472,8 +472,8 @@
           "exponential decay",
           "Gaussian domination"
         ],
-        "doi": "10.5281/zenodo.25513787",
-        "version": "v4",
+        "doi": "10.5281/zenodo.25620228",
+        "version": "v5",
         "editions": [
           {
             "label": "Hexagon v1",
