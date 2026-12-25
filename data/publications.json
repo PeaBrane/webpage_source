@@ -3319,6 +3319,34 @@
     "name": "Ising models & lattice fields",
     "papers": [
       {
+        "id": "zenodo-25620613",
+        "title": "Spin correlations of the critical XXZ chain in imaginary time",
+        "date": "2026-12-25",
+        "note": "In the ground state of the spin-1/2 XXZ chain with anisotropy 1/2 ≤ Δ′ ≤ 1, the normalized correlations of any number of spin flips at different imaginary times have the limits that the free boson predicts, with the velocity v = π sin λ/(2λ). Products with a limited number of S^z are treated for Δ′ < 1. Nothing is proved on real times. The results on correlations rest on recent preprints that have not been refereed.",
+        "version": "v1",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "We consider the ground state of the spin-1/2 XXZ chain with a fixed anisotropy 1/2 ≤ Δ′ ≤ 1, which includes the isotropic Heisenberg antiferromagnet. We prove that the correlations of any number of spin flips S^± at different imaginary times converge when all distances and times grow like R and each flip is multiplied by the sign (−1)^x of its site and divided by t(R)^{1/2}, where t(r) = (−1)^r⟨S^+_0S^−_r⟩. The limit is the product of powers of the distances between the points x + ivτ that the free boson predicts, with the velocity v = π sin λ/(2λ), Δ′ = cos λ. For Δ′ < 1 the operators S^z may also occur, if their number at intermediate times is not too large (at most nine at Δ′ = 1/2). It follows that the spectral measure of one spin flip satisfies μ([0,E]) ~ v^{−1/(2K)} t(1/E)/Γ(1 + 1/(2K)) as E → 0, with K = π/(2π − 2λ). The proof compares the Hamiltonian with the row matrix of the six-vertex model with weights a = b, for which the limits of the correlations are known from our earlier papers. Two facts make this possible. For every even length the ground state gives the norm of the row matrix T(u) at every complex spectral parameter u of the closed physical strip. And if the length tends to infinity, the excitation energy ε and the number D = −log|Λ/Λ_0| of the row matrix with a = b satisfy v tanh D ≤ ε ≤ vD in the limit. The comparison does not use the Bethe ansatz. The known limits at a = b are taken from preprints that have not been refereed.",
+        "keywords": [
+          "XXZ chain",
+          "Heisenberg chain",
+          "spin correlations",
+          "imaginary time",
+          "six-vertex model",
+          "transfer matrix",
+          "free boson",
+          "reflection positivity"
+        ],
+        "related": {
+          "id": "zenodo-25593977",
+          "label": "Electric and magnetic charges together in the critical six-vertex model"
+        },
+        "doi": "10.5281/zenodo.25620613",
+        "pdf": "/files/papers/25620613.pdf",
+        "page": "/files/papers/spin-correlations-of-the-critical-xxz-chain-in-imaginary-time.html"
+      },
+      {
         "id": "zenodo-25613221",
         "title": "Gibbs states of Ising models with random ferromagnetic couplings",
         "date": "2026-12-24",
