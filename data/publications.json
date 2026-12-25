@@ -83,7 +83,13 @@
         },
         "doi": "10.5281/zenodo.25612621",
         "pdf": "/files/papers/25612621.pdf",
-        "page": "/files/papers/arm-exponents-with-repeated-colours-in-critical-planar-random-cluster-models.html"
+        "page": "/files/papers/arm-exponents-with-repeated-colours-in-critical-planar-random-cluster-models.html",
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.07429v1"
+          }
+        ]
       },
       {
         "id": "zenodo-25596285",
@@ -109,7 +115,13 @@
         },
         "doi": "10.5281/zenodo.25596285",
         "pdf": "/files/papers/25596285.pdf",
-        "page": "/files/papers/alternating-arm-exponents-of-critical-planar-random-cluster-models.html"
+        "page": "/files/papers/alternating-arm-exponents-of-critical-planar-random-cluster-models.html",
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.07428v1"
+          }
+        ]
       },
       {
         "id": "zenodo-25595023",
@@ -1219,6 +1231,10 @@
           {
             "label": "alphaXiv",
             "url": "https://www.alphaxiv.org/abs/2611.critical-fk-ising-four-arm-exponent"
+          },
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.07436v1"
           }
         ],
         "page": "/files/papers/the-bulk-alternating-four-arm-exponent-of-critical-fk-ising.html",
@@ -3307,7 +3323,13 @@
         },
         "doi": "10.5281/zenodo.25613221",
         "pdf": "/files/papers/25613221.pdf",
-        "page": "/files/papers/gibbs-states-of-ising-models-with-random-ferromagnetic-couplings.html"
+        "page": "/files/papers/gibbs-states-of-ising-models-with-random-ferromagnetic-couplings.html",
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.07432v1"
+          }
+        ]
       },
       {
         "id": "zenodo-25612029",
@@ -3336,7 +3358,13 @@
         },
         "doi": "10.5281/zenodo.25612029",
         "pdf": "/files/papers/25612029.pdf",
-        "page": "/files/papers/the-free-state-of-semi-infinite-and-layered-ising-models.html"
+        "page": "/files/papers/the-free-state-of-semi-infinite-and-layered-ising-models.html",
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.07435v1"
+          }
+        ]
       },
       {
         "id": "zenodo-25610928",
@@ -3363,7 +3391,13 @@
         },
         "doi": "10.5281/zenodo.25610928",
         "pdf": "/files/papers/25610928.pdf",
-        "page": "/files/papers/spin-correlations-of-the-isotropic-heisenberg-antiferromagnetic-chain.html"
+        "page": "/files/papers/spin-correlations-of-the-isotropic-heisenberg-antiferromagnetic-chain.html",
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.07430v1"
+          }
+        ]
       },
       {
         "id": "zenodo-25610926",
@@ -4226,7 +4260,13 @@
         "related": {
           "id": "zenodo-25537922",
           "label": "Continuity at the threshold for one-dimensional percolation heavier than the inverse square"
-        }
+        },
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.07431v1"
+          }
+        ]
       },
       {
         "id": "zenodo-25604335",
@@ -4281,7 +4321,13 @@
         "related": {
           "id": "zenodo-25610510",
           "label": "Continuity for one-dimensional percolation with irregular couplings heavier than the inverse square"
-        }
+        },
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.07433v1"
+          }
+        ]
       },
       {
         "id": "zenodo-25588683",
