@@ -132,7 +132,13 @@
         },
         "doi": "10.5281/zenodo.25583069",
         "pdf": "/files/papers/25583069.pdf",
-        "page": "/files/papers/critical-three-state-potts-model-in-a-magnetic-field.html"
+        "page": "/files/papers/critical-three-state-potts-model-in-a-magnetic-field.html",
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.06876v1"
+          }
+        ]
       },
       {
         "title": "Minkowski content of the CLE₄ carpets from two-valued sets",
@@ -176,7 +182,13 @@
         ],
         "doi": "10.5281/zenodo.25582967",
         "pdf": "/files/papers/25582967.pdf",
-        "page": "/files/papers/spin-correlations-of-the-critical-three-state-potts-model-in-jordan-domains.html"
+        "page": "/files/papers/spin-correlations-of-the-critical-three-state-potts-model-in-jordan-domains.html",
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.06891v1"
+          }
+        ]
       },
       {
         "id": "zenodo-25576917",
@@ -202,7 +214,13 @@
         },
         "doi": "10.5281/zenodo.25576917",
         "pdf": "/files/papers/25576917.pdf",
-        "page": "/files/papers/an-interface-of-the-critical-three-state-potts-model-with-fixed-and-free-boundary-arcs.html"
+        "page": "/files/papers/an-interface-of-the-critical-three-state-potts-model-with-fixed-and-free-boundary-arcs.html",
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.06865v1"
+          }
+        ]
       },
       {
         "id": "zenodo-25576706",
@@ -229,7 +247,13 @@
         },
         "doi": "10.5281/zenodo.25576706",
         "pdf": "/files/papers/25576706.pdf",
-        "page": "/files/papers/connection-probabilities-of-critical-random-cluster-models-in-polygons.html"
+        "page": "/files/papers/connection-probabilities-of-critical-random-cluster-models-in-polygons.html",
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.06858v1"
+          }
+        ]
       },
       {
         "id": "zenodo-25576210",
@@ -257,7 +281,13 @@
           "id": "zenodo-25565886",
           "label": "The compact boson limit of the critical six-vertex model on the torus"
         },
-        "page": "/files/papers/the-critical-potts-and-random-cluster-models-on-the-torus-finite-size-spectrum-and-homology-of-clusters.html"
+        "page": "/files/papers/the-critical-potts-and-random-cluster-models-on-the-torus-finite-size-spectrum-and-homology-of-clusters.html",
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.06860v1"
+          }
+        ]
       },
       {
         "id": "zenodo-25566154",
@@ -288,6 +318,10 @@
           {
             "label": "Zenodo v1",
             "url": "https://doi.org/10.5281/zenodo.25566154"
+          },
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.06859v1"
           }
         ]
       },
@@ -902,6 +936,12 @@
           "random-cluster model",
           "scaling limit",
           "Camia–Newman construction"
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.06881v1"
+          }
         ]
       },
       {
@@ -943,6 +983,10 @@
           {
             "label": "Zenodo v1",
             "url": "https://doi.org/10.5281/zenodo.25015162"
+          },
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.06290v1"
           }
         ],
         "page": "/files/papers/multi-point-spin-correlations-of-the-critical-four-state-random-cluster-model-on-bi-periodic-isoradial-graphs.html",
@@ -1646,6 +1690,12 @@
           "disorder chaos",
           "link overlap",
           "Hermite expansion"
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.06301v1"
+          }
         ]
       },
       {
@@ -2052,6 +2102,10 @@
           {
             "label": "alphaXiv",
             "url": "https://www.alphaxiv.org/abs/2611.annulus-crossings-partner-distances-edwards-anderson"
+          },
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.06886v1"
           }
         ],
         "page": "/files/papers/annulus-crossings-and-partner-distances-in-two-dimensional-edwards-anderson-ground-states.html",
@@ -2852,6 +2906,12 @@
           "Parisi formula",
           "de Almeida–Thouless line",
           "computer-assisted proof"
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.06294v1"
+          }
         ]
       },
       {
@@ -2942,6 +3002,10 @@
           {
             "label": "Earlier Zenodo record",
             "url": "https://doi.org/10.5281/zenodo.24022895"
+          },
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.06879v1"
           }
         ],
         "page": "/files/papers/full-replica-symmetry-breaking-at-zero-temperature-and-below-the-critical-temperature-for-near-sherrington-kirkpatrick-mixtures.html",
@@ -3044,6 +3108,10 @@
           {
             "label": "arXiv v1",
             "url": "https://arxiv.org/abs/2610.06490v1"
+          },
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.06282v1"
           }
         ],
         "page": "/publications/tap-states-at-upper-deviations-of-the-free-energy-existence-localization-and-marginal-stability-in-ising-spin-glasses.html",
@@ -3317,7 +3385,13 @@
         "related": {
           "id": "zenodo-25565886",
           "label": "The compact boson limit of the critical six-vertex model on the torus"
-        }
+        },
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.06866v1"
+          }
+        ]
       },
       {
         "id": "zenodo-25583061",
@@ -3343,7 +3417,13 @@
         "related": {
           "id": "zenodo-25557424",
           "label": "Electric fields of the six-vertex model at Δ = −1/2"
-        }
+        },
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.06875v1"
+          }
+        ]
       },
       {
         "id": "zenodo-25566658",
@@ -3368,7 +3448,13 @@
         "related": {
           "id": "zenodo-25537922",
           "label": "Continuity at the threshold for one-dimensional percolation heavier than the inverse square"
-        }
+        },
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.06862v1"
+          }
+        ]
       },
       {
         "id": "zenodo-25565886",
@@ -3396,7 +3482,13 @@
         "related": {
           "id": "zenodo-25557424",
           "label": "Electric fields of the six-vertex model at Δ = −1/2"
-        }
+        },
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.06861v1"
+          }
+        ]
       },
       {
         "id": "zenodo-25557424",
@@ -3431,6 +3523,10 @@
           {
             "label": "Zenodo v1",
             "url": "https://doi.org/10.5281/zenodo.25557424"
+          },
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.06877v1"
           }
         ]
       },
@@ -3455,6 +3551,12 @@
           "renormalization group",
           "Grassmann integral",
           "random cluster model"
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.06867v1"
+          }
         ]
       },
       {
@@ -3503,6 +3605,12 @@
           "critical temperature",
           "Edwards-Anderson model",
           "random matrix products"
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.06872v1"
+          }
         ]
       },
       {
@@ -3650,6 +3758,12 @@
           "exponential mixing",
           "two-sheet Ising representation",
           "coupling from the past"
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.06288v1"
+          }
         ]
       },
       {
@@ -3832,6 +3946,10 @@
           {
             "label": "alphaXiv",
             "url": "https://www.alphaxiv.org/abs/2611.six-vertex-phases-interior-slopes"
+          },
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.06883v1"
           }
         ],
         "page": "/files/papers/six-vertex-phases-at-interior-slopes-uniqueness-at-irrational-slopes-for-1-2-and-at-every-interior-slope-for-0-1-2.html",
@@ -3867,6 +3985,10 @@
           {
             "label": "arXiv v1",
             "url": "https://arxiv.org/abs/2611.01532v1"
+          },
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.06893v1"
           }
         ],
         "page": "/publications/the-massive-phase-of-the-two-dimensional-heisenberg-model-is-stable-under-small-anisotropy.html",
@@ -4200,7 +4322,13 @@
           "arm exponents"
         ],
         "version": "v1",
-        "doi": "10.5281/zenodo.25576637"
+        "doi": "10.5281/zenodo.25576637",
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.06864v1"
+          }
+        ]
       },
       {
         "id": "zenodo-25566776",
@@ -4233,6 +4361,10 @@
           {
             "label": "Zenodo v1",
             "url": "https://doi.org/10.5281/zenodo.25566776"
+          },
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.06874v1"
           }
         ]
       },
@@ -4489,6 +4621,12 @@
           "finite susceptibility",
           "truncated one-arm probability",
           "transitive graphs"
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.06885v1"
+          }
         ]
       },
       {
@@ -4572,6 +4710,12 @@
           "evolving sets",
           "supercritical percolation",
           "giant cluster"
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.06286v1"
+          }
         ]
       },
       {
@@ -5308,6 +5452,12 @@
           "maximum-likelihood decoding",
           "parity queries",
           "tensor networks"
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.06889v1"
+          }
         ]
       },
       {
@@ -5448,6 +5598,12 @@
           "finite-size criterion",
           "Perron-Frobenius",
           "quantum spin chains"
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.06287v1"
+          }
         ]
       },
       {
@@ -5683,6 +5839,10 @@
           {
             "label": "alphaXiv",
             "url": "https://www.alphaxiv.org/abs/2611.gapped-density-matrix-topological-phase"
+          },
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.06292v1"
           }
         ],
         "page": "/files/papers/a-gapped-one-particle-density-matrix-does-not-determine-the-topological-phase.html",
@@ -6439,6 +6599,12 @@
           "3-Partition",
           "shuffle of words",
           "Game Boy games"
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.06870v1"
+          }
         ]
       },
       {
@@ -6601,6 +6767,12 @@
           "tensor semistability",
           "Bost conjecture",
           "André's question"
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.06888v1"
+          }
         ]
       },
       {
@@ -6648,6 +6820,12 @@
           "maximal orders",
           "Frobenius–Schur indicator",
           "quantum algorithms"
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.06869v1"
+          }
         ]
       },
       {
