@@ -3395,13 +3395,13 @@
         "id": "zenodo-25593977",
         "title": "Electric and magnetic charges together in the critical six-vertex model",
         "date": "2026-12-24",
-        "note": "In the six-vertex model with a = b = 1 and √3 ≤ c < 2, the correlations of split edges (magnetic charges), electric fields and height increments converge jointly to those of the compactified free field, including the phase between electric and magnetic charges, with consequences for the XXZ chain. The proofs use unrefereed preprints. The results with electric fields depend on an OpenAI manuscript whose proof a public audit disputes.",
-        "pdf": "/files/papers/25593977.pdf",
+        "note": "In the six-vertex model with a = b = 1 and √3 ≤ c < 2, the correlations of split edges (magnetic charges), electric fields and height increments converge jointly to those of the compactified free field, including the phase between electric and magnetic charges, with consequences for the XXZ chain. The proofs use unrefereed preprints. In version 2 the inputs on electric fields come from 10.5281/zenodo.25617083, so no theorem depends on the disputed OpenAI manuscript any more; the theorems are unchanged.",
+        "pdf": "/files/papers/25617480.pdf",
         "page": "/files/papers/electric-and-magnetic-charges-together-in-the-critical-six-vertex-model.html",
         "authors": [
           "Yan Ru Pei"
         ],
-        "abstract": "We consider the six-vertex model with weights a = b = 1 and √3 ≤ c < 2, that is −1 < Δ ≤ −1/2. In earlier papers we proved that certain functions U_± of the four arrows at a vertex converge to electric operators, and that split edges, around which the height changes by ±2, converge to magnetic operators. Here we treat these fields together, and with them the increments of the height over two lattice steps. We prove that all their correlations at distinct points of the plane converge to those of the compactified free field, after one normalization for each split edge and one for each U_±. The limit contains a phase between electric and magnetic charges. Near split edges the height converges to a Gaussian free field plus the sum of the angles around the split edges, and averages of U_± converge jointly with it to the exponentials of this field. The limits generate the compact boson. Clusters of charges shrink to fields with all charges (e, m) ∈ ℤ² and with spin em, and their combinations give the Fock spaces of two oscillator algebras, with central charge one. The proof uses repeated reflections, which reduce the bounds for mixed correlations to bounds for a single kind of field. The results on split edges, the height and its increments use no convergence of random-cluster interfaces. The results on U_± use it through our earlier papers. It is taken from an OpenAI manuscript whose proof is disputed by a public audit. None of the recent preprints on which this paper rests has been refereed. For the ground state of the XXZ chain with 1/2 ≤ Δ′ < 1 we show that the staggered part of ⟨S^z_0 S^z_r⟩ decays as r^(−2K+o(1)) with K = π/(2π − 2 arccos Δ′), and we find the joint limits of the correlations of any fixed numbers of operators S^z and of spin flips at distant sites.",
+        "abstract": "We consider the six-vertex model with weights a = b = 1 and √3 ≤ c < 2, that is −1 < Δ ≤ −1/2. In earlier papers we proved that certain functions U_± of the four arrows at a vertex converge to electric operators, and that split edges, around which the height changes by ±2, converge to magnetic operators. Here we treat these fields together, and with them the increments of the height over two lattice steps. We prove that all their correlations at distinct points of the plane converge to those of the compactified free field, after one normalization for each split edge and one for each U_±. The limit contains a phase between electric and magnetic charges. Near split edges the height converges to a Gaussian free field plus the sum of the angles around the split edges, and averages of U_± converge jointly with it to the exponentials of this field. The limits generate the compact boson. Clusters of charges shrink to fields with all charges (e, m) ∈ ℤ² and with spin em, and their combinations give the Fock spaces of two oscillator algebras, with central charge one. The proof uses repeated reflections, which reduce the bounds for mixed correlations to bounds for a single kind of field. No convergence of random-cluster interfaces or loops is used. None of the recent preprints on which this paper rests has been refereed. One of them is a manuscript of OpenAI on the Gaussian limit of the height. For the ground state of the XXZ chain with 1/2 ≤ Δ′ < 1 we show that the staggered part of ⟨S^z_0 S^z_r⟩ decays as r^(−2K+o(1)) with K = π/(2π − 2 arccos Δ′), and we find the joint limits of the correlations of any fixed numbers of operators S^z and of spin flips at distant sites.",
         "keywords": [
           "six-vertex model",
           "Coulomb gas",
@@ -3410,8 +3410,8 @@
           "current algebra",
           "XXZ spin chain"
         ],
-        "version": "v1",
-        "doi": "10.5281/zenodo.25593977",
+        "version": "v2",
+        "doi": "10.5281/zenodo.25617480",
         "related": {
           "id": "zenodo-25583122",
           "label": "Transverse correlations of the XXZ chain and split edges in the critical six-vertex model"
