@@ -3347,6 +3347,34 @@
     "name": "Ising models & lattice fields",
     "papers": [
       {
+        "id": "zenodo-25628833",
+        "title": "The polarization exponent on the critical Ashkin-Teller line",
+        "date": "2026-12-25",
+        "note": "The correlation of the polarization on the self-dual Ashkin-Teller line decays with the exponent π/(8 arcsin(c/2)) for √2 ≤ c ≤ 2, from 1/2 at two independent Ising models down to 1/4 at the four-state Potts model. The comparison of the pair correlation with the square of the box polarization is proved for all √2 ≤ c ≤ 2 without a Gaussian limit. Constants at the exponent and correlations at several points are not treated. The Gaussian limit is taken from recent preprints that have not been refereed.",
+        "version": "v1",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "In the Ashkin-Teller model two Ising models τ, τ′ with the coupling J interact through a four-spin coupling U. We consider the square lattice and the self-dual line sinh 2J = e^{−2U}, and we put c^2 = 1 + e^{4U}. For all 0 ≤ U ≤ J, from two independent Ising models to the four-state Potts model, we prove that the correlation of the polarization ττ′ at distance |x| decays as |x|^{−2x_P+o(1)} with 2x_P = π/(8 arcsin(c/2)). The exponent decreases continuously from 1/2 to 1/4 along the line. This is the value predicted in physics. The polarization in a box of size R with + boundary condition is R^{−x_P+o(1)}. The pair correlation at distance |x| and the square of the polarization in a box of size |x| differ at most by constant factors. We prove this for all 0 ≤ U ≤ J without a scaling limit, by gluing clusters separately in the two sheets of a random-cluster representation. The Gaussian limit of the six-vertex height function is taken from recent preprints that have not been refereed. For √2 ≤ c < √3 this includes a manuscript of the OpenAI Math Release.",
+        "keywords": [
+          "Ashkin-Teller model",
+          "six-vertex model",
+          "polarization",
+          "critical exponent",
+          "height function",
+          "Gaussian free field",
+          "random-cluster representation",
+          "one-arm exponent"
+        ],
+        "related": {
+          "id": "zenodo-24201897",
+          "label": "Closing the identification step in the GFF limit"
+        },
+        "doi": "10.5281/zenodo.25628833",
+        "pdf": "/files/papers/25628833.pdf",
+        "page": "/files/papers/the-polarization-exponent-on-the-critical-ashkin-teller-line.html"
+      },
+      {
         "id": "zenodo-25628459",
         "title": "Continuity of the magnetization in layered Ising models in four and more dimensions",
         "date": "2026-12-24",
