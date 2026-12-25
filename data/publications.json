@@ -4,6 +4,34 @@
     "name": "Potts models & random clusters",
     "papers": [
       {
+        "id": "zenodo-25617083",
+        "title": "Six-vertex electric fields on the torus and the two-arm and mixing-rate exponents of planar random-cluster models",
+        "date": "2026-12-24",
+        "note": "The two-arm and mixing-rate exponents of critical random-cluster models with 1 ≤ q < 4, for percolation on the square lattice 1/4 and 5/4, from the six-vertex model on tori, without convergence of interfaces; also limits of electric fields on tori and in the plane, and of all spin products on Heisenberg rings.",
+        "version": "v1",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "We consider the critical random-cluster model on the square lattice with cluster weight 1 ≤ q < 4, and we put κ = 4π/arccos(−√q/2). We prove that the probability of two arms, one open and one dual-open, between the boundaries of two concentric boxes of radii r < R is (r/R)^(1−κ/8+o(1)), and that the mixing rate of Duminil-Copin and Manolescu is (r/R)^(3κ/8−1+o(1)). For critical bond percolation on ℤ² these are the exponents 1/4 of two arms and 5/4 of four alternating arms. The values are not new. For q ≠ 2 all proofs that we know derive them from the convergence of the interfaces or loops of the model. The present proof does not use such convergence. It starts from the six-vertex model with weights a = b = 1, c² = 2 + √q on tori. We prove that all correlations of certain functions of the four arrows at a vertex, the electric fields, converge on tori to those of the compactified free field, with one normalization per field. We then compare the torus with the plane, with an error that is uniform in the scale. This gives the decay and the limits of the electric correlations in the plane, and the two exponents follow. At c = 2 the method on the torus gives a theorem on the isotropic spin-1/2 Heisenberg antiferromagnet on a ring: products of any number of staggered spins with arbitrary directions converge, after normalization, to an explicit Pfaffian. The Gaussian limit of the six-vertex height function enters through recent preprints that have not been refereed, namely arXiv:2603.06268, arXiv:2610.07454 and a manuscript of OpenAI, and through earlier preprints of the author. The result at c = 2 uses one theorem of a second OpenAI manuscript, on the invariance of the height correlations under rotations.",
+        "keywords": [
+          "six-vertex model",
+          "random-cluster model",
+          "percolation",
+          "arm exponents",
+          "mixing rate",
+          "compactified free field",
+          "torus",
+          "Heisenberg chain"
+        ],
+        "related": {
+          "id": "zenodo-25583061",
+          "label": "Electric fields of the critical six-vertex model for −1 < Δ < −1/2"
+        },
+        "doi": "10.5281/zenodo.25617083",
+        "pdf": "/files/papers/25617083.pdf",
+        "page": "/files/papers/six-vertex-electric-fields-on-the-torus-and-two-arm-and-mixing-rate-exponents.html"
+      },
+      {
         "id": "zenodo-25612621",
         "title": "Arm exponents with repeated colours in critical planar random-cluster models",
         "date": "2026-12-24",
