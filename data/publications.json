@@ -3347,6 +3347,31 @@
     "name": "Ising models & lattice fields",
     "papers": [
       {
+        "id": "zenodo-25620995",
+        "title": "The Gaussian free field limit of square ice in planar domains",
+        "date": "2026-12-24",
+        "note": "A uniformly random height function of square ice with constant boundary values converges to √(6/π) times the Gaussian free field with zero boundary values, in every bounded simply connected domain that is approximated by lattice domains with simple boundary circuits. For the diamond this proves the first half of a conjecture recorded by Peled and Spinka. The convergence of the level lines is not proved. The proof uses recent results on the whole plane that have not been refereed and were checked with AI tools only. A version of the theorem also follows by combining three recent preprints.",
+        "pdf": "/files/papers/25620995.pdf",
+        "page": "/files/papers/the-gaussian-free-field-limit-of-square-ice-in-planar-domains.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "Take a uniformly random integer-valued function on a lattice domain in ℤ² that changes by exactly one along every edge and is constant on the boundary. This is the height function of square ice, the six-vertex model with all weights equal. We prove that it converges to a multiple of the Gaussian free field with zero boundary values when the lattice domains are bounded by simple circuits and approximate a bounded simply connected domain. The multiple is √(6/π). This answers a question of Duminil-Copin, Harel, Laslier, Raoufi and Ray for bounded domains with such approximations. For the diamond |v₁| + |v₂| ≤ L it proves the first half of a conjecture recorded by Peled and Spinka. All correlations converge, and so do the joint laws and moments of the integrals against bounded, almost everywhere continuous test functions with compact support in the domain. The compact support is not needed if the area of the approximating domains outside the domain tends to zero. The proof starts from recent preprints on the same model in the whole plane, by Duminil-Copin, Kozlowski, Lammers and Manolescu, by Averous, Duminil-Copin, He, Lammers and Manolescu, by OpenAI, and by the author. They are not refereed. We state exactly which results we use and how they were checked with AI tools. A version of the theorem also follows by combining three recent preprints. The proof of the step from the plane to domains given here is different and specific to square ice. It compares the two laws through clusters of walls between spins, whose number is controlled by circuits.",
+        "keywords": [
+          "square ice",
+          "six-vertex model",
+          "Gaussian free field",
+          "height function",
+          "scaling limit"
+        ],
+        "version": "v1",
+        "doi": "10.5281/zenodo.25620995",
+        "related": {
+          "id": "zenodo-24201897",
+          "label": "Closing the identification step in the GFF limit: Uniqueness of the zero-slope six-vertex phase for −1 ≤ Δ < 1/2"
+        }
+      },
+      {
         "id": "zenodo-25620613",
         "title": "Spin correlations of the critical XXZ chain in imaginary time",
         "date": "2026-12-25",
