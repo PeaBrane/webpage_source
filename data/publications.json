@@ -4368,6 +4368,29 @@
     "name": "Percolation & random graphs",
     "papers": [
       {
+        "id": "zenodo-25628744",
+        "title": "The half-plane one-arm probability of critical percolation on the square lattice: an exact formula and sharp asymptotics",
+        "date": "2026-12-25",
+        "note": "For critical bond percolation on the half-plane {x ≥ 0} of ℤ², the probability that the origin is joined to the line {x = n} is given exactly, and it is C₀ n^(−1/3) (1 + O(1/n)) with C₀ = 3·2^(1/3) Γ(2/3)/(2 Γ(1/3)) = 0.95527… It is a special case of a strip formula of Ikhlef and Ponsaing, derived here from a companion formula that Zhou recently proved. For the arm from a fixed box to the boundary of a box or half-disc of radius R, R^(1/3) times the probability converges to a positive constant. This last result also uses the scaling limit on ℤ² from a preprint of OpenAI whose proof a public audit disputes. Neither input has been refereed; both were checked with AI tools only.",
+        "pdf": "/files/papers/25628744.pdf",
+        "page": "/files/papers/the-half-plane-one-arm-probability-of-critical-percolation-on-the-square-lattice.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "Consider critical bond percolation on the part {x ≥ 0} of the square lattice ℤ², whose boundary is a lattice line. Let hₙ be the probability that the origin is joined to the line {x = n}. We prove an exact formula for hₙ as a quotient of determinants, with h₁ = 7/9 and h₂ = 2345/3481, and we show that hₙ = C₀ n^(−1/3) (1 + O(1/n)) with C₀ = 3·2^(1/3) Γ(2/3)/(2 Γ(1/3)). The formula is a special case of one of Ikhlef and Ponsaing for the infinite interface in a percolation strip with inhomogeneous weights. We derive it from a companion formula of theirs, for which Zhou recently gave a complete proof. As far as we know, these formulas have so far been used for percolation only in strips at 45 degrees to the lattice. We evaluate it at a special choice of its parameters, for which the strip is bounded by lattice lines, and find the asymptotics there through an integral equation. A mixing argument then gives sharp asymptotics, with a power rate, for the connection from any finite set to a distant line. Finally we replace the line by the boundary of a large box or half-disc. The probability of an arm from a fixed box to the boundary of a box of radius R, multiplied by R^(1/3), converges to a positive constant, and the constant depends on the outer shape only through a conformal radius. Only this last result uses the scaling limit of critical percolation on ℤ², which we take from a preprint of OpenAI. That preprint is not yet refereed, and a public audit disputes its proof. With this input we answer a question of Du, Gao, Li and Zhuang for the half-plane one-arm event, up to the rate of convergence. Zhou's proof is in a preprint that is not yet refereed either. We checked it with AI tools.",
+        "keywords": [
+          "critical percolation",
+          "square lattice",
+          "arm exponents",
+          "sharp asymptotics",
+          "Temperley-Lieb loop model",
+          "quantum Knizhnik-Zamolodchikov equation",
+          "symplectic characters"
+        ],
+        "version": "v1",
+        "doi": "10.5281/zenodo.25628744"
+      },
+      {
         "id": "zenodo-25610510",
         "title": "Continuity for one-dimensional percolation with irregular couplings heavier than the inverse square",
         "date": "2026-12-24",
