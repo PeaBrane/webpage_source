@@ -63,12 +63,12 @@
         "id": "zenodo-25612621",
         "title": "Arm exponents with repeated colours in critical planar random-cluster models",
         "date": "2026-12-24",
-        "note": "For critical random-cluster percolation on ℤ² with 1 ≤ q < 4, the probability of disjoint open and dual-open arms in any cyclic order without three equal neighbours decays with the predicted exponent. The loop limit in the whole plane is taken from an OpenAI preprint that has not been refereed and whose proof a public audit disputes. The one-arm and alternating exponents also hold on isoradial graphs such as the triangular and hexagonal lattices.",
-        "version": "v1",
+        "note": "For critical random-cluster percolation on ℤ² with 1 ≤ q < 4, the probability of disjoint open and dual-open arms in any cyclic order that contains both colours decays with the exponent ((4j+f(κ−4))² − (κ−4)²)/(8κ), where 2j pairs of neighbouring arms have different colours and f pairs have the same colour. Version 1 treated the orders without three equal neighbours. The loop limit in the whole plane is taken from an OpenAI preprint that has not been refereed and whose proof a public audit disputes. The one-arm and alternating exponents also hold on isoradial graphs such as the triangular and hexagonal lattices.",
+        "version": "v2",
         "authors": [
           "Yan Ru Pei"
         ],
-        "abstract": "We consider the critical random-cluster model on the square lattice with cluster weight 1 ≤ q < 4, and disjoint arms between the boundaries of two concentric boxes of radii r < R, which are open or dual-open in a prescribed cyclic order. We assume that both colours occur and that no three consecutive arms have the same colour. If 2j pairs of neighbouring arms have different colours and f pairs have the same colour, we show that the probability of the event is (r/R)^(β+o(1)) with β = ((4j+f(κ−4))² − (κ−4)²)/(8κ) and κ = 4π/arccos(−√q/2). For example, the exponent is 1 − 2/κ for two open arms and one dual-open arm, and 3κ/8 − 1 for two neighbouring open arms and two neighbouring dual-open arms. For the nested conformal loop ensemble CLE_κ in the plane, 4 < κ ≤ 6, we prove the corresponding estimates up to constants. The values follow from rules of Duplantier, and Wu stated some of them for crossings of one SLE_κ. The case f = 0 and the case of five arms are known. The proof follows multiple SLE_κ with additional marked points of weight zero between the curves. It uses the convergence of the loops of the model to CLE_κ, a theorem from a preprint in the OpenAI Math Release. It is not yet refereed, and a public audit disputes its proof. The other unrefereed inputs are listed in Section 1.3. We also note that the one-arm exponent and the exponents for f = 0 are the same on all doubly periodic isoradial graphs, for example on the triangular and the hexagonal lattice. This combines a comparison theorem of Duminil-Copin, Li and Manolescu with the values on the square lattice.",
+        "abstract": "We consider the critical random-cluster model on the square lattice with cluster weight 1 ≤ q < 4, and disjoint arms between the boundaries of two concentric boxes of radii r < R, which are open or dual-open in a prescribed cyclic order. We determine the exponents of all these events in which both colours occur. If 2j pairs of neighbouring arms have different colours and f pairs have the same colour, the probability is (r/R)^(β+o(1)) with β = ((4j+f(κ−4))² − (κ−4)²)/(8κ) and κ = 4π/arccos(−√q/2). For example, the exponent is 3κ/8 − 1 for two neighbouring open arms and two neighbouring dual-open arms, and also for three open arms and one dual-open arm. The first version of this paper treated the case in which no three consecutive arms have the same colour. For the general case we count the loops which are needed to join two neighbouring crossings by a chain of loops that touch each other. For the nested conformal loop ensemble CLE_κ in the plane, 4 < κ ≤ 6, we prove the corresponding estimates up to constants. The proof combines multiple SLE_κ with charged boundary points and a recursion for chains of loops in a simply connected domain. It uses the convergence of the loops of the model to CLE_κ, a theorem from a preprint in the OpenAI Math Release. It is not yet refereed, and a public audit disputes its proof. The other unrefereed inputs are listed in Section 1.3. We also note that the one-arm exponent and the exponents for f = 0 are the same on all doubly periodic isoradial graphs. This combines a comparison theorem of Duminil-Copin, Li and Manolescu with the values on the square lattice.",
         "keywords": [
           "random-cluster model",
           "FK percolation",
@@ -81,8 +81,8 @@
           "id": "zenodo-25596285",
           "label": "Alternating arm exponents of critical planar random-cluster models"
         },
-        "doi": "10.5281/zenodo.25612621",
-        "pdf": "/files/papers/25612621.pdf",
+        "doi": "10.5281/zenodo.25618461",
+        "pdf": "/files/papers/25618461.pdf",
         "page": "/files/papers/arm-exponents-with-repeated-colours-in-critical-planar-random-cluster-models.html",
         "editions": [
           {
