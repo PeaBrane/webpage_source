@@ -3347,6 +3347,33 @@
     "name": "Ising models & lattice fields",
     "papers": [
       {
+        "id": "zenodo-25636366",
+        "title": "Additional arguments for the Gaussian limit of the six-vertex height function in bounded domains",
+        "date": "2026-12-25",
+        "note": "A companion to arXiv:2610.07454v1: full proofs for named steps in the Gaussian limit of the six-vertex height function in bounded domains, for a constant boundary value and √2 ≤ c ≤ 2. The theorem is due to Averous, Duminil-Copin, He, Lammers and Manolescu. Two of their statements, Theorem 2.5 and Lemma 4.4, are used without proof.",
+        "version": "v1",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "Averous, Duminil-Copin, He, Lammers and Manolescu (arXiv:2610.07454v1) prove that the height function of the six-vertex model in bounded domains converges to the Gaussian free field whenever this holds in the plane. Some of the printed proofs need additional arguments. This note writes such arguments out for a constant boundary value, for the weights a = b = 1 and √2 ≤ c ≤ 2. They concern the moment bounds, the weak mixing, the correlations near the boundary and near coinciding points, and the convergence in law. The theorem and the strategy are those of the cited paper. This note does not claim a new theorem. Theorem 2.5 and Lemma 4.4 of that paper are used without proof. Their printed proofs also need corrections, which are not in this note.",
+        "keywords": [
+          "six-vertex model",
+          "height function",
+          "Gaussian free field",
+          "bounded domains",
+          "scaling limit",
+          "weak mixing",
+          "percolation representation"
+        ],
+        "related": {
+          "id": "zenodo-24201897",
+          "label": "Closing the identification step in the GFF limit"
+        },
+        "doi": "10.5281/zenodo.25636366",
+        "pdf": "/files/papers/25636366.pdf",
+        "page": "/files/papers/additional-arguments-for-the-gaussian-limit-of-the-six-vertex-height-function-in-bounded-domains.html"
+      },
+      {
         "id": "zenodo-25628833",
         "title": "The polarization exponent on the critical Ashkin-Teller line",
         "date": "2026-12-25",
