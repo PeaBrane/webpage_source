@@ -4,6 +4,34 @@
     "name": "Potts models & random clusters",
     "papers": [
       {
+        "id": "zenodo-25617203",
+        "title": "Free and wired random-cluster measures with cluster weight below two",
+        "date": "2026-12-24",
+        "note": "Random-cluster model with cluster weight 1 ≤ q < 2 on any graph: the free measure has infinite clusters whenever the wired one does, and its density is smaller by at most a constant factor. For 1 < q < 2 there is no infinite cluster at the critical point for all summable translation-invariant couplings on ℤ^d, d ≥ 3, and in every dimension for long-range couplings that decay no faster than |x|^(−s), d < s < 2d. The second result answers a question of Berger in its random-cluster form. Layered media with three or more translation directions are covered under a condition on the layers. The method and the main inequality are due to Wu and Yang, whose paper is a preprint. The method gives nothing for q ≥ 2 or for graphs of quadratic growth.",
+        "version": "v1",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "We consider the random-cluster model with cluster weight 1 ≤ q < 2 and summable couplings on an arbitrary infinite graph. The probability that a vertex is in an infinite cluster under the free measure is at least a constant, which depends only on q, times the probability under the wired measure. So both measures have the same critical point, and if the free measure has no infinite cluster there, then the wired measure has none and the two measures agree. The comparison fails at q = 2. It follows from an inequality in a recent preprint of Wu and Yang, who used it to prove that the critical wired measure on ℤ^d, d ≥ 3, with nearest-neighbour couplings has no infinite cluster if 1 < q < 2. We extend their theorem to unimodular transitive graphs of at least cubic growth, with couplings of any range. For long-range models on ℤ^d with couplings of order |x|^(−s), d < s < 2d, we answer for 1 < q < 2 a question of Berger: in every dimension the critical wired measure has no infinite cluster. We also treat models that are invariant only under translations in three or more directions, such as layered media, half-spaces and sublattices of defects. For layered media we need a condition on the layers, and an example with unbounded couplings shows that some condition is necessary. The method is that of Wu and Yang.",
+        "keywords": [
+          "random-cluster model",
+          "FK percolation",
+          "phase transition",
+          "continuity of the phase transition",
+          "long-range percolation",
+          "transitive graphs",
+          "layered media",
+          "separation inequality"
+        ],
+        "related": {
+          "id": "zenodo-25604335",
+          "label": "Uniqueness of the infinite cluster without invariance in one direction"
+        },
+        "doi": "10.5281/zenodo.25617203",
+        "pdf": "/files/papers/25617203.pdf",
+        "page": "/files/papers/free-and-wired-random-cluster-measures-with-cluster-weight-below-two.html"
+      },
+      {
         "id": "zenodo-25617083",
         "title": "Six-vertex electric fields on the torus and the two-arm and mixing-rate exponents of planar random-cluster models",
         "date": "2026-12-24",
