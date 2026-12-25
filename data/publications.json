@@ -4,6 +4,27 @@
     "name": "Potts models & random clusters",
     "papers": [
       {
+        "id": "zenodo-25620523",
+        "title": "Absolute continuity of near-critical planar random-cluster models with 2 < q < 4",
+        "date": "2026-12-24",
+        "note": "For the random-cluster model with 2 < q < 4, near-critical scaling limits are mutually absolutely continuous with the critical ones as long as the box is at most of the order of the characteristic length, and mutually singular beyond it. For the three-state Potts model this proves the absolute-continuity half of a conjecture of Garban and Kupiainen, for shifts normalized by that length. Existence and uniqueness of the limit are not proved.",
+        "pdf": "/files/papers/25620523.pdf",
+        "page": "/files/papers/absolute-continuity-of-near-critical-planar-random-cluster-models.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "We study the random-cluster model on the square lattice with 2 < q < 4, in a square of side n, at a parameter pₙ near the critical point p_c. Let L(p) be the characteristic length. If n/L(pₙ) is bounded, then every scaling limit at pₙ and the scaling limit at p_c along the same subsequence are mutually absolutely continuous, with densities in every Lᵃ, a < ∞. If n/L(pₙ) → ∞, they are mutually singular. Both statements hold for all boundary conditions, on the torus, and for the infinite-volume measure restricted to the square, on both sides of p_c. For q = 3 this proves the absolute-continuity half of a conjecture of Garban and Kupiainen on the three-state Potts model, for temperature shifts normalized by the characteristic length. We do not prove that the near-critical limit exists or is unique. For the shift λn^(−6/5) printed in the conjecture, we show that absolute continuity of all limits is equivalent to the bound Δ(n) ≤ Cn^(−4/5) for the mixing rate Δ(n), which is open as far as we know. For q = 4 we obtain the same results under one explicit hypothesis. For percolation and for the Ising case q = 2 the near-critical limits are known to be singular. The proof is short. Every moment of the density is the exponential of a second difference of the logarithm of the partition function, so it is controlled by one-point functions, and no estimate of covariances near the boundary is needed. The proof uses the near-critical relations of Duminil-Copin and Manolescu and the exponent of the mixing rate. The exponent is taken from recent preprints that have not been refereed.",
+        "keywords": [
+          "random-cluster model",
+          "Potts model",
+          "near-critical scaling limit",
+          "absolute continuity",
+          "mixing rate"
+        ],
+        "version": "v1",
+        "doi": "10.5281/zenodo.25620523"
+      },
+      {
         "id": "zenodo-25617203",
         "title": "Free and wired random-cluster measures with cluster weight below two",
         "date": "2026-12-24",
