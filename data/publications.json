@@ -4,6 +4,34 @@
     "name": "Potts models & random clusters",
     "papers": [
       {
+        "id": "zenodo-25620835",
+        "title": "The critical random-cluster model on transitive graphs with cluster weight below two",
+        "date": "2026-12-24",
+        "note": "Random-cluster model with cluster weight 1 ≤ q < 2: there is no infinite cluster at the critical point on any infinite, connected, locally finite, vertex-transitive graph with constant couplings and a finite critical point. The new case is quadratic growth for 1 < q < 2, apart from some planar lattices. For graphs of at least cubic growth the result was proved before, partly in recent preprints. The theorem also holds for slabs ℤ² × F and for all finite-range translation-invariant couplings that connect ℤ², without any assumption of planarity or symmetry. For q = 1 all of this was reported before: for slabs by Duminil-Copin, Sidoravicius and Tassion, for equal probabilities on all quasi-transitive graphs by OpenAI, and for all summable invariant couplings on graphs of more than linear growth by Demin. For slabs and couplings of finite range with q > 1 we know only the theorem of Manolescu and Raoufi that the transition is sharp, under symmetry assumptions. The proof depends on two inequalities of Wu and Yang, whose paper is a preprint; both inequalities have been proved in Lean.",
+        "version": "v1",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "We consider the random-cluster model with cluster weight 1 ≤ q < 2 and constant couplings on infinite, connected, locally finite, vertex-transitive graphs. We prove that there is no infinite cluster at the critical point, neither for the free nor for the wired measure, whenever the critical point is finite. So the two measures agree there. For q = 1 this was reported before, also in the more general setting below. For 1 < q < 2 it was proved for graphs of at least cubic growth, by Hutchcroft and in recent preprints of Wu and Yang and of the author, and for some planar lattices, and the new case is quadratic growth. We treat more generally all models with couplings of finite range that are invariant under a lattice of translations of the plane, for example slabs ℤ² × F with a finite graph F, and ℤ² with translation-invariant couplings of finite range whose edges connect ℤ². We do not need planarity, a reflection or a rotation. The proof depends on two inequalities from a recent preprint of Wu and Yang. With them we show that if there were an infinite cluster at the critical point, then large boxes would be joined with probability close to one to the boundary of every surrounding domain, and to each other at distance m in a domain of diameter of order m³, even with free boundary conditions. From this we find connections in two directions, at length n in one of them and n³ in the other, and then an infinite cluster slightly below the critical point.",
+        "keywords": [
+          "random-cluster model",
+          "FK percolation",
+          "phase transition",
+          "continuity of the phase transition",
+          "transitive graphs",
+          "quadratic growth",
+          "slabs",
+          "renormalization"
+        ],
+        "related": {
+          "id": "zenodo-25617203",
+          "label": "Free and wired random-cluster measures with cluster weight below two"
+        },
+        "doi": "10.5281/zenodo.25620835",
+        "pdf": "/files/papers/25620835.pdf",
+        "page": "/files/papers/the-critical-random-cluster-model-on-transitive-graphs-with-cluster-weight-below-two.html"
+      },
+      {
         "id": "zenodo-25620523",
         "title": "Absolute continuity of near-critical planar random-cluster models with 2 < q < 4",
         "date": "2026-12-24",
