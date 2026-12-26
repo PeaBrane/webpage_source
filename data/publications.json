@@ -4,6 +4,61 @@
     "name": "Potts models & random clusters",
     "papers": [
       {
+        "id": "zenodo-25645115",
+        "title": "Criticality and truncation for planar random-cluster models with light tails",
+        "date": "2026-12-25",
+        "note": "For 1 ≤ q < 2 on the square lattice, wired percolation survives both lowering the inverse temperature and removing long edges, even with free boundary conditions, for the light tails specified here. In particular there is no infinite cluster at criticality.",
+        "pdf": "/files/papers/25645115.pdf",
+        "page": "/files/papers/criticality-and-truncation-for-planar-random-cluster-models.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "Consider the random-cluster model on ℤ² with 1 ≤ q < 2. Suppose that the coupling at displacement v ≠ 0 is comparable to exp(−‖v‖) for some norm. If the wired measure percolates, one can decrease the inverse temperature and remove all sufficiently long edges while retaining percolation in the free measure. In particular neither critical measure percolates, the two agree at criticality, and the critical points of the finite truncations converge to the original one. We may keep the exponential upper bound and multiply the lower bound by a nonnegative factor b_{|v|} with b₁ > 0 and ∑ⱼ bⱼ = ∞, where |v| is the maximum norm. The result also holds for superexponential tails with positive nearest-neighbour couplings. For a norm with Lipschitz gradient on its unit sphere, we can also allow a polynomial divisor of degree at most 3/2 in the exponential decay. To join paths whose edges cross far from any common vertex, we sum over chains close to a line segment. The gain from the choice of chain also lets us replace long jumps across a prescribed boundary arc by short exits.",
+        "keywords": [
+          "random-cluster model",
+          "long-range percolation",
+          "critical point",
+          "truncation",
+          "FK percolation",
+          "phase transition",
+          "exponential decay"
+        ],
+        "version": "v1",
+        "doi": "10.5281/zenodo.25645115",
+        "related": {
+          "id": "zenodo-25620835",
+          "label": "The critical random-cluster model on transitive graphs with cluster weight below two"
+        }
+      },
+      {
+        "id": "zenodo-25645096",
+        "title": "A lower bound on mixing in critical FK percolation at q = 4 from the six-vertex height",
+        "date": "2026-12-25",
+        "note": "A height argument gives a lower bound on the influence of the boundary on a crossing in critical FK percolation at q = 4. It yields mutual absolute continuity of critical and near-critical subsequential limits in boxes of size at most a constant times the characteristic length.",
+        "pdf": "/files/papers/25645096.pdf",
+        "page": "/files/papers/fk4-mixing-from-the-six-vertex-height.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "Consider critical FK percolation with cluster weight four on the square lattice. Wire the boundary of a square of radius n and ask how much this increases the probability of crossing the concentric square of radius ⌊ηn⌋. We give a direct height proof that the lower limit as n → ∞ is at least c√η for every sufficiently small fixed η > 0. A two-sided estimate appears in the work of Chen et al. We take the cosine of π times the height averaged over each of two disks. The Gaussian free field limit gives a covariance of order η. On the lattice we bound it by a constant times the square of the crossing probability difference. A single loop visiting both disks makes no contribution to the conditional covariance. This lower bound supplies the hypothesis of an earlier theorem on local mutual absolute continuity of near-critical and critical limits in the characteristic-length window.",
+        "keywords": [
+          "random-cluster model",
+          "mixing rate",
+          "six-vertex model",
+          "Gaussian free field",
+          "near-critical percolation",
+          "FK percolation",
+          "four-state Potts model",
+          "absolute continuity"
+        ],
+        "version": "v1",
+        "doi": "10.5281/zenodo.25645096",
+        "related": {
+          "id": "zenodo-25620523",
+          "label": "Absolute continuity of near-critical planar random-cluster models with 2 < q < 4"
+        }
+      },
+      {
         "id": "zenodo-25620835",
         "title": "The critical random-cluster model on transitive graphs with cluster weight below two",
         "date": "2026-12-24",
