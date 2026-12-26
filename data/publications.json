@@ -6560,6 +6560,39 @@
     "name": "Algorithms, learning & complexity",
     "papers": [
       {
+        "id": "nsubexp-average-lean",
+        "title": "A Lean proof of average-case formula hardness in NSUBEXP",
+        "date": "2026-12-26",
+        "doi": "10.5281/zenodo.25667315",
+        "note": "One language in NSUBEXP has negligible correlation with every polynomial-size Boolean formula on a common infinite set of input lengths. The Lean proof also covers nonuniform NC¹ predictors.",
+        "version": "v1",
+        "pdf": "/files/papers/nsubexp-average-lean.pdf",
+        "page": "/files/papers/nsubexp-average-lean.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "We formalize in Lean a qualitative consequence of AI Complexity Notes 4. One language in NSUBEXP has an infinite set of lengths on which every polynomial-size Boolean formula has negligible correlation with the language under the uniform distribution. The same lengths work for every fixed polynomial bound and for all logarithmic-depth predictors with binary gates. The proof constructs a verifier for truth tables such that, at selected indices, every accepted table is hard. A schedule based on earlier computations lets the verifier use these tables without knowing where the hard indices occur. A polynomial consistency test gives two cases, each yielding a hard slice. The input length identifies the case and its parameters, so the language needs no advice. Lean checks the verifier’s running time and the correlation bounds together.",
+        "keywords": [
+          "average-case hardness",
+          "Boolean formulas",
+          "NSUBEXP",
+          "nonuniform NC¹",
+          "circuit lower bounds",
+          "Lean"
+        ],
+        "related": {
+          "id": "minimum-depth-formula-correlation",
+          "label": "From minimum witness depth to average-case hardness for Boolean formulas"
+        },
+        "lean": [
+          {
+            "theorem": "Average-case hardness for nonuniform NC¹",
+            "declaration": "Jet.nsubexp_average_case_not_nc_one",
+            "url": "https://github.com/PeaBrane/nsubexp-average-lean/blob/10d10f6e44c1b51d902d7c8e8dce0deaa7652108/Jet/AverageCase.lean#L48-L58"
+          }
+        ]
+      },
+      {
         "id": "asymmetric-products-triangle-listing",
         "title": "Uniform thin matrix multiplication and output-sensitive triangle listing",
         "date": "2026-12-26",
