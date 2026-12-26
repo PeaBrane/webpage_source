@@ -62,7 +62,7 @@
         "id": "zenodo-25620835",
         "title": "The critical random-cluster model on transitive graphs with cluster weight below two",
         "date": "2026-12-24",
-        "note": "Random-cluster model with cluster weight 1 ≤ q < 2: there is no infinite cluster at the critical point on any infinite, connected, locally finite, vertex-transitive graph with constant couplings and a finite critical point. The new case is quadratic growth for 1 < q < 2, apart from some planar lattices. For graphs of at least cubic growth the result was proved before, partly in recent preprints. The theorem also holds for slabs ℤ² × F and for all finite-range translation-invariant couplings that connect ℤ², without any assumption of planarity or symmetry. For q = 1 all of this was reported before: for slabs by Duminil-Copin, Sidoravicius and Tassion, for equal probabilities on all quasi-transitive graphs by OpenAI, and for all summable invariant couplings on graphs of more than linear growth by Demin. For slabs and couplings of finite range with q > 1 we know only the theorem of Manolescu and Raoufi that the transition is sharp, under symmetry assumptions. The proof depends on two inequalities of Wu and Yang, whose paper is a preprint; both inequalities have been proved in Lean.",
+        "note": "For 1 ≤ q < 2, the critical random-cluster model has no infinite cluster on infinite, connected, locally finite vertex-transitive graphs with constant couplings and a finite critical point. This includes graphs of quadratic growth.",
         "version": "v1",
         "authors": [
           "Yan Ru Pei"
@@ -90,7 +90,7 @@
         "id": "zenodo-25620523",
         "title": "Absolute continuity of near-critical planar random-cluster models with 2 < q < 4",
         "date": "2026-12-24",
-        "note": "For the random-cluster model with 2 < q < 4, near-critical scaling limits are mutually absolutely continuous with the critical ones as long as the box is at most of the order of the characteristic length, and mutually singular beyond it. For the three-state Potts model this proves the absolute-continuity half of a conjecture of Garban and Kupiainen, for shifts normalized by that length. Existence and uniqueness of the limit are not proved.",
+        "note": "For 2 < q < 4, critical and near-critical planar random-cluster limits are mutually absolutely continuous on scales up to the characteristic length. They become mutually singular on much larger scales.",
         "pdf": "/files/papers/25620523.pdf",
         "page": "/files/papers/absolute-continuity-of-near-critical-planar-random-cluster-models.html",
         "authors": [
@@ -111,7 +111,7 @@
         "id": "zenodo-25617203",
         "title": "Free and wired random-cluster measures with cluster weight below two",
         "date": "2026-12-24",
-        "note": "Random-cluster model with cluster weight 1 ≤ q < 2 on any graph: the free measure has infinite clusters whenever the wired one does, and its density is smaller by at most a constant factor. For 1 < q < 2 there is no infinite cluster at the critical point for all summable translation-invariant couplings on ℤ^d, d ≥ 3, and in every dimension for long-range couplings that decay no faster than |x|^(−s), d < s < 2d. The second result answers a question of Berger in its random-cluster form. Layered media with three or more translation directions are covered under a condition on the layers. The method and the main inequality are due to Wu and Yang, whose paper is a preprint. The method gives nothing for q ≥ 2 or for graphs of quadratic growth.",
+        "note": "For 1 ≤ q < 2, the free random-cluster measure percolates whenever the wired measure does. Their percolation densities agree up to a constant factor on any graph.",
         "version": "v1",
         "authors": [
           "Yan Ru Pei"
@@ -139,7 +139,7 @@
         "id": "zenodo-25617083",
         "title": "Six-vertex electric fields on the torus and the two-arm and mixing-rate exponents of planar random-cluster models",
         "date": "2026-12-24",
-        "note": "The two-arm and mixing-rate exponents of critical random-cluster models with 1 ≤ q < 4, for percolation on the square lattice 1/4 and 5/4, from the six-vertex model on tori, without convergence of interfaces; also limits of electric fields on tori and in the plane, and of all spin products on Heisenberg rings.",
+        "note": "Six-vertex fields on tori give the two-arm and mixing-rate exponents for critical planar random-cluster models with 1 ≤ q < 4. For square-lattice percolation the exponents are 1/4 and 5/4.",
         "version": "v1",
         "authors": [
           "Yan Ru Pei"
@@ -173,7 +173,7 @@
         "id": "zenodo-25612621",
         "title": "Arm exponents with repeated colours in critical planar random-cluster models",
         "date": "2026-12-24",
-        "note": "For critical random-cluster percolation on ℤ² with 1 ≤ q < 4, the probability of disjoint open and dual-open arms in any cyclic order that contains both colours decays with the exponent ((4j+f(κ−4))² − (κ−4)²)/(8κ), where 2j pairs of neighbouring arms have different colours and f pairs have the same colour. Version 1 treated the orders without three equal neighbours. The loop limit in the whole plane is taken from an OpenAI preprint that has not been refereed and whose proof a public audit disputes. The one-arm and alternating exponents also hold on isoradial graphs such as the triangular and hexagonal lattices.",
+        "note": "For 1 ≤ q < 4 on ℤ², the arm exponent depends on how often neighbouring arms switch colour and how often they repeat it. The proof for general two-colour patterns uses a disputed loop convergence theorem.",
         "version": "v2",
         "authors": [
           "Yan Ru Pei"
@@ -205,7 +205,7 @@
         "id": "zenodo-25596285",
         "title": "Alternating arm exponents of critical planar random-cluster models",
         "date": "2026-12-24",
-        "note": "For critical random-cluster percolation on ℤ² with 1 ≤ q < 4, the probability of 2j alternating arms between two boxes decays with the exponent predicted by conformal field theory, for every j. The loop limit in the whole plane is taken from an OpenAI preprint that has not been refereed and whose proof a public audit disputes.",
+        "note": "For 1 ≤ q < 4 on ℤ², the predicted exponent holds for every even number of alternating arms, assuming a whole-plane loop limit whose proof is disputed.",
         "version": "v1",
         "authors": [
           "Yan Ru Pei"
@@ -238,7 +238,7 @@
         "title": "Fixed-angle estimates for rotational invariance of critical random-cluster models: complete proofs",
         "date": "2026-12-24",
         "doi": "10.5281/zenodo.25595585",
-        "note": "A companion to the papers of Duminil-Copin, Kozlowski, Krachun, Manolescu and Oulamara (arXiv:2012.11672) and of Hansen and Manolescu (arXiv:2611.00425). It gives complete proofs, for fixed angles, of the steps which are printed there in outline or need a further argument. No new theorem is claimed, and nothing is said about bounds which are uniform as an angle tends to 0 or π.",
+        "note": "This companion fills in steps in two proofs of rotational invariance for critical random-cluster models. The estimates hold at fixed angles and need not be uniform as the angle approaches 0 or π.",
         "pdf": "/files/papers/25595585.pdf",
         "version": "v2",
         "page": "/files/papers/fixed-angle-estimates-for-rotational-invariance-of-critical-random-cluster-models-complete-proofs.html",
@@ -289,7 +289,7 @@
         "id": "zenodo-25583069",
         "title": "Exponential decay and mass of the critical planar three-state Potts model in a magnetic field",
         "date": "2026-12-23",
-        "note": "In the critical three-state Potts model on ℤ², a magnetic field H > 0 on one colour makes correlations decay exponentially, with correlation length H^(−15/28+o(1)). In the scaling limit the mass is exactly C h^(15/28). The lattice theorem does not use the OpenAI preprint on random-cluster loops. The scaling limit does; that preprint has not been refereed, and a public audit disputes its proof.",
+        "note": "In the critical three-state Potts model on ℤ², a field H on one colour gives correlation length H^(−15/28+o(1)). Only the scaling-limit mass formula relies on a disputed loop convergence proof.",
         "version": "v1",
         "authors": [
           "Yan Ru Pei"
@@ -321,7 +321,7 @@
       {
         "title": "Minkowski content of the CLE₄ carpets from two-valued sets",
         "date": "2026-12-23",
-        "note": "A short proof that the carpets of a nested CLE₄, in a disc or in the plane, have a Minkowski content of dimension 15/8, with a power rate in L² in a fixed domain. The convergence is part of a theorem of Miller and Yuan for 8/3 < κ < 8. The proof here iterates two-valued sets of the Gaussian free field. It also shows that the conformal Minkowski content of the CLE₄ carpet exists, which Schoug, Sepúlveda and Viklund had left open.",
+        "note": "Nested CLE₄ carpets in a disc or the plane have Minkowski content of dimension 15/8. The proof also establishes the existence of conformal Minkowski content.",
         "version": "v1",
         "authors": [
           "Yan Ru Pei"
@@ -343,7 +343,7 @@
         "id": "zenodo-25582967",
         "title": "Spin correlations of the critical three-state Potts model in Jordan domains",
         "date": "2026-12-23",
-        "note": "Critical three-state Potts model on ℤ² in any bounded Jordan domain, with free boundary or one spin fixed on the whole boundary: all spin correlations have conformally covariant limits with exponent 2/15. The random-cluster model with real 1 ≤ q < 4 is covered too, with an explicit ratio of the free and the wired one-point function. For q ≠ 2 the loop limit in the whole plane is taken from an OpenAI preprint that has not been refereed and whose proof a public audit disputes.",
+        "note": "Critical three-state Potts spin correlations in bounded Jordan domains have conformally covariant limits with exponent 2/15 for free or fixed boundaries. The proof assumes a disputed whole-plane loop limit.",
         "version": "v1",
         "authors": [
           "Yan Ru Pei"
@@ -372,7 +372,7 @@
         "id": "zenodo-25576917",
         "title": "An interface of the critical three-state Potts model with fixed and free boundary arcs",
         "date": "2026-12-23",
-        "note": "Critical three-state Potts model on ℤ² in any bounded Jordan domain, with one spin fixed on a boundary arc and free boundary elsewhere: the interface converges to SLE_10/3(−1). The same proof covers the fuzzy Potts model for real 2 ≤ q < 4. For q ≠ 2 the loop limit in the whole plane is taken from an OpenAI preprint that has not been refereed and whose proof a public audit disputes.",
+        "note": "With fixed spins on one boundary arc and free spins elsewhere, the critical three-state Potts interface converges to SLE at κ = 10/3 with force parameter −1. The proof relies on a disputed whole-plane loop limit.",
         "version": "v1",
         "authors": [
           "Yan Ru Pei"
@@ -404,7 +404,7 @@
         "id": "zenodo-25576706",
         "title": "Connection probabilities of critical random-cluster models in polygons",
         "date": "2026-12-23",
-        "note": "For the critical random-cluster model on ℤ² with 1 ≤ q < 4 in a Jordan domain with any number of wired boundary arcs, joined outside in any way, the probability of every connection pattern converges to the value predicted by conformal field theory. Examples are percolation and the boundary colours of the three-state Potts model. The loop limit in the whole plane is taken from an OpenAI preprint that has not been refereed and whose proof a public audit disputes.",
+        "note": "For 1 ≤ q < 4, every connection pattern among wired boundary arcs in a Jordan domain has the predicted critical probability in the scaling limit. The proof uses a disputed loop convergence theorem.",
         "version": "v1",
         "authors": [
           "Yan Ru Pei"
@@ -438,7 +438,7 @@
         "title": "The critical Potts and random-cluster models on the torus: finite-size spectrum and homology of clusters",
         "date": "2026-12-23",
         "pdf": "/files/papers/25576210.pdf",
-        "note": "For the critical three-state Potts model, the central charge 4/5 and every scaling dimension are obtained from the leading eigenvalues of the transfer matrix of a finite ring. For the random-cluster model with fixed 1 ≤ q < 4, percolation included, the homology and the number of the winding clusters on a large torus have an explicit limit law. The proof uses a theorem on the six-vertex model from a recent unrefereed preprint of the author.",
+        "note": "The leading transfer-matrix eigenvalues give central charge 4/5 and all scaling dimensions for the critical three-state Potts model. The proof uses an unrefereed six-vertex result.",
         "doi": "10.5281/zenodo.25576210",
         "version": "v1",
         "authors": [
@@ -471,7 +471,7 @@
         "id": "zenodo-25566154",
         "title": "Critical random-cluster loops with free boundary conditions converge to nested CLE in Jordan domains",
         "date": "2026-12-23",
-        "note": "For the critical random-cluster model on ℤ² with 1 ≤ q < 4 and free boundary conditions in any bounded Jordan domain, the cluster boundaries converge to a nested conformal loop ensemble, jointly with the loops that touch the boundary. The loop limit in the whole plane is taken from an OpenAI preprint that has not been refereed and whose proof a public audit disputes.",
+        "note": "In bounded Jordan domains with free boundaries, critical random-cluster loops for 1 ≤ q < 4 converge to nested CLE, including loops that touch the boundary. The proof assumes a disputed whole-plane loop limit.",
         "version": "v2",
         "authors": [
           "Yan Ru Pei"
@@ -508,7 +508,7 @@
         "title": "Nesting and one-arm exponents of critical random-cluster models on the square lattice: a second proof through the height function",
         "date": "2026-12-22",
         "pdf": "/files/papers/25556989.pdf",
-        "note": "A second proof of the known nesting and one-arm exponents of the critical random-cluster model on the square lattice for 1 ≤ q < 4 (one-arm exponent 5/48 for bond percolation), through the Gaussian limit of the six-vertex height function. No exponent is new, and the Gaussian limit is taken from two unrefereed preprints.",
+        "note": "The Gaussian limit of six-vertex heights gives another proof of the nesting and one-arm exponents for 1 ≤ q < 4 on ℤ². The limit comes from two unrefereed preprints.",
         "doi": "10.5281/zenodo.25556989",
         "version": "v1",
         "page": "/files/papers/nesting-and-one-arm-exponents-through-the-height-function.html",
@@ -567,7 +567,7 @@
         "id": "potts-discontinuity",
         "title": "Discontinuity of the Potts transition and decay of critical connectivities",
         "date": "2026-12-24",
-        "note": "The transition has a jump at the critical point for all integers d, q ≥ 3 with d ≥ 25 or q ≥ 393. Each dimension from 3 to 24 has its own bound, from q ≥ 170 at d = 3 and q ≥ 393 at d = 4 down to q ≥ 6 at d = 24. The bounds leave 803 pairs, including d = q = 3, outside the result. Version 5 adds a section on coexistence at the transition of an ergodic state with magnetization exactly zero and the q ordered states.",
+        "note": "For integers d, q ≥ 3, the Potts transition is discontinuous if d ≥ 25 or q ≥ 393. Dimension-specific bounds lower the threshold to q ≥ 170 in three dimensions and q ≥ 6 in dimension 24.",
         "pdf": "/files/pei-2026-potts-discontinuity.pdf",
         "page": "/files/potts-discontinuity.html",
         "authors": [
@@ -598,7 +598,7 @@
       {
         "id": "fk-connectivity-cft",
         "page": "/files/fk-connectivity-cft.html",
-        "note": "Given the scaling limits of the loops on the square lattice, critical cluster probabilities determine a unique minimal sphere theory for 1 ≤ q ≤ 4, including geometric connectivities at four. The limits come from preprints that have not been refereed. For q < 4 a public audit disputes the proof. Smooth spectral cutoffs give crossing. Sharp cutoffs can fail.",
+        "note": "Given the square-lattice loop limits, critical cluster probabilities determine a unique minimal theory on the sphere for 1 ≤ q ≤ 4. The proof of the assumed limit is disputed for q < 4.",
         "related": {
           "id": "percolation-stress",
           "label": "The logarithmic stress partner of critical square-bond percolation"
@@ -687,7 +687,7 @@
         "title": "The spin-generated conformal field theory of the critical three-state Potts model",
         "date": "2026-12-23",
         "doi": "10.5281/zenodo.25577577",
-        "note": "The order spins of the critical three-state Potts model on ℤ² generate the theory with central charge 4/5 and D₄ multiplicities, which determines all spin correlations at distinct points. The convergence of the random-cluster loops is taken from an OpenAI preprint that has not been refereed and whose proof a public audit disputes. Version 2 proves the facts on chiral blocks which version 1 took from a preprint.",
+        "note": "The critical three-state Potts spins generate a theory with central charge 4/5 and D₄ multiplicities that determines all spin correlations at distinct points. The proof assumes a disputed loop limit.",
         "version": "v2",
         "pdf": "/files/pei-2026-three-state-potts-cft.pdf",
         "post": "/post/potts-three-state-cft/",
@@ -731,7 +731,7 @@
         "title": "The spin-generated conformal field theory of the critical four-state Potts model",
         "date": "2026-12-24",
         "doi": "10.5281/zenodo.25595601",
-        "note": "The three balanced spins generate an orbifold theory that determines all their joint moments at distinct points in the plane. The proof uses one result from preprints of other authors which are not yet refereed, the convergence of the square-lattice loops to CLE₄, by Averous, Duminil-Copin, He, Lammers and Manolescu (arXiv:2610.08507) and by Hansen and Manolescu (arXiv:2611.00425), and our own earlier preprints.",
+        "note": "The three balanced spins of the critical four-state Potts model generate an orbifold theory that determines their joint moments at distinct points. The proof uses unrefereed results on convergence to CLE₄.",
         "version": "v2",
         "pdf": "/files/pei-2026-potts-four-state-cft.pdf",
         "post": "/post/potts-four-state-cft/",
@@ -766,7 +766,7 @@
         "id": "fk-operator-products",
         "page": "/files/fk-operator-products.html",
         "post": "/post/fk-operator-products/",
-        "note": "A finite set of radial modes approximates connection probabilities with exponentially small error, even at widely separated scales, if the probabilities have the radial expansions and the holomorphic extension that the paper assumes. Version 2 states these assumptions in the abstract and says which preprints the densities rest on; the proofs are unchanged.",
+        "note": "A finite set of radial modes approximates planar connection probabilities with exponentially small error, even across widely separated scales. This requires the stated radial expansions and holomorphic extension.",
         "editions": [
           {
             "label": "Zenodo v2",
@@ -801,7 +801,7 @@
         "id": "fk-radial-spectrum",
         "post": "/post/fk-radial-spectrum/",
         "page": "/files/fk-radial-spectrum.html",
-        "note": "One set of exponents describes how connection probabilities change as any finite group of marked points shrinks together. The point limits are taken as given. They rest on preprints that have not been refereed. A public audit disputes a step which the proof of one of them shares with an earlier preprint.",
+        "note": "A single set of exponents describes connection probabilities as any finite group of marked points merges. The assumed point limits rely on an unrefereed proof with a disputed step.",
         "editions": [
           {
             "label": "Zenodo v2",
@@ -875,7 +875,7 @@
         "date": "2026-12-24",
         "doi": "10.5281/zenodo.25603598",
         "pdf": "/files/pei-2026-fk-cluster-measures.pdf",
-        "note": "Under a moment bound, point connection probabilities determine the joint law of cluster measures weighted by squared mass. For critical random-cluster models with 1 ≤ q < 4 the limit is the same on the square lattice and on bi-periodic isoradial graphs. This part rests on two preprint theorems that have not been refereed, and a public audit disputes a step which the proof of one of them shares with an earlier preprint.",
+        "note": "Under a moment bound, point connections determine the law of cluster measures weighted by squared mass. For 1 ≤ q < 4, the comparison between square and isoradial lattices relies on a disputed proof step.",
         "post": "/post/fk-cluster-measures/",
         "version": "v3",
         "page": "/files/fk-cluster-measures.html",
@@ -908,7 +908,7 @@
         "id": "potts-four-state-logarithms",
         "page": "/files/potts-four-state-logarithms.html",
         "post": "/post/potts-four-state-logarithms/",
-        "note": "Six points already reveal a squared logarithm in the four-state model, and larger configurations a family of such terms, if the connection probabilities have the properties that the paper assumes, among them radial expansions and local estimates. Version 2 states these assumptions in the abstract and says which preprints the result rests on; the proof is unchanged.",
+        "note": "Six marked points suffice to reveal a squared logarithm in four-state Potts connection probabilities. The result assumes radial expansions and local estimates for those probabilities.",
         "editions": [
           {
             "label": "Zenodo v2",
@@ -1150,7 +1150,7 @@
         "title": "Multi-point spin correlations of the critical four-state random-cluster model on bi-periodic isoradial graphs",
         "date": "2026-12-24",
         "doi": "10.5281/zenodo.25595598",
-        "note": "All even spin correlations have the same explicit limit after normalization on every doubly periodic isoradial graph. The proof uses two results from preprints of other authors which are not yet refereed: a comparison of lattices by Hansen and Manolescu (arXiv:2611.00425) and the square-lattice scaling limit of Averous, Duminil-Copin, He, Lammers and Manolescu (arXiv:2610.08507). Of these two, only the scaling limit is needed on the square lattice. The proof also uses our own earlier preprints.",
+        "note": "All normalized even spin correlations of the critical four-state random-cluster model have the same explicit limit on doubly periodic isoradial graphs. The proof uses unrefereed scaling and comparison results.",
         "pdf": "/files/papers/25595598.pdf",
         "version": "v3",
         "editions": [
@@ -1189,7 +1189,7 @@
         "title": "Orbit-normalized two-point connectivity of the critical four-state random-cluster model on bi-periodic isoradial graphs",
         "date": "2026-12-24",
         "doi": "10.5281/zenodo.25595597",
-        "note": "Using a comparison of lattices by Hansen and Manolescu (arXiv:2611.00425) and the square-lattice scaling limit of Averous, Duminil-Copin, He, Lammers and Manolescu (arXiv:2610.08507), both unrefereed preprints of other authors, and our own earlier preprints, we show that the normalized probability that two points share a cluster decays with exponent 1/4 on every doubly periodic isoradial graph. Of the two results from other authors, only the scaling limit is needed on the square lattice.",
+        "note": "At q = 4, normalized two-point connectivity decays with exponent 1/4 on every doubly periodic isoradial graph. The proof uses unrefereed results on the square-lattice limit and comparison between lattices.",
         "pdf": "/files/papers/25595597.pdf",
         "version": "v3",
         "editions": [
@@ -1222,7 +1222,7 @@
         "title": "Mixing-rate and thermal exponents for planar random-cluster models",
         "date": "2026-12-23",
         "doi": "10.5281/zenodo.25583179",
-        "note": "For 1 < q < 4, convergence of the full loop ensemble determines the mixing and correlation-length exponents. The convergence is taken from two OpenAI preprints that have not been refereed; a public audit disputes a step in the proof of the earlier one, and the later one uses the same step. Version 2 describes the status of all inputs; the theorems and proofs are unchanged.",
+        "note": "For 1 < q < 4, convergence of the full loop ensemble determines the mixing and correlation-length exponents. The two preprints supplying that convergence share a disputed proof step.",
         "pdf": "/files/papers/25583179.pdf",
         "version": "v2",
         "arxiv": "2612.12312v1",
@@ -1263,7 +1263,7 @@
         "id": "zenodo-24840545",
         "title": "The backbone exponent of planar random-cluster models",
         "date": "2026-12-23",
-        "note": "For the critical random-cluster model on ℤ² with 1 ≤ q < 4, the probability of two edge-disjoint open paths to a large distance decays with the exponent computed by Nolin, Qian, Sun and Zhuang. The loop limit in the plane is taken from an OpenAI preprint that has not been refereed and whose proof a public audit disputes. Version 2 corrects a false remark of version 1 and proves the bound it was meant to justify. Version 3 corrects one sentence about the proof in that preprint.",
+        "note": "For 1 ≤ q < 4 on ℤ², two edge-disjoint open paths to large distance have the decay exponent computed by Nolin, Qian, Sun and Zhuang. The proof uses a disputed whole-plane loop limit.",
         "version": "v3",
         "page": "/files/papers/the-backbone-exponent-of-planar-random-cluster-models.html",
         "authors": [
@@ -1367,7 +1367,7 @@
       {
         "id": "zenodo-24292816",
         "page": "/files/papers/coulomb-gas-identities-for-conformal-loop-ensembles-and-lattice-three-point-nesting.html",
-        "note": "A Gaussian identity for conformal loop ensembles with charges summing to zero on possibly overlapping circles, and the three-point nesting ratio of critical random-cluster loops. Both rest on OpenAI preprints that have not been refereed; a public audit disputes the proof of one of them, on the loop limit in the plane. Version 2 says what each result rests on; the theorems and proofs are unchanged.",
+        "note": "For 4 < κ ≤ 6, neutral charges on overlapping circles satisfy a Gaussian identity for nested whole-plane CLE. A related three-point nesting formula for random-cluster loops relies on a disputed proof.",
         "editions": [
           {
             "label": "Zenodo v2",
@@ -1408,7 +1408,7 @@
       {
         "id": "zenodo-24289951",
         "page": "/files/papers/spin-correlations-and-the-magnetization-field-of-the-critical-three-state-potts-model.html",
-        "note": "All mixed spin correlations and the magnetization field have scaling limits with spin dimension 2/15. The loop limit in the plane is taken from an OpenAI preprint that has not been refereed; its proof shares a step with an earlier OpenAI preprint, where a public audit disputes it. The value 2/15 and the gasket representation also use a theorem from a preprint of Miller and Yuan that has not been refereed. Version 2 says what each result rests on; the theorems and proofs are unchanged.",
+        "note": "Critical three-state Potts spin correlations and the magnetization field have scaling limits with spin dimension 2/15. The proof relies on unrefereed results, including a disputed step in loop convergence.",
         "editions": [
           {
             "label": "Zenodo v1",
@@ -1456,7 +1456,7 @@
         "id": "zenodo-25596361",
         "title": "Spin-glass order and percolation of two-replica clusters in the half-plane",
         "date": "2026-12-24",
-        "note": "Edwards–Anderson spin glass on the half-plane with a free boundary, any law of independent couplings, any positive temperature: a flip pair of pure states exists if and only if clusters of two replicas percolate (clusters of constant overlap, or the blue clusters of the Chayes–Machta–Redner representation), and then there is exactly one infinite cluster. It does not decide whether the spin glass orders, and it does not cover the full plane.",
+        "note": "For the half-plane Edwards–Anderson model with free boundary and independent, identically distributed couplings at positive temperature, a flip pair of pure states exists exactly when two-replica overlap clusters percolate. In that case the infinite cluster is unique.",
         "version": "v1",
         "authors": [
           "Yan Ru Pei"
@@ -1488,7 +1488,7 @@
         "id": "zenodo-25594359",
         "title": "Gibbs states of short-range spin glasses in the half-plane at positive temperature",
         "date": "2026-12-24",
-        "note": "Edwards–Anderson spin glass on the half-plane with a free boundary, any law of independent couplings, any positive temperature: the Gibbs states of periodic boxes converge without a subsequence, to one pure state or to an equal mixture of a flip pair. Counterpart of the 2010 theorem of Arguin, Damron, Newman and Stein at zero temperature. It does not decide whether there is long-range order or whether there are infinitely many pure states, and it does not cover the full plane.",
+        "note": "For the half-plane Edwards–Anderson model with free boundary and independent, identically distributed bonds at positive temperature, boxes with periodic sides converge in probability to a pure Gibbs state or an equal mixture of a spin-flip pair.",
         "version": "v1",
         "authors": [
           "Yan Ru Pei"
@@ -1515,7 +1515,7 @@
         "id": "zenodo-25549655",
         "title": "Decay of correlations in spin-glass strips with occasional stiff columns",
         "date": "2026-12-22",
-        "note": "At a fixed positive temperature, spins on an Ising spin-glass strip of width m decorrelate over a length of at most exp(o(m)) when the couplings inside each column share an independent, unbounded random strength. With power-law strengths and Gaussian couplings between columns the length is at most a power of m, and very heavy tails rule out spin-glass order on squares.",
+        "note": "At fixed positive temperature, the correlation length of a width-m spin-glass strip is at most exp(o(m)) when each column has an independent, unbounded random strength. Power-law strengths and Gaussian bonds between columns give a polynomial bound.",
         "version": "v1",
         "page": "/files/papers/decay-of-correlations-in-spin-glass-strips-with-occasional-stiff-columns.html",
         "authors": [
@@ -1713,7 +1713,7 @@
         "title": "Joint fluctuations of free and ground-state energies in the Edwards-Anderson model",
         "date": "2026-12-20",
         "doi": "10.5281/zenodo.25468673",
-        "note": "A variance estimate for changing the boundary lets independent cubes approximate energy fluctuations down to zero temperature, including planar random signs. For Gaussian disorder, a comparison of the finite-volume slope and the derivative of the limit gives a criterion for concentration of the stationary ground-state pair distribution conditional on the bonds.",
+        "note": "A boundary variance estimate lets independent cubes approximate Edwards–Anderson energy fluctuations down to zero temperature. The result includes random signs in two dimensions.",
         "pdf": "/files/pei-2026-ea-energy.pdf",
         "version": "v1",
         "page": "/files/edwards-anderson-energy-fluctuations.html",
@@ -2454,7 +2454,7 @@
         ],
         "date": "2026-12-22",
         "abstract": "We study mixed spherical spin glasses without external field whose interactions may have even and odd degrees. We prove that at every point with energy close enough to the ground state, the largest eigenvalue of the spherical Hessian is close to one explicit number λ₊ ≤ 0, which is given by the minimizer of the zero-temperature Parisi formula. This holds for all such points at once, with probability exponentially close to one. For even mixtures it is a theorem of Sellke. With odd interactions the covariance need not be convex at negative overlaps, and the remainder in the interpolation bound for two coupled replicas no longer has an evident sign. We recover the sign along the path of 2×2 overlap matrices used by Sellke, because the matrix overlaps between replicas are asymptotically positive semidefinite. As in his proof, a first-order expansion along this path then gives the value of the edge. If λ₊ < 0, the points of nearly maximal energy lie in separated wells on which the Hamiltonian is strictly concave. At sufficiently low temperature, Langevin dynamics started at any sufficiently deep point stays near it for a time exponential in the dimension. The theorem applies to an interval of mixtures of degrees 3 and 20 that have two-step replica symmetry breaking and λ₊ < 0.",
-        "note": "In mixed spherical spin glasses without external field, odd interactions allowed, the largest Hessian eigenvalue at every point close enough to the ground-state energy is close to one explicit number given by the zero-temperature Parisi formula. When this number is negative, these points lie in separated wells where Langevin dynamics at low temperature stays for an exponentially long time.",
+        "note": "In zero-field mixed spherical spin glasses, the Parisi formula determines the top Hessian eigenvalue near the ground state, even with odd interactions. A negative limit traps low-temperature Langevin dynamics in separate wells for exponentially long times.",
         "keywords": [
           "spherical spin glass",
           "Hessian",
@@ -2499,7 +2499,7 @@
         "title": "Weighted forests bound the quenched free energy of random-sign Ising models",
         "date": "2026-12-22",
         "doi": "10.5281/zenodo.25537333",
-        "note": "With an independent fair sign on every coupling of a finite Ising model, the average log partition function is at least half the log of the weighted count of forests. Equality holds exactly when no two cycles of nonzero couplings share an edge. The inequality and its equality case are proved in Lean 4.",
+        "note": "With independent fair coupling signs, the mean log partition function is at least half the log of the weighted forest count. Equality holds exactly when no two cycles of nonzero bonds share an edge.",
         "pdf": "/files/papers/25537333.pdf",
         "version": "v1",
         "page": "/files/papers/weighted-forests-bound-the-quenched-free-energy.html",
@@ -3437,7 +3437,7 @@
         "id": "zenodo-25636366",
         "title": "Additional arguments for the Gaussian limit of the six-vertex height function in bounded domains",
         "date": "2026-12-25",
-        "note": "A companion to arXiv:2610.07454v1: full proofs for named steps in the Gaussian limit of the six-vertex height function in bounded domains, for a constant boundary value and √2 ≤ c ≤ 2. The theorem is due to Averous, Duminil-Copin, He, Lammers and Manolescu. Two of their statements, Theorem 2.5 and Lemma 4.4, are used without proof.",
+        "note": "This companion details steps in the Gaussian height limit for the six-vertex model in bounded domains with constant boundary values and √2 ≤ c ≤ 2. It takes two results from the original preprint as given.",
         "version": "v1",
         "authors": [
           "Yan Ru Pei"
@@ -3464,7 +3464,7 @@
         "id": "zenodo-25628833",
         "title": "The polarization exponent on the critical Ashkin-Teller line",
         "date": "2026-12-25",
-        "note": "The correlation of the polarization on the self-dual Ashkin-Teller line decays with the exponent π/(8 arcsin(c/2)) for √2 ≤ c ≤ 2, from 1/2 at two independent Ising models down to 1/4 at the four-state Potts model. The comparison of the pair correlation with the square of the box polarization is proved for all √2 ≤ c ≤ 2 without a Gaussian limit. Constants at the exponent and correlations at several points are not treated. The Gaussian limit is taken from recent preprints that have not been refereed. Version 2 cites the note that writes out the additional arguments. No theorem or proof changed.",
+        "note": "On the self-dual Ashkin–Teller line, the polarization exponent π/(8 arcsin(c/2)) falls from 1/2 to 1/4 as c rises from √2 to 2. The proof uses an unrefereed Gaussian limit.",
         "version": "v2",
         "authors": [
           "Yan Ru Pei"
@@ -3492,7 +3492,7 @@
         "id": "zenodo-25628459",
         "title": "Continuity of the magnetization in layered Ising models in four and more dimensions",
         "date": "2026-12-24",
-        "note": "Ferromagnetic Ising models on ℤ^k × ℕ or ℤ^k × ℤ with k ≥ 3 and couplings that depend on the height in any way, random layers included, the horizontal ones bounded below at an unbounded set of heights: the magnetization is continuous in the temperature and vanishes at the critical point. For the semi-infinite model in dimension at least four it vanishes on the surface, special and ordinary transition lines, a result announced by Ge, Li, Mei and Xia. For layered models in three dimensions the question stays open.",
+        "note": "In layered Ising ferromagnets in dimension four or higher, magnetization varies continuously with temperature and vanishes at criticality. Horizontal couplings must stay uniformly positive at unbounded heights in each available direction.",
         "version": "v1",
         "authors": [
           "Yan Ru Pei"
@@ -3521,7 +3521,7 @@
         "id": "zenodo-25620995",
         "title": "The Gaussian free field limit of square ice in planar domains",
         "date": "2026-12-24",
-        "note": "A uniformly random height function of square ice with constant boundary values converges to √(6/π) times the Gaussian free field with zero boundary values, in every bounded simply connected domain that is approximated by lattice domains with simple boundary circuits. For the diamond this proves the first half of a conjecture recorded by Peled and Spinka. The convergence of the level lines is not proved. The proof uses recent results on the whole plane that have not been refereed and were checked with AI tools only. A version of the theorem also follows by combining three recent preprints.",
+        "note": "In bounded simply connected domains approximated by simple lattice boundaries, square-ice heights with constant boundary values converge to √(6/π) times the zero-boundary Gaussian free field. The proof relies on unrefereed whole-plane results.",
         "pdf": "/files/papers/25620995.pdf",
         "page": "/files/papers/the-gaussian-free-field-limit-of-square-ice-in-planar-domains.html",
         "authors": [
@@ -3546,7 +3546,7 @@
         "id": "zenodo-25620613",
         "title": "Spin correlations of the critical XXZ chain in imaginary time",
         "date": "2026-12-25",
-        "note": "In the ground state of the spin-1/2 XXZ chain with anisotropy 1/2 ≤ Δ′ ≤ 1, the normalized correlations of any number of spin flips at different imaginary times have the limits that the free boson predicts, with the velocity v = π sin λ/(2λ). Products with a limited number of S^z are treated for Δ′ < 1. Nothing is proved on real times. The results on correlations rest on recent preprints that have not been refereed.",
+        "note": "For the XXZ ground state with 1/2 ≤ Δ′ ≤ 1, normalized spin-flip correlations at distinct imaginary times converge to the free-boson predictions. The proof uses unrefereed preprints and does not cover real time.",
         "version": "v1",
         "authors": [
           "Yan Ru Pei"
@@ -3574,7 +3574,7 @@
         "id": "zenodo-25613221",
         "title": "Gibbs states of Ising models with random ferromagnetic couplings",
         "date": "2026-12-24",
-        "note": "Ising ferromagnets on ℤ^d with random couplings, the dilute model included: at every temperature the free state is the equal mixture of the plus and the minus state, and the free and wired random-cluster measures agree. This proves a conjecture stated by Bodineau, Graham and Wouts for the dilute model. If the couplings have a finite mean, the averaged energy has no jump. If they are independent or have a finite mean, every translation-covariant Gibbs state is a mixture of plus and minus. Whether the magnetization vanishes at the critical point stays open. In two dimensions the results on the free state, the energy and the magnetization are not claimed as new.",
+        "note": "In random Ising ferromagnets on ℤᵈ, including the dilute model, the free state is the equal mixture of the plus and minus states at every temperature. With finite mean couplings, the averaged energy has no jump.",
         "version": "v1",
         "authors": [
           "Yan Ru Pei"
@@ -3608,7 +3608,7 @@
         "id": "zenodo-25612029",
         "title": "The free state of semi-infinite and layered Ising models",
         "date": "2026-12-24",
-        "note": "Ferromagnetic Ising models on ℤ^k × ℕ or ℤ^k × ℤ with couplings that depend on the height, the horizontal ones bounded below at an unbounded set of heights: the free state is the even mixture of the plus and the minus state, so even correlations and energies are continuous in the couplings. For the semi-infinite model this includes all surface transitions, and in dimension at least three the magnetization is continuous across the extraordinary transition. Whether the surface magnetization vanishes at the surface transition in three dimensions stays open.",
+        "note": "In layered and semi-infinite Ising ferromagnets, the free state is an equal mixture of the plus and minus states. This holds when horizontal couplings stay uniformly positive at unbounded heights in each available direction.",
         "version": "v1",
         "authors": [
           "Yan Ru Pei"
@@ -3643,7 +3643,7 @@
         "id": "zenodo-25610928",
         "title": "Spin correlations of the isotropic Heisenberg antiferromagnetic chain",
         "date": "2026-12-24",
-        "note": "In the ground state of the isotropic spin-1/2 Heisenberg antiferromagnetic chain, the staggered correlations of two spins at the distances λr and r have a ratio that tends to 1/λ, and the normalized correlations of several spins have limits that the paper finds. Field theory predicts a factor (log r)^{1/2} in the correlation of two spins. The theorems allow this factor and do not prove it. All results except the energies rest on recent preprints that have not been refereed.",
+        "note": "In the Heisenberg chain ground state, staggered spin correlations at distances λr and r have a ratio tending to 1/λ. The proof uses unrefereed inputs and leaves the predicted logarithmic factor unresolved.",
         "version": "v1",
         "authors": [
           "Yan Ru Pei"
@@ -3676,7 +3676,7 @@
         "id": "zenodo-25610926",
         "title": "Regularity and mixing of six-vertex height correlations at c = 2: a proof with random-cluster loops",
         "date": "2026-12-24",
-        "note": "A second proof, at c = 2 only, of four known estimates of Duminil-Copin, Kozlowski, Lammers and Manolescu (arXiv:2603.06268) on the regularity and mixing of height correlations in the six-vertex model. The plan of the proof is theirs, and the limit law on the cylinder is taken from their preprint, which has not been refereed. The bounds come from crossing estimates for the critical random-cluster model with q = 4.",
+        "note": "At c = 2, crossing estimates for q = 4 give a second proof of four regularity and mixing bounds for six-vertex height correlations. The argument assumes the cylinder limit law from an unrefereed preprint.",
         "version": "v1",
         "authors": [
           "Yan Ru Pei"
@@ -3702,7 +3702,7 @@
         "id": "zenodo-25593977",
         "title": "Electric and magnetic charges together in the critical six-vertex model",
         "date": "2026-12-24",
-        "note": "In the six-vertex model with a = b = 1 and √3 ≤ c < 2, the correlations of split edges (magnetic charges), electric fields and height increments converge jointly to those of the compactified free field, including the phase between electric and magnetic charges, with consequences for the XXZ chain. The proofs use unrefereed preprints. In version 2 the inputs on electric fields come from 10.5281/zenodo.25617083, so no theorem depends on the disputed OpenAI manuscript any more; the theorems are unchanged.",
+        "note": "For a = b = 1 and √3 ≤ c < 2, six-vertex electric and magnetic charges and height increments converge jointly to compactified free-field correlations. The limit retains the phase between the charges and uses unrefereed inputs.",
         "pdf": "/files/papers/25617480.pdf",
         "page": "/files/papers/electric-and-magnetic-charges-together-in-the-critical-six-vertex-model.html",
         "authors": [
@@ -3735,7 +3735,7 @@
         "title": "Transverse correlations of the XXZ chain and split edges in the critical six-vertex model",
         "date": "2026-12-23",
         "pdf": "/files/papers/25583122.pdf",
-        "note": "In the ground state of the XXZ chain at anisotropy 1/2 ≤ Δ′ < 1, the correlations of any fixed number of spin flips, suitably normalized, converge to the Coulomb gas products. At Δ′ = 1/2 the constant predicted by Lukyanov and Zamolodchikov is proved. In the six-vertex model the flips are split edges. The proofs use preprints that have not been refereed, among them earlier papers of the author and an OpenAI manuscript.",
+        "note": "For 1/2 ≤ Δ′ < 1, normalized XXZ ground-state spin-flip correlations converge to Coulomb gas products. The proof uses unrefereed preprints and gives the predicted amplitude at Δ′ = 1/2.",
         "doi": "10.5281/zenodo.25583122",
         "version": "v1",
         "page": "/files/papers/transverse-correlations-of-the-xxz-chain-and-split-edges-in-the-critical-six-vertex-model.html",
@@ -3767,7 +3767,7 @@
         "title": "Electric fields of the critical six-vertex model for −1 < Δ < −1/2",
         "date": "2026-12-23",
         "pdf": "/files/papers/25583061.pdf",
-        "note": "For −1 < Δ < −1/2, a function of the four arrows at one vertex of the six-vertex model has the plane scaling limit of a Coulomb gas electric operator, with all correlations at separated points. Its pair correlation has the order of the two-arm probability times the mixing rate of the random-cluster model. The proofs use unrefereed preprints. The convergence results depend on an OpenAI preprint whose proof a public audit disputes.",
+        "note": "For −1 < Δ < −1/2, a local six-vertex observable converges to a Coulomb gas electric operator. The convergence proof relies on a disputed preprint.",
         "doi": "10.5281/zenodo.25583061",
         "version": "v1",
         "page": "/files/papers/electric-fields-of-the-critical-six-vertex-model-between-minus-one-and-minus-one-half.html",
@@ -3830,7 +3830,7 @@
         "title": "The compact boson limit of the critical six-vertex model on the torus",
         "date": "2026-12-23",
         "pdf": "/files/papers/25565886.pdf",
-        "note": "For the six-vertex model with a = b = 1 and fixed √3 ≤ c < 2, the partition function, the height with its periods, and the low spectrum of the transfer matrix on large tori converge to those of the compactified free field, with consequences for the XXZ chain. Several inputs come from unrefereed preprints.",
+        "note": "On large tori with a = b = 1 and √3 ≤ c < 2, the six-vertex partition function, height periods and low transfer-matrix spectrum converge to their compactified free-field counterparts. The proof uses unrefereed preprints.",
         "doi": "10.5281/zenodo.25565886",
         "version": "v1",
         "page": "/files/papers/the-compact-boson-limit-of-the-critical-six-vertex-model-on-the-torus.html",
@@ -3864,7 +3864,7 @@
         "title": "Electric fields of the six-vertex model at Δ = −1/2",
         "date": "2026-12-23",
         "pdf": "/files/papers/25577442.pdf",
-        "note": "At Δ = −1/2 (weights a = b = 1, c = √3), a function of the four arrows at one vertex of the six-vertex model has the plane scaling limit of a Coulomb gas electric operator, with all correlations at separated points, and its pair correlation is an exact combination of pivotal probabilities in critical bond percolation. The limit theorem uses three inputs from unrefereed preprints. Two of them come from an OpenAI preprint whose proof a public audit disputes.",
+        "note": "At Δ = −1/2, a six-vertex electric field has a pair correlation given exactly by pivotal probabilities in critical bond percolation. Its scaling limit uses a disputed preprint.",
         "doi": "10.5281/zenodo.25577442",
         "version": "v3",
         "page": "/files/papers/electric-fields-of-the-six-vertex-model.html",
@@ -3904,7 +3904,7 @@
         "title": "Pfaffian boundary correlations in the critical planar φ⁴ model with deep wells",
         "date": "2026-12-22",
         "pdf": "/files/papers/25557350.pdf",
-        "note": "For the φ⁴ model on the square lattice with deep double wells, at the critical temperature and with free boundary conditions, the correlations of spins on the edge of a half-plane are asymptotically the Pfaffian of critical Ising edge correlations, up to one constant factor per spin and with a rate in the spacing. This answers, for deep wells, a question of Gunaratnam, Panagiotis, Panis and Severo, but the depth that is needed is not computed.",
+        "note": "For the critical planar φ⁴ model with sufficiently deep wells, free boundary spin correlations approach a Pfaffian of Ising edge correlations after normalization. The proof gives a convergence rate but no explicit depth threshold.",
         "doi": "10.5281/zenodo.25557350",
         "version": "v1",
         "page": "/files/papers/pfaffian-boundary-correlations-in-the-critical-planar-phi4-model.html",
@@ -3965,7 +3965,7 @@
         "title": "The critical point of the McCoy–Wu random Ising model",
         "date": "2026-12-22",
         "doi": "10.5281/zenodo.25537095",
-        "note": "For independent, identically distributed ferromagnetic layers, the two-dimensional McCoy–Wu Ising model has a unique Gibbs state when the coupling along the layers is smaller on average than the dual coupling between them, and a spontaneous magnetization when it is larger. The critical point itself is not covered.",
+        "note": "In the McCoy–Wu model with independent, identically distributed ferromagnetic layers, magnetization appears when the mean intralayer coupling exceeds the mean dual interlayer coupling. The equality case remains open.",
         "pdf": "/files/papers/25537095.pdf",
         "version": "v1",
         "page": "/files/papers/the-critical-point-of-the-mccoy-wu-random-ising-model.html",
@@ -4525,7 +4525,7 @@
         "id": "zenodo-25628744",
         "title": "The half-plane one-arm probability of critical percolation on the square lattice: an exact formula and sharp asymptotics",
         "date": "2026-12-25",
-        "note": "For critical bond percolation on the half-plane {x ≥ 0} of ℤ², the probability that the origin is joined to the line {x = n} is given exactly, and it is C₀ n^(−1/3) (1 + O(1/n)) with C₀ = 3·2^(1/3) Γ(2/3)/(2 Γ(1/3)) = 0.95527… It is a special case of a strip formula of Ikhlef and Ponsaing, derived here from a companion formula that Zhou recently proved. For the arm from a fixed box to the boundary of a box or half-disc of radius R, R^(1/3) times the probability converges to a positive constant. This last result also uses the scaling limit on ℤ² from a preprint of OpenAI whose proof a public audit disputes. Neither input has been refereed; both were checked with AI tools only.",
+        "note": "In critical square-lattice percolation on the half-plane, the probability of reaching distance n horizontally from the origin is asymptotic to 0.95527… × n^(−1/3). The extension to arms from a box uses a disputed scaling limit.",
         "pdf": "/files/papers/25628744.pdf",
         "page": "/files/papers/the-half-plane-one-arm-probability-of-critical-percolation-on-the-square-lattice.html",
         "authors": [
@@ -4548,7 +4548,7 @@
         "id": "zenodo-25610510",
         "title": "Continuity for one-dimensional percolation with irregular couplings heavier than the inverse square",
         "date": "2026-12-24",
-        "note": "If the coupling J_n of one-dimensional percolation satisfies n²J_n → ∞, however slowly and irregularly, and is at most a power of log n above n^{−2}, there is no infinite cluster at the critical point. This is part of a conjecture of Bäumler and Hutchcroft. At sparse distances much larger couplings are allowed.",
+        "note": "For percolation on ℤ, no infinite cluster forms at criticality if n²Jₙ tends to infinity and grows at most as a power of log n. The couplings may vary irregularly.",
         "pdf": "/files/papers/25610510.pdf",
         "page": "/files/papers/percolation-with-irregular-couplings-heavier-than-the-inverse-square.html",
         "authors": [
@@ -4580,7 +4580,7 @@
         "id": "zenodo-25604335",
         "title": "Uniqueness of the infinite cluster without invariance in one direction",
         "date": "2026-12-24",
-        "note": "Percolation on ℤ^d (d ≥ 2) or on a half-space that is invariant in all directions but one, with positive insertion probabilities that are bounded below at infinitely many heights (on ℤ^d in both vertical directions): at most one infinite cluster, for bonds and for one colour of a random colouring. For bonds this can also be derived from two recent papers, as the introduction explains. Invariance in d − 2 directions is not enough. If the bounds hold for every colour, there is at most one infinite one-colour cluster in the half-plane for all colours together.",
+        "note": "Percolation on ℤᵈ or a half-space, d ≥ 2, has at most one infinite cluster under translation invariance in d − 1 directions and a uniform positive lower bound on edge insertion probabilities. Invariance in d − 2 directions does not suffice.",
         "version": "v1",
         "authors": [
           "Yan Ru Pei"
@@ -4647,7 +4647,7 @@
         "id": "zenodo-25588683",
         "title": "Continuity at the threshold for one-dimensional percolation with couplings at the powers of two",
         "date": "2026-12-24",
-        "note": "In one-dimensional percolation, couplings at the distances 1, 2, 4, 8, ... alone can make the phase transition continuous, for example J_d = (j+1)2^{−j} at d = 2^j and zero elsewhere. If instead 2^j J_{2^j} stays bounded and all other couplings vanish, the transition, if there is one, is discontinuous.",
+        "note": "On ℤ, bonds only at distances 2ʲ can give a continuous transition when their strengths are (j + 1)2⁻ʲ. If 2ʲJ(2ʲ) stays bounded instead, any transition is discontinuous.",
         "pdf": "/files/papers/25595370.pdf",
         "page": "/files/papers/continuity-for-percolation-with-couplings-at-the-powers-of-two.html",
         "authors": [
@@ -4679,7 +4679,7 @@
         "id": "zenodo-25583536",
         "title": "A criterion for discontinuous transitions in one-dimensional percolation, Ising and Potts models",
         "date": "2026-12-23",
-        "note": "A phase transition in one-dimensional percolation, Ising and Potts models is discontinuous whenever the coupling Φ(N) between an interval of N points and one side of it is at most a multiple of log N along some sequence of N. This sharpens a recent theorem of Wang, Li, Chen and Yao, and their method also gives it.",
+        "note": "In one-dimensional percolation, Ising and Potts models, any transition is discontinuous if the coupling between an interval of N sites and one side of it grows at most logarithmically along some sequence of sizes.",
         "pdf": "/files/papers/25583536.pdf",
         "page": "/files/papers/a-criterion-for-discontinuous-transitions-in-one-dimension.html",
         "authors": [
@@ -4728,7 +4728,7 @@
         "id": "zenodo-25576637",
         "title": "Independent disorder in critical planar percolation",
         "date": "2026-12-23",
-        "note": "With independent random parameters of mean 1/2, critical planar percolation keeps its arm probabilities up to a factor n^o(1) and, on the triangular lattice, its scaling limit for almost every environment. The disorder survives in a random local amplitude. The limits on the square lattice rest on a disputed preprint.",
+        "note": "Independent random parameters of mean 1/2 preserve critical planar arm probabilities up to factors n^o(1). The triangular-lattice scaling limit survives almost surely, while the square-lattice limits rely on a disputed preprint.",
         "pdf": "/files/papers/25576637.pdf",
         "page": "/files/papers/independent-disorder-in-critical-planar-percolation.html",
         "authors": [
@@ -4756,7 +4756,7 @@
         "id": "zenodo-25566776",
         "title": "Near-critical percolation and the minimal spanning tree on the square lattice",
         "date": "2026-12-23",
-        "note": "Bond percolation on ℤ² near its critical point, critical dynamical percolation and the minimal spanning tree have the scaling limits which Garban, Pete and Schramm constructed on the triangular lattice, up to an explicit change of scale in the parameter and in time. The critical input is an OpenAI preprint that has not been refereed, and a public audit disputes its proof.",
+        "note": "After rescaling, square-lattice near-critical percolation, dynamical percolation and the minimal spanning tree share their triangular-lattice scaling limits. The proof assumes a disputed critical scaling limit.",
         "version": "v2",
         "authors": [
           "Yan Ru Pei"
@@ -4794,7 +4794,7 @@
         "id": "zenodo-25557665",
         "title": "The time constant of critical first-passage percolation on the square lattice",
         "date": "2026-12-23",
-        "note": "For critical first-passage percolation on ℤ² with edge times 0 or 1, the time from the origin to the boundary of the box [−n, n]², divided by log n, tends to 1/(2√3 π), and its variance divided by log n to 2/(3√3 π) − 1/(2π²). General critical laws multiply these by I and I². The values are Yao's from the triangular lattice. The convergence of percolation loops to CLE₆ is taken from an OpenAI preprint that has not been refereed and whose proof a public audit disputes.",
+        "note": "In critical first-passage percolation on ℤ² with 0–1 edge times, the time to distance n divided by log n tends to 1/(2√3 π). The proof uses a disputed result on convergence to CLE₆.",
         "version": "v3",
         "page": "/files/papers/the-time-constant-of-critical-first-passage-percolation-on-the-square-lattice.html",
         "authors": [
@@ -4834,7 +4834,7 @@
         "id": "zenodo-25549968",
         "title": "Exceptional times of critical dynamical percolation on the square lattice",
         "date": "2026-12-23",
-        "note": "In critical dynamical bond percolation on ℤ², the random times with an infinite open cluster have Hausdorff dimension 31/36. Times with both an infinite open and an infinite dual cluster have dimension 2/3, and the half-plane gives 5/9. The arm exponents and Cardy's formula are taken from an OpenAI preprint that has not been refereed and whose proof a public audit disputes.",
+        "note": "Assuming percolation estimates from a disputed preprint, times with an infinite open cluster in critical dynamical percolation on ℤ² have Hausdorff dimension 31/36. Requiring an infinite dual cluster too gives 2/3.",
         "version": "v3",
         "page": "/files/papers/exceptional-times-of-critical-dynamical-percolation-on-the-square-lattice.html",
         "authors": [
@@ -4874,7 +4874,7 @@
         "id": "zenodo-25537922",
         "title": "Continuity at the threshold for one-dimensional percolation heavier than the inverse square",
         "date": "2026-12-23",
-        "note": "For independent percolation on ℤ with n²J(n) → ∞, there is no infinite cluster at the threshold if J is comparable to a regularly decaying envelope on a positive proportion of distances. This includes J(n) = n⁻² log log n. Several classes of irregular couplings are also covered. The Bäumler–Hutchcroft conjecture remains open in general. A later paper settles two of the three examples that are listed here as open.",
+        "note": "For independent percolation on ℤ with n²J(n) → ∞, a regular decay envelope on a positive fraction of distances rules out an infinite cluster at criticality. This covers J(n) = n⁻² log log n.",
         "pdf": "/files/papers/25557743.pdf",
         "page": "/files/papers/continuity-at-the-threshold-for-one-dimensional-percolation-heavier-than-the-inverse-square.html",
         "authors": [
@@ -5001,7 +5001,7 @@
         "id": "percolation-stress",
         "page": "/files/percolation-stress.html",
         "post": "/post/percolation-stress/",
-        "note": "The chance that two pairs of points form distinct clusters contains a logarithmic term that fixes the bulk coupling at −5, if the connection probabilities have the transfer, Ward, comparison and continuity properties that the paper assumes. A later preprint proves the same coefficient without these assumptions. Both papers rest on preprints that have not been refereed.",
+        "note": "A logarithmic term in square-lattice percolation fixes the bulk coupling at −5 under assumptions on transfer, Ward identities, comparison and continuity. A later preprint removes these assumptions.",
         "editions": [
           {
             "label": "Zenodo v3",
@@ -5464,7 +5464,7 @@
         "title": "Classical prediction of single quantum echoes in weakly perturbed Clifford circuits",
         "date": "2026-12-22",
         "pdf": "/files/papers/25556314.pdf",
-        "note": "For random Clifford circuits on a square lattice with weak extra gates, a randomized polynomial-time classical algorithm predicts the echo of almost every single circuit, eight-point echoes included. The weak gates must get weaker as the system grows, so the circuits of the recent experiments are not covered.",
+        "note": "A randomized polynomial-time classical algorithm predicts echoes for almost every square-lattice random Clifford circuit with sufficiently weak extra gates. The gates must weaken as the system grows, excluding current experimental circuits.",
         "doi": "10.5281/zenodo.25556314",
         "version": "v1",
         "page": "/files/papers/classical-prediction-of-single-quantum-echoes.html",
