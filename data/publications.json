@@ -5460,6 +5460,34 @@
     "name": "Quantum physics & information",
     "papers": [
       {
+        "id": "zenodo-25645360",
+        "title": "Quantitative bounds for fermionic tensor crossings",
+        "date": "2026-12-25",
+        "note": "Splitting the change of basis between both ends of a wire lowers the cost of cancellation.",
+        "pdf": "/files/papers/25645360.pdf",
+        "page": "/files/papers/quantitative-bounds-for-fermionic-tensor-crossings.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "We write the crossing of two identity wires of dimension d = 2ⁿ as a sum of two integral tensors, each of low matrix rank on its own cut. The cost of cancellation is the sum of their Frobenius norms divided by d. For rank at most d^(√2 + δ), Hsu showed that the cost can be polynomial in d with exponent of order δ^(−1/2). We reduce the upper bound on the exponent to (C* + o(1))/√δ, where C* = 2^(1/4) ln(1 + √2)/(2π). We first let n tend to infinity at fixed δ > 0, then let δ decrease to zero. We split the inverse of a matrix of Pascal minors between the two ends of one wire and sum squares of Pfaffians. A diagonal entry gives the same leading coefficient for this choice of basis and cutoffs. In the original one-species construction with equal cutoffs and the inverse on one end, the logarithm of the cost is of order n².",
+        "keywords": [
+          "tensor crossings",
+          "cancellation",
+          "partition rank",
+          "fermions",
+          "Pfaffians",
+          "multispecies fermions",
+          "matrix rank",
+          "Pascal minors"
+        ],
+        "version": "v1",
+        "doi": "10.5281/zenodo.25645360",
+        "related": {
+          "id": "crossing-cancellation",
+          "label": "The cost of cancellation in tensor crossings"
+        }
+      },
+      {
         "id": "zenodo-25556314",
         "title": "Classical prediction of single quantum echoes in weakly perturbed Clifford circuits",
         "date": "2026-12-22",
