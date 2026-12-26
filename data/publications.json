@@ -4,6 +4,32 @@
     "name": "Potts models & random clusters",
     "papers": [
       {
+        "id": "fisher-zeros-random-cluster-squares",
+        "title": "Fisher zeros near criticality in random-cluster squares",
+        "date": "2026-12-25",
+        "note": "For each fixed 2 < q ≤ 4, the critical mixing rate sets the distance to the nearest Fisher zero in a random-cluster square. The paper gives matching bounds on how many zeros lie in larger disks, uniformly over all boundary partitions.",
+        "pdf": "/files/papers/pei-2026-fisher-zeros-random-cluster-squares.pdf",
+        "page": "/files/papers/fisher-zeros-random-cluster-squares.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "We count the complex zeros of the random-cluster partition function on a square of side \\(n\\) for each fixed \\(2<q\\le4\\). We measure distance from criticality in log odds. Write \\(\\Delta(n)\\) for the increase in the critical probability that a central bond is open when the boundary of a square of radius \\(n\\) changes from free to wired. The nearest zero has distance comparable to \\(1/(n^2\\Delta(n))\\). From a sufficiently large multiple of this scale up to a fixed small radius, the disk of radius \\(R\\) contains a number of zeros comparable to \\((n/L(-R))^2\\), counting multiplicity. Here \\(L(-R)\\) is the plane characteristic length when the log odds are \\(R\\) below their critical value. The bounds are uniform over all partitions of the perimeter vertices. We control the boundary contribution to the mean number of open bonds by centring the count in each block of side \\(L\\). Growth estimates at opposite real arguments then give a lower bound on the number of zeros by cancellation in the Poisson kernel.",
+        "keywords": [
+          "Fisher zeros",
+          "random-cluster model",
+          "FK percolation",
+          "partition function zeros",
+          "mixing rate",
+          "near-critical percolation",
+          "characteristic length",
+          "finite-size scaling"
+        ],
+        "related": {
+          "id": "zenodo-25645096",
+          "label": "A lower bound on mixing in critical FK percolation at q = 4 from the six-vertex height"
+        }
+      },
+      {
         "id": "zenodo-25645115",
         "title": "Criticality and truncation for planar random-cluster models with light tails",
         "date": "2026-12-25",
