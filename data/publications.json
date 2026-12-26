@@ -6560,6 +6560,35 @@
     "name": "Algorithms, learning & complexity",
     "papers": [
       {
+        "id": "nsubexp-nc1-lean",
+        "title": "A Lean proof that NSUBEXP escapes nonuniform NC¹",
+        "date": "2026-12-26",
+        "doi": "10.5281/zenodo.25658789",
+        "note": "One binary language lies outside nonuniform NC¹ while meeting every nondeterministic root-exponential time bound. The Lean proof verifies the full separation, including the running time of the verifier.",
+        "version": "v1",
+        "pdf": "/files/papers/nsubexp-nc1-lean.pdf",
+        "page": "/files/papers/nsubexp-nc1-lean.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "Can one binary language resist every nonuniform NC¹ family while admitting nondeterministic algorithms within every root-exponential time bound? We present a Lean formalization of the affirmative answer in Kintali’s Theorem 1.2. The proof first shows that a circuit upper bound for NEXP would give a faster verifier for a binary time-hierarchy language. The verifier checks a sum of squared wire errors. A recursive subset convolution evaluates the sum, and a uniform compiler generates both its arithmetic circuit and the ordered requests to the witness tape. Restricting the compilation to a short part of each block lets one computation serve all assignments to the remaining bits. A delayed padding argument then gives a single language in the full intersection. The final theorem has no hypotheses.",
+        "keywords": [
+          "circuit lower bounds",
+          "nondeterministic time",
+          "NC¹",
+          "formal verification",
+          "Lean",
+          "subset convolution"
+        ],
+        "lean": [
+          {
+            "theorem": "NSUBEXP ⊄ nonuniform NC¹",
+            "declaration": "Front.nsubexp_not_subset_nc1",
+            "url": "https://github.com/PeaBrane/nsubexp-nc1-lean/blob/bf0c051b9846a73c44347ded245cbba829d8864d/Front/Separation.lean#L15-L24"
+          }
+        ]
+      },
+      {
         "id": "zenodo-24042562",
         "title": "What the objective identifies: coarse couplings, exponents and geometry in neural renormalization group and machine-learned holography",
         "date": "2026-12-16",
