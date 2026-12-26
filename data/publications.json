@@ -6560,6 +6560,53 @@
     "name": "Algorithms, learning & complexity",
     "papers": [
       {
+        "id": "asymmetric-products-triangle-listing",
+        "title": "Uniform thin matrix multiplication and output-sensitive triangle listing",
+        "date": "2026-12-26",
+        "doi": "10.5281/zenodo.25664089",
+        "note": "A deterministic algorithm computes three-wise products of width up to \\(n^{17/250}\\) in \\(n^3\\operatorname{polylog}(n)\\) time. It lists \\(t\\) triangles in an \\(M\\)-edge graph in \\((M^{4500/3017}+t)\\operatorname{polylog}(M)\\) time.",
+        "version": "v1",
+        "pdf": "/files/papers/asymmetric-products-triangle-listing.pdf",
+        "page": "/files/papers/asymmetric-products-triangle-listing.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "We compute all exact counts of a binary three-wise matrix product of outer length \\(n\\) and inner length at most \\(n^{17/250}\\) in deterministic \\(n^3\\operatorname{polylog}(n)\\) time. This gives a deterministic algorithm listing \\(t\\) triangles in an \\(M\\)-edge graph in \\((M^{4500/3017}+t)\\operatorname{polylog}(M)\\) time. We choose the window parameters in the reduction of Bringmann and Gorbachev so that three ordinary products fit the strict asymmetric region of Uznański. His word RAM bound suffices for all three. We also give a self-contained alternative proof up to polylogarithmic factors, using a periodic packing tree and accounting for the cost of generating the linear maps.",
+        "keywords": [
+          "rectangular matrix multiplication",
+          "triangle listing",
+          "three-wise matrix multiplication",
+          "polynomial packing",
+          "word RAM"
+        ]
+      },
+      {
+        "id": "minimum-depth-formula-correlation",
+        "title": "From minimum witness depth to average-case hardness for Boolean formulas",
+        "date": "2026-12-26",
+        "doi": "10.5281/zenodo.25664129",
+        "note": "A qualitative lower bound on the minimum depth of accepted truth tables suffices for average-case formula hardness in nondeterministic subexponential time. No rate of growth is needed.",
+        "version": "v1",
+        "pdf": "/files/papers/minimum-depth-formula-correlation.pdf",
+        "page": "/files/papers/minimum-depth-formula-correlation.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "Consider a polynomial-time verifier on a unary parameter \\(h\\) and an explicit truth table on \\(h+O(\\log h)\\) bits. Suppose that the minimum De Morgan depth among accepted tables, divided by \\(\\log h\\), is unbounded over the nonempty lengths. We give a self-contained adaptation of the transfer in AI Complexity Notes 4. It produces one advice-free, oracle-free language in nondeterministic time \\(2^{N^{o(1)}}\\) and one infinite set of lengths. For every fixed positive integer \\(a\\), eventually on this set every binary Boolean formula with at most \\(N^a\\) leaves has absolute uniform sign correlation at most \\(N^{-a}\\) with the language. A delayed enumeration supplies the clock without a lower rate of growth. A polynomial-size field suffices for the consistency tests.",
+        "keywords": [
+          "circuit complexity",
+          "Boolean formulas",
+          "average-case hardness",
+          "NC¹",
+          "nondeterministic time",
+          "truth tables"
+        ],
+        "related": {
+          "id": "nsubexp-nc1-lean",
+          "label": "A Lean proof that NSUBEXP escapes nonuniform NC¹"
+        }
+      },
+      {
         "id": "nsubexp-nc1-lean",
         "title": "A Lean proof that NSUBEXP escapes nonuniform NC¹",
         "date": "2026-12-26",
