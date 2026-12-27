@@ -26,7 +26,8 @@
           "id": "fisher-zeros-random-cluster-squares",
           "label": "Fisher zeros near criticality in random-cluster squares"
         },
-        "doi": "10.5281/zenodo.25672051"
+        "doi": "10.5281/zenodo.25672051",
+        "version": "v1"
       },
       {
         "id": "fisher-zeros-random-cluster-squares",
