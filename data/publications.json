@@ -4,6 +4,31 @@
     "name": "Potts models & random clusters",
     "papers": [
       {
+        "id": "partition-zeros-one-equilibrium-sample",
+        "title": "Partition function zeros and the information in one equilibrium sample",
+        "date": "2026-12-26",
+        "note": "How many field settings can one distinguish from a single equilibrium sample? Under subquadratic growth and a uniform variance lower bound, the answer at fixed error is comparable to the square root of the number of nearby partition function zeros.",
+        "pdf": "/files/papers/pei-2026-partition-zeros-one-equilibrium-sample.pdf",
+        "page": "/files/papers/partition-zeros-one-equilibrium-sample.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "How many values of a field can one distinguish from a single equilibrium configuration? For finite exponential families we compare this number, at fixed maximal error below one half, with the square root of the number of partition function zeros in the corresponding complex disk. We assume subquadratic growth of the symmetrized log partition function across scales and a lower bound on the variance throughout the real interval. The capacity is half the logarithm of the zero count up to a bounded error. We apply the comparison to the critical Curie–Weiss model and to planar random-cluster squares with \\(2<q\\le4\\). For squares coupled through their perimeters, the zero count along a common signed variation is comparable to the sum of the coordinate counts in the stated windows. With separately adjustable fields, the capacity is half the sum of their logarithms up to a bounded error per square.",
+        "keywords": [
+          "partition function zeros",
+          "Fisher zeros",
+          "thermodynamic length",
+          "mutual information",
+          "random-cluster model",
+          "Curie-Weiss model"
+        ],
+        "related": {
+          "id": "fisher-zeros-random-cluster-squares",
+          "label": "Fisher zeros near criticality in random-cluster squares"
+        },
+        "doi": "10.5281/zenodo.25672051"
+      },
+      {
         "id": "fisher-zeros-random-cluster-squares",
         "title": "Fisher zeros near criticality in random-cluster squares",
         "date": "2026-12-25",
