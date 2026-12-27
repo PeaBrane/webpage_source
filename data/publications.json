@@ -6712,6 +6712,69 @@
     "name": "Algorithms, learning & complexity",
     "papers": [
       {
+        "id": "sparse-mcsp-gate-bound",
+        "title": "A 5/2 Gate Lower Bound for Sparse MCSP over the De Morgan Basis",
+        "date": "2026-12-27",
+        "doi": "10.5281/zenodo.25695021",
+        "note": "For N = 2ⁿ and n² ≤ s with s log₂ s = o(N), exact MCSP requires (5/2 − o(1))N binary AND and OR gates with free negations. The bound extends to rare success with perfect rejection above the upper threshold.",
+        "version": "v1",
+        "pdf": "/files/papers/sparse-mcsp-gate-bound.pdf",
+        "page": "/files/papers/sparse-mcsp-gate-bound.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "Let \\(N=2^n\\) be the length of a Boolean truth table. For \\(n^2\\le s\\) and \\(s\\log_2 s=o(N)\\), deciding whether the table has a circuit of size at most \\(s\\) requires at least \\((5/2-o(1))N\\) binary AND and OR gates, allowing free negations and unrestricted reuse. The same lower bound holds for worst-case size with perfect rejection above a threshold \\(S\\ge s\\), where \\(S\\log_2 S=o(N)\\), and success at least \\(2^{-o(u)}\\) on every table of cost at most \\(s\\), where \\(u=\\min\\{s/n,\\sqrt{s\\log_2 s}\\}\\). The proof traces the other operands of gates reading single-use inputs. These paths force extra fanout, compensating for the small number of gates deleted when such an input is fixed. A sequence of restrictions preserves enough accepted tables for the count to apply repeatedly.",
+        "keywords": [
+          "Minimum Circuit Size Problem",
+          "De Morgan circuits",
+          "gate elimination",
+          "random restrictions",
+          "one-sided error"
+        ]
+      },
+      {
+        "id": "sharing-in-mcsp-circuits",
+        "title": "The Cost of Sharing in Circuits for the Minimum Circuit Size Problem",
+        "date": "2026-12-27",
+        "doi": "10.5281/zenodo.25695038",
+        "note": "At threshold n², deciding MCSP on N = 2ⁿ bits needs Ω(N√(log n)) binary AND and OR gates with free signs when at most n² gates have multiple uses.",
+        "version": "v1",
+        "pdf": "/files/papers/sharing-in-mcsp-circuits.pdf",
+        "page": "/files/papers/sharing-in-mcsp-circuits.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "Let \\(N=2^n\\), \\(s=n^a\\) for a fixed integer \\(a\\ge2\\), and \\(L=s\\log_2 s\\). Consider a binary De Morgan circuit with free negations deciding whether an \\(N\\)-bit truth table has circuit size at most \\(s\\). If \\(R\\) distinct internal gates have fanout at least two and \\(W\\) operand positions read raw inputs, then \\((R+1)\\max\\{1,W/N\\}^2=\\Omega(L)\\). In particular at \\(s=n^2\\) and \\(R\\le n^2\\) the size is \\(\\Omega(N\\sqrt{\\log n})\\). The proof combines a distribution on small truth tables with a conditional sensitivity estimate for formulas. For \\(d=\\max\\{1,W/N\\}\\) with \\(d^2\\le\\kappa L\\) and a small absolute \\(\\kappa>0\\), a sample of predictions of reused gate values conveys \\(\\Omega(L/d^3)\\) bits about sampled inputs under a specified distribution of positives, even given the hashing data and other observed bits. The estimate permits limited errors and erasures.",
+        "keywords": [
+          "Minimum Circuit Size Problem",
+          "circuit lower bounds",
+          "formula size",
+          "gate sharing",
+          "mutual information"
+        ]
+      },
+      {
+        "id": "mcsp-subfunction-counts",
+        "title": "Limits of Subfunction Counts for the Minimum Circuit Size Problem",
+        "date": "2026-12-27",
+        "doi": "10.5281/zenodo.25695039",
+        "note": "Many subfunctions of exact MCSP survive in a positive subfamily with linear-size circuits if NP ⊆ P/poly. A separate sparse example has linear circuit size unconditionally.",
+        "version": "v1",
+        "pdf": "/files/papers/mcsp-subfunction-counts.pdf",
+        "page": "/files/papers/mcsp-subfunction-counts.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "How much of the Minimum Circuit Size Problem can a lower bound see by counting the functions that remain after most input bits have been fixed? Let \\(N=2^n\\), \\(s=n^a\\) for fixed integral \\(a\\ge2\\), and \\(L=s\\log_2 s\\). We construct a subset of the positive tables that preserves \\(2^{\\Omega(L)}\\) distinct subfunctions on every set of \\(\\lceil Cs\\log_2\\log_2 s/n\\rceil\\) positions within each aligned block of \\(2^{\\lfloor\\varepsilon n\\rfloor}\\) positions, for suitable constants \\(C,\\varepsilon>0\\). All intermediate predicates preserve the same witnesses. The subset admits linear-size circuits if \\(\\mathrm{NP}\\subseteq\\mathrm{P}/\\mathrm{poly}\\). Unconditionally, a separate sparse predicate with linear-size circuits has at least \\(2^{(1-o(1))L}\\) subfunctions on every set of size between \\(\\lceil(\\log_2 s)^2\\rceil\\) and \\(\\lfloor N/(8L)\\rfloor\\).",
+        "keywords": [
+          "Minimum Circuit Size Problem",
+          "subfunction counting",
+          "circuit complexity",
+          "nonuniform complexity",
+          "branching programs"
+        ]
+      },
+      {
         "id": "nsubexp-average-lean",
         "title": "A Lean proof of average-case formula hardness in NSUBEXP",
         "date": "2026-12-26",
