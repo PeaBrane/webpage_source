@@ -4,6 +4,31 @@
     "name": "Potts models & random clusters",
     "papers": [
       {
+        "id": "percolation-disk-states",
+        "title": "Disk states and radial convergence for percolation on Riemann surfaces",
+        "date": "2026-12-29",
+        "note": "On a disk inside a closed surface, a smoothed series recovers cluster connectivities at every positive separation. The radial states also distinguish successive genera.",
+        "pdf": "/files/papers/pei-2026-percolation-disk-states.pdf",
+        "page": "/files/papers/percolation-disk-states.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "Consider the exact cluster partition of marked points in critical triangular site percolation on a closed Riemann surface. Move the points in one coordinate disk toward its center by a common dilation and rotation. We recover the normalized density at every positive separation from the coefficients of its expansion at infinite separation. The summation uses smooth cutoffs in the scaling exponent and converges with all fixed derivatives. We construct a Hilbert space for radial propagation in which the same sums converge in norm on each ordinary disk state. We also show that each successive genus detects a coefficient invisible to all exteriors of smaller genus. The examples give explicit exponents and use only ordinary marked points.",
+        "keywords": [
+          "critical percolation",
+          "Riemann surfaces",
+          "operator product expansion",
+          "radial evolution",
+          "cluster connectivities"
+        ],
+        "related": {
+          "id": "critical-percolation-riemann-surfaces",
+          "label": "Critical percolation on Riemann surfaces and the effect of a thin handle"
+        },
+        "version": "v1",
+        "doi": "10.5281/zenodo.25772370"
+      },
+      {
         "id": "critical-percolation-riemann-surfaces",
         "title": "Critical percolation on Riemann surfaces and the effect of a thin handle",
         "date": "2026-12-29",
