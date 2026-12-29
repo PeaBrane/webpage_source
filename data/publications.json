@@ -4,6 +4,32 @@
     "name": "Potts models & random clusters",
     "papers": [
       {
+        "id": "percolation-radial-sewing",
+        "title": "Radial expansions for critical percolation on graphs of Riemann surfaces",
+        "date": "2026-12-29",
+        "note": "Smooth sums of the scaling terms recover marked percolation probabilities across any finite set of sewn collars, including cycles. For a single cut the sums converge in trace norm at positive length.",
+        "pdf": "/files/papers/pei-2026-percolation-radial-sewing.pdf",
+        "page": "/files/papers/percolation-radial-sewing.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "Sew a finite family of closed Riemann surfaces along pairs of coordinate disks. We recover the exact cluster connection densities of critical triangular site percolation from their joint radial expansions at the pinched surface. The sewing graph can have cycles, including an edge joining two disks on the same surface. Every active exponent is real and nonnegative. Independent smooth cutoffs give convergence with all fixed derivatives, uniformly when every collar length is bounded below by a positive constant. In one Hilbert space realization the corresponding sums for propagation through a single collar converge in trace norm at positive length. The proof uses the evolution of the full partition of boundary arcs in an annulus and a bound that allows the conformal maps of its two rims to depend on the surviving arcs.",
+        "keywords": [
+          "percolation",
+          "sewing",
+          "Riemann surfaces",
+          "SLE",
+          "annuli",
+          "trace class"
+        ],
+        "related": {
+          "id": "percolation-disk-states",
+          "label": "Disk states and radial convergence for percolation on Riemann surfaces"
+        },
+        "version": "v1",
+        "doi": "10.5281/zenodo.25772599"
+      },
+      {
         "id": "percolation-disk-states",
         "title": "Disk states and radial convergence for percolation on Riemann surfaces",
         "date": "2026-12-29",
