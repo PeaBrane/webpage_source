@@ -1613,6 +1613,108 @@
     "name": "Edwards–Anderson model",
     "papers": [
       {
+        "id": "ground-pair-transport",
+        "title": "Reversing a ground-state bond by distant perturbations in the Gaussian Edwards-Anderson model",
+        "date": "2026-12-29",
+        "note": "A vanishing change confined to a distant annulus attains the optimal limiting probability of reversing a fixed ground-state bond. Multiple pairs would force many edges to share the same critical contour in expectation.",
+        "pdf": "/files/papers/pei-2026-ground-pair-transport.pdf",
+        "page": "/files/papers/ground-pair-transport.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "How often can a change in distant couplings reverse the ground-state spin product on a fixed edge? We consider the zero-field Gaussian Edwards-Anderson model on periodic boxes in dimension \\(d\\ge 2\\). We couple two disorders with the same independent standard Gaussian law. Their total Euclidean distance must stay below a vanishing budget, and they must agree both inside a growing cube about the edge and outside a larger cube. For explicit scales we prove that the optimal reversal probability tends to \\(2\\,\\mathbb E\\min(\\theta,1-\\theta)\\), where \\(\\theta\\) is the conditional probability of a positive product in the stationary ground-state pair distribution. We obtain the coupling from a variance bound for changes of boundary conditions. If this distribution supports multiple pairs, one distant perturbation can reverse both products of two disagreeing samples while preserving their respective exterior excitation data. In that case the expected number of edges sharing the entire critical contour of the fixed edge diverges even when we count only in a prescribed interval of small positive flexibilities. Whether the limiting reversal probability is positive in dimension three remains open.",
+        "keywords": [
+          "spin glasses",
+          "Edwards-Anderson model",
+          "ground states",
+          "critical droplets",
+          "optimal transport"
+        ],
+        "related": {
+          "id": "ea-queries",
+          "label": "Ground-state queries and critical droplets in the Gaussian Edwards-Anderson model"
+        },
+        "version": "v1",
+        "doi": "10.5281/zenodo.25768670"
+      },
+      {
+        "id": "ground-pattern-noise",
+        "title": "Recovering ground-state patterns in the Gaussian Edwards-Anderson model under vanishing noise",
+        "date": "2026-12-29",
+        "note": "Vanishing Gaussian noise recovers fixed ground-state patterns at inverse powers of log L. Growing windows admit a total variation comparison at equal noise times. The number of ground-state pairs remains undetermined.",
+        "pdf": "/files/papers/pei-2026-ground-pattern-noise.pdf",
+        "page": "/files/papers/ground-pattern-noise.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "In the zero-field Gaussian Edwards-Anderson model on periodic cubes of side \\(L\\) in dimension \\(d\\ge 2\\), we perturb the couplings by Ornstein-Uhlenbeck noise and observe the ground-state bond products. Suppose the noise time \\(u\\) tends to zero and \\(u(\\log L)^\\eta\\to\\infty\\) for some \\(0<\\eta<1/(1+\\log_2(d+2))\\). For each fixed window, the conditional pattern probabilities given the original couplings converge in mean square to those of the unperturbed periodic metastate. For windows of radius \\(b\\) with \\(b^d=o(u(\\log L)^\\eta)\\), the conditional laws converge to each other in expected total variation when we apply the same noise time to both systems. We also obtain a uniform mean-square estimate for deterministic tests on larger windows. The proof bounds the information that boundary spins can convey about isolated groups of couplings in the Hermite expansion of a pattern.",
+        "keywords": [
+          "Edwards-Anderson model",
+          "ground-state pairs",
+          "periodic metastate",
+          "disorder noise",
+          "Hermite expansion"
+        ],
+        "related": {
+          "id": "zenodo-25131342",
+          "label": "Link overlap under vanishing disorder noise in the Edwards-Anderson model"
+        },
+        "version": "v1",
+        "doi": "10.5281/zenodo.25768625"
+      },
+      {
+        "id": "overlap-equilibrium-relaxation",
+        "title": "Overlap order and slow heat-bath dynamics in the Edwards-Anderson spin glass",
+        "date": "2026-12-29",
+        "note": "In three dimensions, overlap order would force the integrated equilibrium autocorrelation of a single bond product to grow faster than log T. If the bond plateau vanishes, the product of the spin and bond integrals grows at least linearly.",
+        "pdf": "/files/papers/pei-2026-overlap-equilibrium-relaxation.pdf",
+        "page": "/files/papers/overlap-equilibrium-relaxation.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "Consider the zero-field Edwards-Anderson model with independent fair unit signs on the cubic lattice at positive finite temperature. Suppose the spatial overlap has positive second moment in a subsequential periodic limit. We study the equilibrium heat-bath autocorrelation of a nearest-neighbor spin product, centered in the selected Gibbs measure and averaged over the disorder and the measure. In three dimensions we prove that its time integral up to \\(T\\) grows faster than \\(\\log T\\). If this autocorrelation tends to zero, the same holds for a single spin after subtraction of its plateau, and the product of the two integrals grows at least linearly. In dimensions four and five the two integrals cannot both remain bounded. The proof converts a lower bound on the response across each separating cut into a bound on time averages of local autocorrelations at scales quadratic in the distance. The existence of overlap order remains open.",
+        "keywords": [
+          "Edwards-Anderson model",
+          "spin glass",
+          "overlap order",
+          "heat-bath dynamics",
+          "equilibrium autocorrelation",
+          "blue percolation"
+        ],
+        "related": {
+          "id": "zenodo-25596361",
+          "label": "Spin-glass order and percolation of two-replica clusters in the half-plane"
+        },
+        "version": "v1",
+        "doi": "10.5281/zenodo.25768529"
+      },
+      {
+        "id": "empirical-ground-pairs",
+        "title": "Sampling periodic ground states across sizes in a Gaussian spin glass",
+        "date": "2026-12-29",
+        "note": "On a single Gaussian bond sample, weighted frequencies at radii L and L¹⁰ in three dimensions reproduce two independent draws from the conditional ground-state pair law. Longer tuples test for larger supports.",
+        "pdf": "/files/papers/pei-2026-empirical-ground-pairs.pdf",
+        "page": "/files/papers/empirical-ground-pairs.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "We use a single realization of the bonds in the zero-field Gaussian Edwards-Anderson model in dimension \\(d\\ge 2\\). On periodic cubes of side \\(2L+1\\), we average over radii \\(L\\ge 3\\) with weights \\(1/(L\\log L)\\). For any integer \\(p>3d\\), start at \\(L\\) and repeatedly raise the radius to the power \\(p\\). At zero temperature, the weighted empirical law of the ground-state pairs at the first \\(m\\) radii converges almost surely to the law of \\(m\\) independent draws from the stationary pair distribution conditional on the bonds, for every positive integer \\(m\\). This gives a test for each finite lower bound on the size of its support. At each fixed temperature the weighted spin measures converge almost surely to the conditional law of one spin sample. The proof compares entire spin patterns in growing windows given their internal bonds and then averages martingale differences over blocks of radii.",
+        "keywords": [
+          "Edwards-Anderson model",
+          "Gaussian spin glass",
+          "metastate",
+          "ground-state pairs",
+          "total variation",
+          "weighted empirical measures"
+        ],
+        "related": {
+          "id": "zenodo-25126003",
+          "label": "A unique stationary law for the couplings and one spin sample in the Edwards-Anderson model"
+        },
+        "version": "v1",
+        "doi": "10.5281/zenodo.25768469"
+      },
+      {
         "id": "cayley-prediction",
         "title": "Spin overlap and prediction on locally identical Cayley graphs",
         "date": "2026-12-28",
@@ -3661,6 +3763,57 @@
     "name": "Ising models & lattice fields",
     "papers": [
       {
+        "id": "spherical-spins-infrared",
+        "title": "Spin waves and replica twists on cubic tori without reflection positivity",
+        "date": "2026-12-29",
+        "note": "On weighted cubic tori the normalized structure factor approaches n − 1 uniformly in nonzero momentum as βa/L grows. For n ≥ 3 a fourth-moment argument rules out termwise positivity for replica twists mixing copies.",
+        "pdf": "/files/papers/pei-2026-spherical-spins-infrared.pdf",
+        "page": "/files/papers/spherical-spins-infrared.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "For the classical \\(O(n)\\) ferromagnet with \\(n\\ge 3\\) on a three-dimensional cubic torus of side \\(L\\), we prove a two-sided spin-wave estimate without reflection positivity. The weights are translation invariant and nonnegative, with nearest-neighbor weights at least \\(a>0\\) and bounded total weight at each site. At inverse temperature \\(\\beta\\), the structure factor multiplied by \\(\\beta\\) and the weighted Laplacian eigenvalue tends to \\(n-1\\) uniformly over all nonzero modes, sizes and such weights as \\(\\beta a/L\\) tends to infinity. The estimate also holds for \\(n=2\\). We condition on one spin plane at a time and control the conditional mean of the longitudinal fluctuation. For \\(n\\ge 3\\) we also show why a positivity argument for Ising and planar spins encounters a sign problem. When the same finite conjugation-closed Gram decomposition of the replicated dot product is used on all bonds, mixing copies forces an individual integrated Taylor term to have negative real part on every even cubic torus of side at least \\(36\\).",
+        "keywords": [
+          "infrared bound",
+          "O(n) model",
+          "spin waves",
+          "replica twists",
+          "fourth moments"
+        ],
+        "related": {
+          "id": "zenodo-25613221",
+          "label": "Gibbs states of Ising models with random ferromagnetic couplings"
+        },
+        "version": "v1",
+        "doi": "10.5281/zenodo.25768733"
+      },
+      {
+        "id": "dense-loops-resampling",
+        "title": "Noise sensitivity of large Ising clusters and dense O(1) loops",
+        "date": "2026-12-29",
+        "note": "Almost all spins, or all FK bonds and almost all cluster colors, explain polynomially little variance of any bounded test of the large loops. Any annealed limit transfers to the conditional laws. Its identification remains open here.",
+        "pdf": "/files/papers/pei-2026-dense-loops-resampling.pdf",
+        "page": "/files/papers/dense-loops-resampling.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "How much can almost all the spins tell us about the large loops of the triangular lattice Ising model? Fix \\(0\\le\\beta<(\\log 3)/4\\), take plus boundary conditions and let the volume grow at most polynomially in \\(R\\). Let \\(F\\) be any \\([-1,1]\\)-valued function of the entire collection of loops of diameter at least \\(R\\). When spins are hidden independently with probability \\(R^{-\\kappa}\\) for some \\(\\kappa>0\\), the variance of the conditional mean of \\(F\\) given the visible spins decays polynomially in \\(R\\). The same bound holds given all Fortuin-Kasteleyn bonds with each nonwired cluster color hidden independently with the same probability. We prove both estimates for the full record of large minus clusters and obtain polynomial decorrelation under heat bath at a time tending to zero. The proof controls the cost of exploring these clusters after random spins have been fixed, by induction on the radii of surrounding circuits. For vacant-boundary honeycomb \\(O(1)\\) loops with \\(1/\\sqrt{3}<x\\le 1\\), any annealed weak subsequential limit of the nested ensemble is also the limit in probability of the conditional laws given the bonds. The argument leaves the annealed limit unidentified.",
+        "keywords": [
+          "Ising model",
+          "loop O(1) model",
+          "triangular lattice",
+          "noise sensitivity",
+          "random-cluster model",
+          "quenched convergence"
+        ],
+        "related": {
+          "id": "fk-ising-pairing",
+          "label": "A positive kernel for four-point FK-Ising connectivities"
+        },
+        "version": "v1",
+        "doi": "10.5281/zenodo.25768515"
+      },
+      {
         "id": "ashkin-teller-single-spin",
         "title": "Single-spin correlations on the critical Ashkin-Teller line from a free current limit",
         "date": "2026-12-29",
@@ -4807,6 +4960,31 @@
     "id": "perc",
     "name": "Percolation & random graphs",
     "papers": [
+      {
+        "id": "crossing-trace-resistance",
+        "title": "Crossing overlap and the resistance exponent in critical planar percolation",
+        "date": "2026-12-29",
+        "note": "Under the DMMY resistance estimates, one law on limiting percolation crossings realizes the resistance exponent through expected counts of shared grid squares. The comparison with spectral dimension 4/3 remains unresolved.",
+        "pdf": "/files/papers/pei-2026-crossing-trace-resistance.pdf",
+        "page": "/files/papers/crossing-trace-resistance.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "How much must two independent crossings of the same percolation sample overlap? Consider critical site percolation on the triangular lattice, conditioned on a horizontal crossing of a rhombus. Take any subsequential limit in distribution of the family of compact crossing traces, using Hausdorff distance twice. Assume the resistance estimates of Đanković, Markering, Miller and Yuan specified in Section 2. Almost surely, the minimum expected number of closed squares hit by both traces in an \\(m\\) by \\(m\\) grid is \\(m^{\\beta+o(1)}\\), where \\(\\beta\\) is the resistance exponent. The minimum is over sampling laws on the realized family. One law achieves this exponent at all integer resolutions, even for the conditional expectation given almost any first trace. We project electrical current onto coarse grids and route arbitrary crossing laws back through local open components. The resulting test for the Alexander-Orbach prediction leaves the value of \\(\\beta\\) unresolved.",
+        "keywords": [
+          "critical percolation",
+          "effective resistance",
+          "crossing paths",
+          "extremal length",
+          "spectral dimension"
+        ],
+        "related": {
+          "id": "percolation-local-tilts",
+          "label": "Detecting a local change of cluster weight at percolation"
+        },
+        "version": "v1",
+        "doi": "10.5281/zenodo.25768608"
+      },
       {
         "id": "zenodo-25628744",
         "title": "The half-plane one-arm probability of critical percolation on the square lattice: an exact formula and sharp asymptotics",

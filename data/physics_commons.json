@@ -2,5 +2,12 @@
   "vertex-disjoint-random-cluster-arms": "004155",
   "wired-random-cluster-loops-jordan-domains": "005688",
   "ashkin-teller-single-spin": "003533",
-  "four-state-line-energy": "014849"
+  "four-state-line-energy": "014849",
+  "empirical-ground-pairs": "008530",
+  "dense-loops-resampling": "008529",
+  "overlap-equilibrium-relaxation": "015442",
+  "crossing-trace-resistance": "008525",
+  "ground-pattern-noise": "008530",
+  "ground-pair-transport": "008530",
+  "spherical-spins-infrared": "013622"
 }
