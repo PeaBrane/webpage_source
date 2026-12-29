@@ -7,6 +7,9 @@
       {{- $score := 0 -}}
       {{- if or (eq $paper.related.id $other.id) (eq $other.related.id $paper.id) -}}
         {{- $score = 100 -}}
+        {{- if and (eq $paper.related.id $other.id) (ge (len (where $matches "score" 100)) 3) -}}
+          {{- $score = 101 -}}
+        {{- end -}}
       {{- else if eq $group.id $.Params.subjectid -}}
         {{- $score = len (intersect $keywords (apply $other.keywords "lower" ".")) -}}
       {{- end -}}

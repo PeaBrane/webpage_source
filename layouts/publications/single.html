@@ -20,6 +20,12 @@
   <dl class="paper-facts">
     <dt>Keywords</dt>
     <dd>{{ delimit $p.keywords " · " }}</dd>
+    {{ with index hugo.Data.physics_commons $p.id }}
+      <dt>Source problem</dt>
+      <dd><a href="https://openrsi.foundation/openrsi-physics/#commons/p/PC-{{ . }}">Physics Commons, problem PC-{{ strings.TrimLeft "0" . }}</a>.
+        Yixiong Chen, Yue Ma, Shujia Liang, Bo Liu, Yichen Feng and Physics Commons Contributors,
+        <a href="https://doi.org/10.5281/zenodo.25305117">Physics Commons: An Open Collection of Unsolved Problems in Physics for People and AI Agents</a> (Zenodo, 2026).</dd>
+    {{ end }}
     {{ with $p.doi }}
       <dt>{{ if $p.revised }}Earlier DOI{{ else }}DOI{{ end }}</dt>
       <dd><a href="https://doi.org/{{ . }}">{{ . }}</a></dd>

@@ -4,6 +4,81 @@
     "name": "Potts models & random clusters",
     "papers": [
       {
+        "id": "vertex-disjoint-random-cluster-arms",
+        "title": "Vertex-disjoint open arms in the critical random-cluster model on the square lattice",
+        "date": "2026-12-29",
+        "note": "At critical FK(4), every fixed feasible number of disjoint open arms has exponent 1/8. For 1 ≤ q < 4, two vertex-disjoint arms and two edge-disjoint arms have comparable probabilities. The exponent below four uses a disputed input.",
+        "pdf": "/files/papers/pei-2026-vertex-disjoint-random-cluster-arms.pdf",
+        "page": "/files/papers/vertex-disjoint-random-cluster-arms.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "Two edge-disjoint open paths can meet at a vertex through which every open path must pass. For the critical square-lattice random-cluster model with \\(1\\le q<4\\), we show that, in the plane, given two edge-disjoint open arms from radius \\(1\\) to \\(2R\\), the probability of failing to find two vertex-disjoint ones from \\(m\\) to \\(R\\) for large \\(m\\) and \\(R\\ge 2m\\) is at most \\(Cm^{-\\alpha}\\) for some \\(\\alpha>0\\). The proof uses a six-arm estimate at a compulsory vertex and a circuit around it to retain the probability of the conditioning event. Thus the two notions of disjointness give comparable probabilities for fixed inner radius. Identifying their exponent uses a disputed whole-plane convergence theorem of OpenAI. At \\(q=4\\) we show that every fixed feasible number of vertex-disjoint open arms has the one-arm exponent \\(1/8\\). Here we use convergence to simple disjoint loops and the exclusion of multiple approximations to the same loop. The exponent results hold in the plane and in boxes with free boundary conditions.",
+        "keywords": [
+          "random-cluster model",
+          "backbone exponent",
+          "monochromatic arms",
+          "four-state Potts model",
+          "conformal loop ensemble"
+        ],
+        "related": {
+          "id": "zenodo-24840545",
+          "label": "The backbone exponent of planar random-cluster models"
+        },
+        "version": "v1",
+        "doi": "10.5281/zenodo.25765854"
+      },
+      {
+        "id": "four-state-line-energy",
+        "title": "Line energy fluctuations and the thermal window of the critical four-state random-cluster model",
+        "date": "2026-12-29",
+        "note": "The critical FK(4) bond count on a line has Gaussian fluctuations, even with prescribed Potts boundary colors. A difference of line pressures tests whether the bare thermal shift lies in the critical window.",
+        "pdf": "/files/papers/pei-2026-four-state-line-energy.pdf",
+        "page": "/files/papers/four-state-line-energy.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "We count open bonds along a horizontal segment of length \\(m\\) in the critical four-state random-cluster model on the square lattice. The variance per bond is slowly varying. After centering and division by the standard deviation the count converges to a standard Gaussian, with convergence of all real exponential moments. The same limit holds uniformly over prescribed Potts colors on the perimeter of a rectangle, with the plane centering and normalization. We also give a criterion for a bulk perturbation of order \\(n^{-3/2}\\) to lie in the thermal window. Divide the centered line pressure by the square of the defect strength. The perturbation lies in the window precisely when the difference of these normalized pressures at two strengths in a sufficiently large fixed ratio stays bounded as both strengths tend to zero. The proof compares conditional variances across spin boundaries and finds a positive variance increment from circuits around the segment. We use no logarithmic asymptotic for the mixing rate.",
+        "keywords": [
+          "random-cluster model",
+          "four-state Potts model",
+          "central limit theorem",
+          "line defect",
+          "near-critical percolation"
+        ],
+        "related": {
+          "id": "zenodo-25645096",
+          "label": "A lower bound on mixing in critical FK percolation at q = 4 from the six-vertex height"
+        },
+        "version": "v1",
+        "doi": "10.5281/zenodo.25765875"
+      },
+      {
+        "id": "wired-random-cluster-loops-jordan-domains",
+        "title": "From free to wired critical random-cluster loops in Jordan domains",
+        "date": "2026-12-29",
+        "note": "For 1 ≤ q < 4 on the square lattice, the free Jordan-domain loop limit implies the wired limit for two drawings of the boundary. The free input depends on a disputed whole-plane proof.",
+        "pdf": "/files/papers/pei-2026-wired-random-cluster-loops-jordan-domains.pdf",
+        "page": "/files/papers/wired-random-cluster-loops-jordan-domains.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "We deduce the scaling limit of critical random-cluster loops with wired boundary conditions from the free boundary limit in bounded Jordan domains. For \\(1\\le q<4\\) on the square lattice, after removal of one exterior loop, the full unmarked collection converges to nested \\(\\mathrm{CLE}_\\kappa\\), where \\(\\kappa=4\\pi/\\arccos(-\\sqrt q/2)\\). We give two drawings of the wire, one of which retains the random states of the perimeter edges. The difficulty with planar duality is that the free dual graph can have cut vertices even when the primal boundary is simple. Among the dual cycles enclosing a fixed interior box we choose one of maximal enclosed area. Each part left outside meets the cycle at just one vertex, and uniform convergence of the primal boundary to a Jordan curve forces all these parts to have vanishing diameter. This gives a matching of loops for every configuration. We take the free boundary theorem as given. Its proof uses a whole-plane result of OpenAI whose proof is disputed.",
+        "keywords": [
+          "random-cluster model",
+          "wired boundary conditions",
+          "planar duality",
+          "conformal loop ensemble",
+          "scaling limit"
+        ],
+        "related": {
+          "id": "zenodo-25566154",
+          "label": "Critical random-cluster loops with free boundary conditions converge to nested CLE in Jordan domains"
+        },
+        "version": "v1",
+        "doi": "10.5281/zenodo.25765816"
+      },
+      {
         "id": "partition-zeros-one-equilibrium-sample",
         "title": "Partition function zeros and the information in one equilibrium sample",
         "date": "2026-12-26",
@@ -3585,6 +3660,31 @@
     "id": "ising",
     "name": "Ising models & lattice fields",
     "papers": [
+      {
+        "id": "ashkin-teller-single-spin",
+        "title": "Single-spin correlations on the critical Ashkin-Teller line from a free current limit",
+        "date": "2026-12-29",
+        "note": "Under explicit assumptions on free dual currents, either spin has scaling dimension 1/8 along the symmetric self-dual square-lattice Ashkin–Teller line for 0 ≤ U ≤ J.",
+        "pdf": "/files/papers/pei-2026-ashkin-teller-single-spin.pdf",
+        "page": "/files/papers/ashkin-teller-single-spin.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "We give a conditional proof of the scaling dimension \\(1/8\\) of either spin in the symmetric square-lattice Ashkin-Teller model on the self-dual line \\(0\\le U\\le J\\). We assume a scaling limit of free dual current supports, separation of distinct macroscopic clusters and a first layer of \\(\\mathrm{CLE}_4\\) loops, as specified below from an unrefereed preprint of OpenAI. Under these assumptions the plus magnetization at the center of a square is regularly varying with index \\(-1/8\\). Dividing by this magnetization at each point gives conformally covariant correlations in Jordan domains and a plane two-point function \\(C|x-y|^{-1/4}\\). We recover the partition of small disks from the limiting supports by ruling out nearby strands joined only far away. A comparison of two cluster representations then permits replacing each disk by a single spin.",
+        "keywords": [
+          "Ashkin-Teller model",
+          "spin correlations",
+          "random currents",
+          "conformal loop ensemble",
+          "critical exponent"
+        ],
+        "related": {
+          "id": "zenodo-25628833",
+          "label": "The polarization exponent on the critical Ashkin-Teller line"
+        },
+        "version": "v1",
+        "doi": "10.5281/zenodo.25765916"
+      },
       {
         "id": "zenodo-25636366",
         "title": "Additional arguments for the Gaussian limit of the six-vertex height function in bounded domains",
