@@ -1538,6 +1538,33 @@
     "name": "Edwards–Anderson model",
     "papers": [
       {
+        "id": "cayley-prediction",
+        "title": "Spin overlap and prediction on locally identical Cayley graphs",
+        "date": "2026-12-28",
+        "doi": "10.5281/zenodo.25741689",
+        "note": "Two families of symmetric Cayley graphs look alike around every vertex, yet only one has low-temperature Gaussian spin-glass order. For any preset sublinear information budget, the other can defeat every predictor within it, even though one spin per layer suffices at low temperature.",
+        "pdf": "/files/pei-2026-cayley-prediction.pdf",
+        "version": "v1",
+        "page": "/files/spin-overlap-prediction-cayley-graphs.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "We construct two sequences of finite quotients of one \\(32\\)-regular Cayley graph. Each quotient is transitive on oriented edges and agrees with the infinite graph on balls of growing radius at every vertex. The second graph in each pair is a cyclic cover of the first. For the zero-field Ising spin glass with independent standard Gaussian bonds, the mean squared site overlap stays bounded away from zero on the base at low temperature. On the cover it is \\(N^{-1+o(1)}\\) at every fixed positive temperature, where \\(N\\) is the number of sites.\n\nGiven any budget \\(b(N)=o(N)\\), we can choose the covers so that every message about an equilibrium sample carrying at most \\(b(N)\\) nats given the bonds has vanishing mean squared posterior spin prediction. Yet revealing one spin in each of \\(o(N)\\) layers gives a positive lower bound at low temperature. Two-step paths expand within each layer. Along the cycle, complete cuts in an auxiliary random graph limit the number of spins whose orientation a message can predict.",
+        "keywords": [
+          "Edwards-Anderson model",
+          "Gaussian spin glass",
+          "site overlap",
+          "Cayley graph",
+          "cyclic cover",
+          "mutual information",
+          "local weak convergence"
+        ],
+        "related": {
+          "id": "sparse-glass",
+          "label": "Spin-glass order on sparse graphs of growing girth"
+        }
+      },
+      {
         "id": "zenodo-25596361",
         "title": "Spin-glass order and percolation of two-replica clusters in the half-plane",
         "date": "2026-12-24",
