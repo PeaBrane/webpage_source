@@ -4,6 +4,31 @@
     "name": "Potts models & random clusters",
     "papers": [
       {
+        "id": "percolation-hidden-states",
+        "title": "Conformal symmetry and states invisible to disks in critical percolation",
+        "date": "2026-12-29",
+        "note": "Two tori detect infinitely many scaling modes invisible to every ordinary planar test on either side of the cut.",
+        "pdf": "/files/papers/pei-2026-percolation-hidden-states.pdf",
+        "page": "/files/papers/percolation-hidden-states.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "Consider critical triangular site percolation on closed Riemann surfaces. We construct two commuting Virasoro actions of central charge zero at each circle of a cut, on all finite radial grades of the exact cluster densities. We show that even two fixed tori detect infinitely many states invisible to disk tests on both sides. The quotient carrying these states contains a highest-weight vector whose descendants force exponential growth of the trace norm at short lengths. We also prove real analyticity on framed smooth surfaces and give the Ward differentials and finite coordinate jets of individual expansion coefficients. A continuous operation on states with several circles closes a handle. Operators on a single circle that preserve the shared cluster names can lose the result of this operation.",
+        "keywords": [
+          "percolation",
+          "Virasoro algebra",
+          "Riemann surfaces",
+          "sewing",
+          "Ward identities"
+        ],
+        "related": {
+          "id": "percolation-radial-sewing",
+          "label": "Radial expansions for critical percolation on graphs of Riemann surfaces"
+        },
+        "version": "v1",
+        "doi": "10.5281/zenodo.25772893"
+      },
+      {
         "id": "percolation-radial-sewing",
         "title": "Radial expansions for critical percolation on graphs of Riemann surfaces",
         "date": "2026-12-29",
