@@ -4,6 +4,31 @@
     "name": "Potts models & random clusters",
     "papers": [
       {
+        "id": "critical-percolation-riemann-surfaces",
+        "title": "Critical percolation on Riemann surfaces and the effect of a thin handle",
+        "date": "2026-12-29",
+        "note": "For critical triangular site percolation, the first effect of adding a thin handle is determined by two four-point densities on the original surface. A separate gluing formula converges at positive collar width.",
+        "pdf": "/files/papers/pei-2026-critical-percolation-riemann-surfaces.pdf",
+        "page": "/files/papers/critical-percolation-riemann-surfaces.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "We study densities of exact cluster connections between marked points for critical triangular site percolation on closed Riemann surfaces. Sewing a handle at two further points changes a two-point density to first order by the sum of two four-point densities on the original surface, times the plumbing modulus to the power \\(5/48\\) in unit two-point normalization. We give a joint formula for any finite number of handles, uniform in their twists and relative rates of degeneration. The densities admit expansions to every finite order in powers, angular modes and logarithms, including at nonseparating nodes. At positive collar width we give an absolutely convergent gluing formula for arbitrary finite graphs of surfaces. This last expansion uses connectivity records and Hilbert space coordinates. Identifying it with a sum over scaling fields remains a separate question.",
+        "keywords": [
+          "percolation",
+          "Riemann surfaces",
+          "plumbing",
+          "sewing",
+          "cluster connectivities"
+        ],
+        "related": {
+          "id": "fk-connectivity-cft",
+          "label": "The conformal field theory of critical random-cluster connectivities"
+        },
+        "version": "v1",
+        "doi": "10.5281/zenodo.25772014"
+      },
+      {
         "id": "vertex-disjoint-random-cluster-arms",
         "title": "Vertex-disjoint open arms in the critical random-cluster model on the square lattice",
         "date": "2026-12-29",
