@@ -253,7 +253,13 @@
           "label": "Fisher zeros near criticality in random-cluster squares"
         },
         "doi": "10.5281/zenodo.25672051",
-        "version": "v1"
+        "version": "v1",
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.09773v1"
+          }
+        ]
       },
       {
         "id": "fisher-zeros-random-cluster-squares",
@@ -280,7 +286,13 @@
           "id": "zenodo-25645096",
           "label": "A lower bound on mixing in critical FK percolation at q = 4 from the six-vertex height"
         },
-        "doi": "10.5281/zenodo.25650021"
+        "doi": "10.5281/zenodo.25650021",
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.08793v1"
+          }
+        ]
       },
       {
         "id": "zenodo-25645115",
@@ -307,7 +319,13 @@
         "related": {
           "id": "zenodo-25620835",
           "label": "The critical random-cluster model on transitive graphs with cluster weight below two"
-        }
+        },
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.08790v1"
+          }
+        ]
       },
       {
         "id": "zenodo-25645096",
@@ -335,7 +353,13 @@
         "related": {
           "id": "zenodo-25620523",
           "label": "Absolute continuity of near-critical planar random-cluster models with 2 < q < 4"
-        }
+        },
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.08794v1"
+          }
+        ]
       },
       {
         "id": "zenodo-25620835",
@@ -634,7 +658,13 @@
         "doi": "10.5281/zenodo.25582977",
         "id": "zenodo-25582977",
         "pdf": "/files/papers/25582977.pdf",
-        "page": "/files/papers/minkowski-content-of-the-cle4-carpets-from-two-valued-sets.html"
+        "page": "/files/papers/minkowski-content-of-the-cle4-carpets-from-two-valued-sets.html",
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.09782v1"
+          }
+        ]
       },
       {
         "id": "zenodo-25582967",
@@ -825,7 +855,13 @@
         "related": {
           "id": "zenodo-25133735",
           "label": "Few surrounding loops in the critical planar random-cluster model"
-        }
+        },
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.10872v1"
+          }
+        ]
       },
       {
         "id": "cut-counts",
@@ -983,6 +1019,12 @@
           "positive semidefinite kernels",
           "Grunsky inequality",
           "cluster densities"
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.09778v1"
+          }
         ]
       },
       {
@@ -1153,6 +1195,10 @@
           {
             "label": "Zenodo v1",
             "url": "https://doi.org/10.5281/zenodo.25422908"
+          },
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.08818v1"
           }
         ],
         "title": "Thermal degeneracy and logarithmic correlations in the critical random-cluster model",
@@ -1220,6 +1266,10 @@
           {
             "label": "Zenodo v1",
             "url": "https://doi.org/10.5281/zenodo.25422917"
+          },
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.10886v1"
           }
         ],
         "title": "Quadratic logarithms in the geometric sector of the four-state Potts model",
@@ -1281,6 +1331,10 @@
           {
             "label": "Zenodo v1",
             "url": "https://doi.org/10.5281/zenodo.25267725"
+          },
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.09787v1"
           }
         ],
         "title": "Free-boundary FK loops in a square from whole-plane convergence",
@@ -1354,6 +1408,12 @@
           "Dobrushin boundary conditions",
           "chordal SLE",
           "arm exponents"
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.10863v1"
+          }
         ]
       },
       {
@@ -1399,6 +1459,12 @@
           "one-arm probability",
           "nesting",
           "critical phenomena"
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.10876v1"
+          }
         ]
       },
       {
@@ -1450,6 +1516,12 @@
           "one-arm event",
           "mixing",
           "critical percolation"
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.09794v1"
+          }
         ]
       },
       {
@@ -1507,6 +1579,10 @@
           {
             "label": "Zenodo v1",
             "url": "https://doi.org/10.5281/zenodo.24997000"
+          },
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.08809v1"
           }
         ],
         "page": "/files/papers/orbit-normalized-two-point-connectivity-of-the-critical-four-state-random-cluster-model-on-bi-periodic-isoradial-graphs.html",
@@ -1981,7 +2057,13 @@
           "label": "Uniform decorrelation on logarithmic-width Ising spin-glass strips"
         },
         "doi": "10.5281/zenodo.25549655",
-        "pdf": "/files/papers/25549655.pdf"
+        "pdf": "/files/papers/25549655.pdf",
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.10862v1"
+          }
+        ]
       },
       {
         "id": "zenodo-25549452",
@@ -2069,7 +2151,13 @@
           "id": "zenodo-25114959",
           "label": "Bond point-to-set correlations"
         },
-        "doi": "10.5281/zenodo.25480569"
+        "doi": "10.5281/zenodo.25480569",
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.09790v1"
+          }
+        ]
       },
       {
         "id": "single-row-response",
@@ -2221,7 +2309,13 @@
         "related": {
           "id": "zenodo-24177687",
           "label": "Atoms and critical droplets"
-        }
+        },
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.09785v1"
+          }
+        ]
       },
       {
         "id": "arxiv-2605-17338",
@@ -2367,6 +2461,12 @@
           "energy prediction",
           "boundary entropy",
           "link overlap"
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.10864v1"
+          }
         ]
       },
       {
@@ -2494,6 +2594,12 @@
           "bond overlap",
           "weak field",
           "disorder chaos"
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.10874v1"
+          }
         ]
       },
       {
@@ -2542,6 +2648,12 @@
           "point-to-set correlations",
           "mutual information",
           "boundary conditions"
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.09780v1"
+          }
         ]
       },
       {
@@ -2564,6 +2676,12 @@
           "bond noise",
           "coupled replicas",
           "quenched pressure"
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.09793v1"
+          }
         ]
       },
       {
@@ -2616,6 +2734,12 @@
           "ground states",
           "correlation decay",
           "random strips"
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.08814v1"
+          }
         ]
       },
       {
@@ -2702,6 +2826,10 @@
           {
             "label": "alphaXiv",
             "url": "https://www.alphaxiv.org/abs/2611.edwards-anderson-ground-state-sensitivity"
+          },
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.10879v1"
           }
         ],
         "page": "/files/papers/boundary-sensitivity-of-edwards-anderson-ground-states-near-a-parallel-face.html",
@@ -2792,6 +2920,10 @@
           {
             "label": "alphaXiv",
             "url": "https://www.alphaxiv.org/abs/2611.periodic-antiperiodic-domain-walls-spin-glass"
+          },
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.10857v1"
           }
         ],
         "page": "/publications/some-results-on-periodic-antiperiodic-domain-walls-in-edwards-anderson-ground-states.html",
@@ -2933,7 +3065,13 @@
         "version": "v1",
         "doi": "10.5281/zenodo.25549428",
         "page": "/files/papers/upper-hessian-edges-of-spherical-spin-glasses-with-odd-interactions.html",
-        "pdf": "/files/papers/25549428.pdf"
+        "pdf": "/files/papers/25549428.pdf",
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.09775v1"
+          }
+        ]
       },
       {
         "id": "zenodo-25545356",
@@ -2986,7 +3124,13 @@
         "related": {
           "id": "zenodo-25120695",
           "label": "Joint concavity of Gaussian spin glass pressure"
-        }
+        },
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.09781v1"
+          }
+        ]
       },
       {
         "id": "logic-size",
@@ -3163,6 +3307,12 @@
           "binary matroid",
           "minimal codeword",
           "Gaussian surface measure"
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.08826v1"
+          }
         ]
       },
       {
@@ -3211,6 +3361,12 @@
           "beta distribution",
           "convex order",
           "link overlap"
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.08815v1"
+          }
         ]
       },
       {
@@ -3232,6 +3388,12 @@
           "spin overlap",
           "log-concavity",
           "minimum cut"
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.09786v1"
+          }
         ]
       },
       {
@@ -3282,6 +3444,12 @@
           "Gibbs measure",
           "decision tree",
           "site overlap"
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.10881v1"
+          }
         ]
       },
       {
@@ -3340,6 +3508,10 @@
           {
             "label": "Zenodo v1",
             "url": "https://doi.org/10.5281/zenodo.25041248"
+          },
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.10858v1"
           }
         ],
         "page": "/files/papers/exponential-and-extremal-nishimori-comparisons-for-binary-ising-disorder.html",
@@ -3432,6 +3604,10 @@
           {
             "label": "Zenodo v1",
             "url": "https://doi.org/10.5281/zenodo.25026168"
+          },
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.10873v1"
           }
         ],
         "page": "/files/papers/positive-temperature-spin-glass-order-on-the-three-branch-migdal-kadanoff-lattice-with-odd-integer-couplings.html",
@@ -3504,6 +3680,12 @@
           "gauge symmetry",
           "random field",
           "Imry-Ma"
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.10871v1"
+          }
         ]
       },
       {
@@ -3647,6 +3829,10 @@
           {
             "label": "alphaXiv",
             "url": "https://www.alphaxiv.org/abs/2611.vector-spin-glasses-exponential-decay"
+          },
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.08810v1"
           }
         ],
         "page": "/files/papers/exponential-decay-in-two-dimensional-vector-spin-glasses-with-at-least-four-components.html",
@@ -4697,6 +4883,12 @@
           "quenched disorder",
           "rounding of first-order transitions",
           "Aizenman–Wehr argument"
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.10883v1"
+          }
         ]
       },
       {
@@ -4805,6 +4997,10 @@
           {
             "label": "alphaXiv",
             "url": "https://www.alphaxiv.org/abs/2611.blume-capel-critical-curve"
+          },
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.08813v1"
           }
         ],
         "page": "/files/papers/strict-monotonicity-and-local-slope-bounds-for-the-blume-capel-critical-curve.html",
@@ -4835,6 +5031,10 @@
           {
             "label": "alphaXiv",
             "url": "https://www.alphaxiv.org/abs/2611.antiferroelectric-six-vertex-zero-slope"
+          },
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.09795v1"
           }
         ],
         "page": "/files/papers/uniqueness-of-the-zero-slope-phase-in-the-antiferroelectric-six-vertex-model.html",
@@ -5079,6 +5279,10 @@
           {
             "label": "alphaXiv",
             "url": "https://www.alphaxiv.org/abs/2609.14201"
+          },
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.09783v1"
           }
         ],
         "lean": [
@@ -5289,6 +5493,10 @@
           {
             "label": "Zenodo v1",
             "url": "https://doi.org/10.5281/zenodo.25588683"
+          },
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.08825v1"
           }
         ],
         "related": {
@@ -5635,6 +5843,10 @@
           {
             "label": "Zenodo v1",
             "url": "https://doi.org/10.5281/zenodo.25422926"
+          },
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.09777v1"
           }
         ],
         "title": "The logarithmic stress partner of critical square-bond percolation",
@@ -5789,6 +6001,12 @@
           "loop-erased random walk",
           "periodic planar graphs",
           "Beurling estimate"
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.08816v1"
+          }
         ]
       },
       {
@@ -5876,6 +6094,12 @@
           "crossing estimates",
           "chessboard estimate",
           "non-coexistence"
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.09788v1"
+          }
         ]
       },
       {
@@ -5997,6 +6221,10 @@
           {
             "label": "Zenodo v1",
             "url": "https://doi.org/10.5281/zenodo.24100902"
+          },
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.10859v1"
           }
         ],
         "page": "/files/papers/trails-with-a-loop-in-transitive-graphs-an-answer-to-a-question-of-grimmett.html",
@@ -6114,7 +6342,13 @@
         "related": {
           "id": "crossing-cancellation",
           "label": "The cost of cancellation in tensor crossings"
-        }
+        },
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.08808v1"
+          }
+        ]
       },
       {
         "id": "zenodo-25556314",
@@ -6140,7 +6374,13 @@
         "related": {
           "id": "quantum-echoes",
           "label": "A classically solvable family of eight-point quantum echoes on a square lattice"
-        }
+        },
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.09776v1"
+          }
+        ]
       },
       {
         "id": "zenodo-25534883",
@@ -6200,7 +6440,13 @@
           "id": "zenodo-25218421",
           "label": "Local parity and disorder chaos"
         },
-        "doi": "10.5281/zenodo.25501230"
+        "doi": "10.5281/zenodo.25501230",
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.10875v1"
+          }
+        ]
       },
       {
         "id": "tensor-observations",
@@ -6225,7 +6471,13 @@
           "id": "modular-crossing",
           "label": "Flat crossing bounds"
         },
-        "doi": "10.5281/zenodo.25480226"
+        "doi": "10.5281/zenodo.25480226",
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.10868v1"
+          }
+        ]
       },
       {
         "id": "kitaev-flux",
@@ -6315,7 +6567,13 @@
         "related": {
           "id": "zenodo-24396182",
           "label": "Toric code dynamics"
-        }
+        },
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.10860v1"
+          }
+        ]
       },
       {
         "id": "swap-rank-error",
@@ -6336,6 +6594,12 @@
           "tensor networks",
           "relative rank",
           "arithmetic tensor geometry"
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.08821v1"
+          }
         ]
       },
       {
@@ -6386,6 +6650,12 @@
           "checkerboard lattice",
           "entropy",
           "approximation error"
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.10866v1"
+          }
         ]
       },
       {
@@ -6438,6 +6708,12 @@
           "classical simulation",
           "operator spreading",
           "eight-point correlations"
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.09789v1"
+          }
         ]
       },
       {
@@ -6578,6 +6854,12 @@
           "polar codes",
           "erasure channels",
           "scaling limits"
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.09779v1"
+          }
         ]
       },
       {
@@ -6721,6 +7003,10 @@
           {
             "label": "Zenodo v1",
             "url": "https://doi.org/10.5281/zenodo.25012687"
+          },
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.09796v1"
           }
         ],
         "page": "/files/papers/the-learnability-boundary-of-the-d-1-quantum-planted-xor-tree-and-of-the-classical-planted-xor.html",
@@ -6881,6 +7167,10 @@
           {
             "label": "Zenodo v1",
             "url": "https://doi.org/10.5281/zenodo.24302027"
+          },
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.10878v1"
           }
         ],
         "page": "/files/papers/a-threshold-separation-between-maximum-likelihood-and-minimum-weight-decoding-with-uniform-tie-breaking.html",
@@ -6997,6 +7287,10 @@
           {
             "label": "alphaXiv",
             "url": "https://www.alphaxiv.org/abs/2611.t-count-hardness-syndrome-decoding"
+          },
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.08796v1"
           }
         ],
         "page": "/files/papers/exponential-t-count-hardness-and-stabilizer-rank-from-syndrome-decoding.html",
@@ -7186,6 +7480,12 @@
           "gate elimination",
           "random restrictions",
           "one-sided error"
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.09772v1"
+          }
         ]
       },
       {
@@ -7207,6 +7507,12 @@
           "formula size",
           "gate sharing",
           "mutual information"
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.09774v1"
+          }
         ]
       },
       {
@@ -7228,6 +7534,12 @@
           "circuit complexity",
           "nonuniform complexity",
           "branching programs"
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.10877v1"
+          }
         ]
       },
       {
@@ -7261,6 +7573,12 @@
             "declaration": "Jet.nsubexp_average_case_not_nc_one",
             "url": "https://github.com/PeaBrane/nsubexp-average-lean/blob/10d10f6e44c1b51d902d7c8e8dce0deaa7652108/Jet/AverageCase.lean#L48-L58"
           }
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.08775v1"
+          }
         ]
       },
       {
@@ -7282,6 +7600,12 @@
           "three-wise matrix multiplication",
           "polynomial packing",
           "word RAM"
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.08791v1"
+          }
         ]
       },
       {
@@ -7308,7 +7632,13 @@
         "related": {
           "id": "nsubexp-nc1-lean",
           "label": "A Lean proof that NSUBEXP escapes nonuniform NC¹"
-        }
+        },
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.08792v1"
+          }
+        ]
       },
       {
         "id": "nsubexp-nc1-lean",
@@ -7337,6 +7667,12 @@
             "declaration": "Front.nsubexp_not_subset_nc1",
             "url": "https://github.com/PeaBrane/nsubexp-nc1-lean/blob/bf0c051b9846a73c44347ded245cbba829d8864d/Front/Separation.lean#L15-L24"
           }
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.08776v1"
+          }
         ]
       },
       {
@@ -7353,6 +7689,10 @@
           {
             "label": "alphaXiv",
             "url": "https://www.alphaxiv.org/abs/2611.neural-renormalization-group-identifiability"
+          },
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.08823v1"
           }
         ],
         "page": "/files/what-the-objective-identifies-coarse-couplings-exponents-and-geometry-in-neural-renormalization-group-and-machine-learned-holography.html",
@@ -7477,6 +7817,12 @@
           "odd cycles",
           "asymptotic spectrum",
           "CAT(0) spaces"
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.10882v1"
+          }
         ]
       },
       {
@@ -7491,6 +7837,10 @@
           {
             "label": "alphaXiv",
             "url": "https://www.alphaxiv.org/abs/2611.planted-3sat-posterior-critical-window"
+          },
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.09791v1"
           }
         ],
         "page": "/files/papers/finite-depth-posterior-law-and-bayes-accuracy-in-the-critical-window-of-a-planted-3-sat-tree.html",
@@ -7593,6 +7943,10 @@
           {
             "label": "alphaXiv",
             "url": "https://www.alphaxiv.org/abs/2611.log-concavity-kesten-stigum-planted-3sat"
+          },
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.08795v1"
           }
         ],
         "page": "/files/papers/log-concavity-and-kesten-stigum-tightness-for-planted-3-sat-broadcasts.html",
@@ -7660,6 +8014,12 @@
           "constrained shuffle",
           "NP-completeness",
           "3-Partition"
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.08799v1"
+          }
         ]
       },
       {
@@ -7709,6 +8069,12 @@
           "forcing lines",
           "gravity games",
           "interval graphs"
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.09792v1"
+          }
         ]
       },
       {
@@ -7914,6 +8280,12 @@
           "two-player games",
           "planar graphs",
           "orthogonal grid drawing"
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.10870v1"
+          }
         ]
       }
     ]
@@ -8200,7 +8572,13 @@
           "tail sigma-field",
           "decomposition-separation theorem"
         ],
-        "doi": "10.5281/zenodo.25480330"
+        "doi": "10.5281/zenodo.25480330",
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.08822v1"
+          }
+        ]
       },
       {
         "id": "prime-pair-digits",
@@ -8221,6 +8599,12 @@
           "additive energy",
           "digit restrictions",
           "Hamming spheres"
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.10867v1"
+          }
         ]
       },
       {
@@ -8345,6 +8729,10 @@
           {
             "label": "Zenodo v1",
             "url": "https://doi.org/10.5281/zenodo.25025546"
+          },
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.10885v1"
           }
         ],
         "page": "/files/papers/maximizing-level-counts-for-coulomb-riesz-means-near-exponent-one.html",
@@ -8441,6 +8829,10 @@
           {
             "label": "Zenodo v1",
             "url": "https://doi.org/10.5281/zenodo.24995348"
+          },
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.09797v1"
           }
         ],
         "page": "/files/papers/sharp-constants-for-riesz-means-of-the-three-dimensional-coulomb-hamiltonian-below-the-critical-exponent.html",
