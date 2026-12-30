@@ -1,4 +1,6 @@
-{{- if not .Params.paper -}}
+{{- if and .IsPage .PublishDate.IsZero -}}
+<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "WebPage" "name" .Title "url" .Permalink "description" .Description }}</script>
+{{- else if not .Params.paper -}}
   {{- partial "papermod-schema.html" . -}}
 {{- else -}}
   {{- $p := .Params.paper -}}

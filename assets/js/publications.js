@@ -15,7 +15,8 @@
         return { section, link, entries };
     });
     function filter() {
-        const terms = fold(field.value).split(' ');
+        const query = field.value.trim().replace(/^(?:https?:\/\/(?:dx\.)?doi\.org\/|doi:\s*)/i, '');
+        const terms = fold(query).split(' ');
         let hits = 0, subjects = 0;
         for (const { section, link, entries } of groups) {
             let n = 0;
@@ -45,6 +46,11 @@
     }
     document.getElementById('papers-filter').hidden = false;
     field.addEventListener('input', filter);
+    // PaperMod scrolls on click and uses pushState, which doesn't fire hashchange.
+    document.getElementById('paper-list').addEventListener('click', event => {
+        const link = event.target.closest('a[data-related]');
+        if (link && document.getElementById(link.hash.slice(1))?.closest('[hidden]')) reset();
+    }, true);
     empty.querySelector('button').addEventListener('click', () => { reset(); field.focus(); });
     window.addEventListener('hashchange', revealAnchor);
     window.addEventListener('pageshow', () => { filter(); revealAnchor(); });

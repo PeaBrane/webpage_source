@@ -1,7 +1,11 @@
 {{- $index := slice -}}
-{{- range site.RegularPages -}}
+{{- range site.RegularPages | append (site.GetPage "/cv") -}}
   {{- if and (not .Params.searchHidden) (ne .Layout "archives") (ne .Layout "search") -}}
-    {{- $index = $index | append (dict "title" .Title "content" .Plain "permalink" .Permalink "summary" .Summary) -}}
+    {{- $tags := slice -}}
+    {{- range .GetTerms "tags" -}}
+      {{- $tags = $tags | append (partial "topic-name.html" .) -}}
+    {{- end -}}
+    {{- $index = $index | append (dict "title" .Title "content" (.Plain | htmlUnescape) "permalink" .Permalink "summary" (.Summary | plainify | htmlUnescape) "tags" $tags) -}}
   {{- end -}}
 {{- end -}}
 {{- $library := site.GetPage "/publications" -}}
@@ -9,7 +13,7 @@
 {{- range hugo.Data.publications -}}
   {{- $topic := .name -}}
   {{- range .papers -}}
-    {{- $terms := slice .doi .arxiv .formerTitle .note .abstract (delimit .authors " ") (delimit .keywords " ") -}}
+    {{- $terms := slice .id .doi .arxiv .formerTitle .note .abstract (delimit .authors " ") (delimit .keywords " ") -}}
     {{- range .lean -}}
       {{- $terms = $terms | append "Lean" .theorem .declaration -}}
     {{- end -}}

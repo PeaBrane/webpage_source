@@ -8,9 +8,9 @@
   git pull --recurse-submodules
   git submodule update --init --recursive
   ```
-- Preview source changes locally with `hugo server -D`, then inspect the site at `http://localhost:1313/`.
-- Build production output with `hugo --minify`. This writes the generated site into `public/`.
-- The checked-in generated site was last built with Hugo 0.155.3. Check the installed Hugo version before rebuilding and review unexpected generated-file churn caused by version drift.
+- Preview source changes locally with `hugo server -D`, then inspect the site at `http://localhost:1313/`. The development config isolates preview output in `resources/preview/`.
+- Check `hugo version` before rebuilding. The site was last built with Hugo 0.170.1.
+- Check `git -C public status --short` before a production build. With a clean generated-site checkout, run `hugo --minify --cleanDestinationDir` to remove stale output, then `node scripts/check-site.mjs`. Keep legacy downloads in source or Hugo mounts so a fresh build reproduces them.
 - Before committing, inspect both repositories:
   ```bash
   git status --short

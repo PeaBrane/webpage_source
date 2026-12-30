@@ -1,0 +1,16 @@
+{{- $papers := newScratch -}}
+{{- $subjects := newScratch -}}
+{{- $related := newScratch -}}
+{{- $order := 0 -}}
+{{- range $group := hugo.Data.publications -}}
+  {{- range $group.papers -}}
+    {{- $papers.Set .id (dict "title" .title "page" .page "order" $order "keywords" (apply .keywords "lower" ".")) -}}
+    {{- $subjects.Add $group.id (slice .id) -}}
+    {{- if .related -}}
+      {{- $related.Add .id (slice .related.id) -}}
+      {{- $related.Add .related.id (slice .id) -}}
+    {{- end -}}
+    {{- $order = add $order 1 -}}
+  {{- end -}}
+{{- end -}}
+{{- return dict "papers" $papers.Values "subjects" $subjects.Values "related" $related.Values -}}

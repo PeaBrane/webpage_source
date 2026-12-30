@@ -1,7 +1,7 @@
-{{- /* The publications section keeps papers out of the general RSS feed. Include them here. */ -}}
+{{- /* The CV and papers are kept out of the general RSS feed. */ -}}
 {{- $catalog := site.GetPage "/publications" -}}
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  {{- range union .Data.Pages $catalog.RegularPages }}
+  {{- range union .Data.Pages $catalog.RegularPages | append (site.GetPage "/cv") }}
   <url>
     <loc>{{ .Permalink }}</loc>
     {{- if and (not .Params.paper) (not .Lastmod.IsZero) }}

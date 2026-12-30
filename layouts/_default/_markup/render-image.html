@@ -1,0 +1,21 @@
+{{- $image := false -}}
+{{- if strings.HasPrefix .Destination "/img/" -}}
+  {{- $image = resources.Get (strings.TrimPrefix "/" .Destination) -}}
+{{- end -}}
+{{- with $image -}}
+  {{- $sources := slice -}}
+  {{- range slice 480 720 1080 1440 -}}
+    {{- if le . $image.Width -}}
+      {{- $preview := $image.Resize (printf "%dx webp q85" .) -}}
+      {{- $sources = $sources | append (printf "%s %dw" $preview.RelPermalink .) -}}
+    {{- end -}}
+  {{- end -}}
+  <picture>
+    <source type="image/webp" srcset="{{ delimit $sources ", " }}" sizes="(min-width: 768px) 720px, 100vw">
+    <img src="{{ $.Destination }}" width="{{ .Width }}" height="{{ .Height }}"
+         style="height:auto" loading="lazy" decoding="async" alt="{{ $.PlainText }}"
+         {{- with $.Title }} title="{{ . }}"{{ end }}>
+  </picture>
+{{- else -}}
+  {{- partial "papermod-image.html" . -}}
+{{- end -}}

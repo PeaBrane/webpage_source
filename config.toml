@@ -15,6 +15,22 @@ locale = "en"
 [[module.mounts]]
   source = "themes/PaperMod/layouts/partials/templates/schema_json.html"
   target = "layouts/partials/papermod-schema.html"
+[[module.mounts]]
+  source = "themes/PaperMod/layouts/_default/_markup/render-image.html"
+  target = "layouts/partials/papermod-image.html"
+[[module.mounts]]
+  source = "static"
+  target = "static"
+[[module.mounts]]
+  source = "static/cv/pei_cv.pdf"
+  target = "static/pei_cv.pdf"
+[[module.mounts]]
+  source = "assets"
+  target = "assets"
+[[module.mounts]]
+  source = "static/img"
+  target = "assets/img"
+  files = ["post/dynosim-*.png", "poems/leaves.jpg"]
 
 [pagination]
   pagerSize = 10

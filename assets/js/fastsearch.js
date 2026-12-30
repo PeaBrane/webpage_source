@@ -3,20 +3,17 @@ const input = document.getElementById('searchInput');
 const results = document.getElementById('searchResults');
 const box = document.getElementById('searchbox');
 const statusLine = document.getElementById('search-status');
+const more = document.getElementById('search-more');
 const sections = { post: 'Project', comps: 'Music', poems: 'Poem', publications: 'Math Phys Corner', cv: 'CV' };
-let engine;
+const batchSize = 20;
+let search;
+let timer;
+let matches = [];
 
-function render() {
-    const query = input.value.trim();
-    results.replaceChildren();
-    if (!engine) return;
-    statusLine.textContent = '';
-    if (!query) return;
-
-    const matches = engine.search(query);
-    statusLine.textContent = matches.length === 0 ? 'No results found.' :
-        matches.length === 1 ? '1 result' : matches.length + ' results';
-    for (const { item } of matches) {
+function showBatch() {
+    const start = results.childElementCount;
+    const batch = document.createDocumentFragment();
+    for (const item of matches.slice(start, start + batchSize)) {
         const row = document.createElement('li');
         const label = document.createElement('span');
         label.className = 'result-type';
@@ -28,8 +25,22 @@ function render() {
         link.href = item.permalink;
         link.append(label, item.title);
         row.append(link);
-        results.append(row);
+        batch.append(row);
     }
+    results.append(batch);
+    more.hidden = results.childElementCount >= matches.length;
+}
+
+function render() {
+    clearTimeout(timer);
+    timer = undefined;
+    if (!search) return;
+    const query = input.value.trim().replace(/^(?:https?:\/\/(?:dx\.)?doi\.org\/|doi:\s*)/i, '');
+    matches = query ? search(query) : [];
+    statusLine.textContent = !query ? '' : matches.length === 0 ? 'No results found.' :
+        matches.length === 1 ? '1 result' : matches.length + ' results';
+    results.replaceChildren();
+    showBatch();
 }
 
 function loadIndex() {
@@ -39,17 +50,38 @@ function loadIndex() {
             return response.json();
         })
         .then(data => {
-            engine = new Fuse(data, {
-                threshold: 0.4,
+            const engine = new Fuse(data, {
+                threshold: 0.18,
                 ignoreLocation: true,
-                keys: ['title', 'permalink', 'summary', 'content']
+                keys: ['title', 'tags', 'summary', 'content']
             });
+            search = query => {
+                // Fuzzy matching would return hundreds of near-identical Zenodo identifiers.
+                if (/^10\.\d{4,9}\/\S+$/.test(query)) {
+                    const doi = query.toLowerCase();
+                    return data.filter(item => item.kind === 'paper' && item.content.toLowerCase().includes(doi));
+                }
+                return engine.search(query).map(match => match.item);
+            };
             render();
         })
         .catch(() => { statusLine.textContent = 'Search is unavailable. Reload the page to try again.'; });
 }
-input.addEventListener('input', render);
+input.addEventListener('input', event => {
+    clearTimeout(timer);
+    timer = undefined;
+    if (!search || event.isComposing) return;
+    if (!input.value.trim()) return render();
+    more.hidden = true;
+    timer = setTimeout(render, 120);
+});
+more.addEventListener('click', () => {
+    const start = results.childElementCount;
+    showBatch();
+    results.children[start].firstElementChild.focus();
+});
 box.addEventListener('keydown', event => {
+    if (event.isComposing) return;
     if (event.key === 'Escape') {
         input.value = '';
         render();
@@ -57,7 +89,9 @@ box.addEventListener('keydown', event => {
         return;
     }
     if (event.key !== 'ArrowDown' && event.key !== 'ArrowUp') return;
+    if (timer) render();
     const links = [input, ...results.querySelectorAll('a')];
+    if (!more.hidden) links.push(more);
     const index = links.indexOf(document.activeElement);
     if (index === -1) return;
     event.preventDefault();

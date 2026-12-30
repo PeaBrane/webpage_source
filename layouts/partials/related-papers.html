@@ -1,22 +1,21 @@
 {{- $paper := .Params.paper -}}
-{{- $keywords := apply $paper.keywords "lower" "." -}}
+{{- $index := partialCached "paper-index.html" site -}}
+{{- $keywords := (index $index.papers $paper.id).keywords -}}
+{{- $related := index $index.related $paper.id | default slice -}}
+{{- $candidates := union (index $index.subjects .Params.subjectid) $related -}}
 {{- $matches := slice -}}
-{{- range $group := hugo.Data.publications -}}
-  {{- range $other := $group.papers -}}
-    {{- if ne $other.id $paper.id -}}
-      {{- $score := 0 -}}
-      {{- if or (eq $paper.related.id $other.id) (eq $other.related.id $paper.id) -}}
-        {{- $score = 100 -}}
-        {{- if and (eq $paper.related.id $other.id) (ge (len (where $matches "score" 100)) 3) -}}
-          {{- $score = 101 -}}
-        {{- end -}}
-      {{- else if eq $group.id $.Params.subjectid -}}
-        {{- $score = len (intersect $keywords (apply $other.keywords "lower" ".")) -}}
-      {{- end -}}
-      {{- if ge $score 2 -}}
-        {{- $matches = $matches | append (dict "score" $score "page" $other.page "title" $other.title) -}}
-      {{- end -}}
-    {{- end -}}
+{{- range $id := $candidates -}}
+  {{- if eq $id $paper.id }}{{ continue }}{{ end -}}
+  {{- $other := index $index.papers $id -}}
+  {{- $score := len (intersect $keywords $other.keywords) -}}
+  {{- if in $related $id }}{{ $score = 100 }}{{ end -}}
+  {{- if ge $score 2 -}}
+    {{- $matches = $matches | append (dict "score" $score "id" $id "order" $other.order "page" $other.page "title" $other.title) -}}
   {{- end -}}
 {{- end -}}
-{{- return first 3 (sort $matches "score" "desc") -}}
+{{- /* Keep catalog order for ties and always include the author's explicit link. */ -}}
+{{- $top := first 3 (sort (sort $matches "order") "score" "desc") -}}
+{{- if and $paper.related (not (where $top "id" $paper.related.id)) -}}
+  {{- $top = (where $matches "id" $paper.related.id) | append (first 2 $top) -}}
+{{- end -}}
+{{- return $top -}}

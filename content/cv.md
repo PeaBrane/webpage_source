@@ -4,6 +4,8 @@ layout = "directory"
 kicker = "Experience"
 description = "I try to be learnt."
 pdf = "/cv/pei_cv.pdf"
+[build]
+  list = "never"
 +++
 
 ## Experience
