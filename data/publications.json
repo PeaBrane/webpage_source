@@ -4,6 +4,56 @@
     "name": "Potts models & random clusters",
     "papers": [
       {
+        "id": "percolation-sewing-operators",
+        "title": "Sewing operators and the genus of critical percolation states",
+        "date": "2026-12-29",
+        "note": "Separate disk observations with crossing data and wires suffice to close a handle. At any prescribed finite cutoff, two surfaces of the same genus can detect each other while escaping every lower-genus test through that cutoff.",
+        "pdf": "/files/papers/pei-2026-percolation-sewing-operators.pdf",
+        "page": "/files/papers/percolation-sewing-operators.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "Which observations on the circles of a cut determine the cluster densities after sewing? For critical triangular site percolation, we construct real analytic operators for inserting parametrized annuli. Their derivatives realize the Virasoro modes between positive collars. We then show how to close a handle using separate disk observations that include local crossing events and wired terminals. With ordinary marks alone we obtain a genus hierarchy. For each positive genus we exhibit two fixed surfaces of that genus. For any prescribed finite cutoff, finite real combinations of ordinary tests on these surfaces can be chosen to vanish through that order against all partners of lower genus while retaining a nonzero mutual coefficient. We bound the required number of handles from below as a function of the order and give exact thresholds for a separate model of observations on finite crossing records.",
+        "keywords": [
+          "percolation",
+          "sewing",
+          "Virasoro algebra",
+          "Riemann surfaces",
+          "topology"
+        ],
+        "related": {
+          "id": "percolation-hidden-states",
+          "label": "Conformal symmetry and states invisible to disks in critical percolation"
+        },
+        "version": "v1",
+        "doi": "10.5281/zenodo.25773159"
+      },
+      {
+        "id": "percolation-logarithmic-stress",
+        "title": "Radial series and the logarithmic stress partner in critical percolation",
+        "date": "2026-12-29",
+        "note": "A four-switch annulus calculation gives the logarithmic coupling b = −5 for the stress partner of private cluster measurements on compact surfaces. The radial orders are rational.",
+        "pdf": "/files/papers/pei-2026-percolation-logarithmic-stress.pdf",
+        "page": "/files/papers/percolation-logarithmic-stress.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "In critical triangular site percolation we determine the logarithmic term at radial order two and spin two across a separating circle. When the marked clusters on each side are required to stay distinct from those on the other side, the coefficient factors through the two stress variations, with constant \\(2/5\\). This gives the bulk coupling \\(b=-5\\) on the full private coefficient space, with arbitrary genus on both sides. The proof uses a four-switch boundary equation at the percolation parameter. We also show that the radial orders on finite sewing graphs are rational, bound the logarithmic degrees, and estimate the error from a sharp truncation during degeneration. We prove absolute convergence with a bounded number of switches and give a count-dependent bound for distinct connections across the annulus.",
+        "keywords": [
+          "percolation",
+          "logarithmic conformal field theory",
+          "annuli",
+          "Virasoro algebra",
+          "Riemann surfaces"
+        ],
+        "related": {
+          "id": "percolation-hidden-states",
+          "label": "Conformal symmetry and states invisible to disks in critical percolation"
+        },
+        "version": "v1",
+        "doi": "10.5281/zenodo.25773157"
+      },
+      {
         "id": "percolation-hidden-states",
         "title": "Conformal symmetry and states invisible to disks in critical percolation",
         "date": "2026-12-29",
