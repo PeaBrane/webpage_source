@@ -4,6 +4,32 @@
     "name": "Potts models & random clusters",
     "papers": [
       {
+        "id": "percolation-scaling-winding",
+        "title": "Scaling fields and winding in critical percolation",
+        "date": "2026-12-29",
+        "note": "A recurrence at one scale detects finite spectral support when radial propagation is compact. Two marked sites on a triangular torus show why recording relative winding rules out this compactness in a bounded realization.",
+        "pdf": "/files/papers/pei-2026-percolation-scaling-winding.pdf",
+        "page": "/files/papers/percolation-scaling-winding.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "What does a positive annulus allow us to recover about a field? For a strongly continuous semigroup compact at positive times, we characterize the linear responses on the union of its positive-time ranges whose dilates span a finite-dimensional space. A recurrence at one positive step with nonzero constant term forces a unique continuous extension supported on finitely many spectral blocks. Applied to the radial realization of ordinary critical percolation connectivities, this gives a converse test for scaling fields. We then retain the winding classes of all open walks between two marked sites on a triangular torus. In any bounded realization of the specified measurements, a full turn contains a complemented bilateral shift, and inserting any positive integer number of fixed collars fails to be weakly compact. The obstruction already holds at fine mesh and passes to coordinatewise subsequential limits.",
+        "keywords": [
+          "critical percolation",
+          "winding",
+          "Riemann surfaces",
+          "conformal field theory",
+          "compact semigroups",
+          "Dehn twists"
+        ],
+        "related": {
+          "id": "percolation-disk-states",
+          "label": "Disk states and radial convergence for percolation on Riemann surfaces"
+        },
+        "version": "v1",
+        "doi": "10.5281/zenodo.25778085"
+      },
+      {
         "id": "percolation-sewing-operators",
         "title": "Sewing operators and the genus of critical percolation states",
         "date": "2026-12-29",
