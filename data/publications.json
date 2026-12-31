@@ -52,7 +52,13 @@
           "label": "Conformal symmetry and states invisible to disks in critical percolation"
         },
         "version": "v1",
-        "doi": "10.5281/zenodo.25773159"
+        "doi": "10.5281/zenodo.25773159",
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.11710v1"
+          }
+        ]
       },
       {
         "id": "percolation-logarithmic-stress",
@@ -77,7 +83,13 @@
           "label": "Conformal symmetry and states invisible to disks in critical percolation"
         },
         "version": "v1",
-        "doi": "10.5281/zenodo.25773157"
+        "doi": "10.5281/zenodo.25773157",
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.11709v1"
+          }
+        ]
       },
       {
         "id": "percolation-hidden-states",
@@ -102,7 +114,13 @@
           "label": "Radial expansions for critical percolation on graphs of Riemann surfaces"
         },
         "version": "v1",
-        "doi": "10.5281/zenodo.25772893"
+        "doi": "10.5281/zenodo.25772893",
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.11708v1"
+          }
+        ]
       },
       {
         "id": "percolation-radial-sewing",
@@ -128,7 +146,13 @@
           "label": "Disk states and radial convergence for percolation on Riemann surfaces"
         },
         "version": "v1",
-        "doi": "10.5281/zenodo.25772599"
+        "doi": "10.5281/zenodo.25772599",
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.11711v1"
+          }
+        ]
       },
       {
         "id": "percolation-disk-states",
@@ -153,7 +177,13 @@
           "label": "Critical percolation on Riemann surfaces and the effect of a thin handle"
         },
         "version": "v1",
-        "doi": "10.5281/zenodo.25772370"
+        "doi": "10.5281/zenodo.25772370",
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.11712v1"
+          }
+        ]
       },
       {
         "id": "critical-percolation-riemann-surfaces",
@@ -178,7 +208,13 @@
           "label": "The conformal field theory of critical random-cluster connectivities"
         },
         "version": "v1",
-        "doi": "10.5281/zenodo.25772014"
+        "doi": "10.5281/zenodo.25772014",
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.11713v1"
+          }
+        ]
       },
       {
         "id": "vertex-disjoint-random-cluster-arms",
@@ -203,7 +239,13 @@
           "label": "The backbone exponent of planar random-cluster models"
         },
         "version": "v1",
-        "doi": "10.5281/zenodo.25765854"
+        "doi": "10.5281/zenodo.25765854",
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.11715v1"
+          }
+        ]
       },
       {
         "id": "four-state-line-energy",
@@ -228,7 +270,13 @@
           "label": "A lower bound on mixing in critical FK percolation at q = 4 from the six-vertex height"
         },
         "version": "v1",
-        "doi": "10.5281/zenodo.25765875"
+        "doi": "10.5281/zenodo.25765875",
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.11718v1"
+          }
+        ]
       },
       {
         "id": "wired-random-cluster-loops-jordan-domains",
@@ -253,7 +301,13 @@
           "label": "Critical random-cluster loops with free boundary conditions converge to nested CLE in Jordan domains"
         },
         "version": "v1",
-        "doi": "10.5281/zenodo.25765816"
+        "doi": "10.5281/zenodo.25765816",
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.11726v1"
+          }
+        ]
       },
       {
         "id": "partition-zeros-one-equilibrium-sample",
@@ -1888,7 +1942,13 @@
           "label": "Ground-state queries and critical droplets in the Gaussian Edwards-Anderson model"
         },
         "version": "v1",
-        "doi": "10.5281/zenodo.25768670"
+        "doi": "10.5281/zenodo.25768670",
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.11722v1"
+          }
+        ]
       },
       {
         "id": "ground-pattern-noise",
@@ -1913,7 +1973,13 @@
           "label": "Link overlap under vanishing disorder noise in the Edwards-Anderson model"
         },
         "version": "v1",
-        "doi": "10.5281/zenodo.25768625"
+        "doi": "10.5281/zenodo.25768625",
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.11727v1"
+          }
+        ]
       },
       {
         "id": "overlap-equilibrium-relaxation",
@@ -1939,7 +2005,13 @@
           "label": "Spin-glass order and percolation of two-replica clusters in the half-plane"
         },
         "version": "v1",
-        "doi": "10.5281/zenodo.25768529"
+        "doi": "10.5281/zenodo.25768529",
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.11723v1"
+          }
+        ]
       },
       {
         "id": "empirical-ground-pairs",
@@ -1965,7 +2037,13 @@
           "label": "A unique stationary law for the couplings and one spin sample in the Edwards-Anderson model"
         },
         "version": "v1",
-        "doi": "10.5281/zenodo.25768469"
+        "doi": "10.5281/zenodo.25768469",
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.11720v1"
+          }
+        ]
       },
       {
         "id": "cayley-prediction",
@@ -1992,7 +2070,13 @@
         "related": {
           "id": "sparse-glass",
           "label": "Spin-glass order on sparse graphs of growing girth"
-        }
+        },
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.11716v1"
+          }
+        ]
       },
       {
         "id": "zenodo-25596361",
@@ -2515,6 +2599,12 @@
           "link overlap",
           "Gaussian Riesz transform",
           "resampling"
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.11731v1"
+          }
         ]
       },
       {
@@ -3665,6 +3755,10 @@
           {
             "label": "Zenodo v1",
             "url": "https://doi.org/10.5281/zenodo.25017075"
+          },
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.11729v1"
           }
         ],
         "page": "/files/papers/spin-glass-order-for-j-couplings-on-migdal-kadanoff-lattices-with-many-branches.html",
@@ -4148,7 +4242,13 @@
           "label": "Gibbs states of Ising models with random ferromagnetic couplings"
         },
         "version": "v1",
-        "doi": "10.5281/zenodo.25768733"
+        "doi": "10.5281/zenodo.25768733",
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.11721v1"
+          }
+        ]
       },
       {
         "id": "dense-loops-resampling",
@@ -4174,7 +4274,13 @@
           "label": "A positive kernel for four-point FK-Ising connectivities"
         },
         "version": "v1",
-        "doi": "10.5281/zenodo.25768515"
+        "doi": "10.5281/zenodo.25768515",
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.11719v1"
+          }
+        ]
       },
       {
         "id": "ashkin-teller-single-spin",
@@ -4199,7 +4305,13 @@
           "label": "The polarization exponent on the critical Ashkin-Teller line"
         },
         "version": "v1",
-        "doi": "10.5281/zenodo.25765916"
+        "doi": "10.5281/zenodo.25765916",
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.11717v1"
+          }
+        ]
       },
       {
         "id": "zenodo-25636366",
@@ -5364,7 +5476,13 @@
           "label": "Detecting a local change of cluster weight at percolation"
         },
         "version": "v1",
-        "doi": "10.5281/zenodo.25768608"
+        "doi": "10.5281/zenodo.25768608",
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.11724v1"
+          }
+        ]
       },
       {
         "id": "zenodo-25628744",
@@ -6056,6 +6174,12 @@
           "weighted Cheeger constant",
           "weighted amenability",
           "Benjamini–Schramm inequality"
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.11736v1"
+          }
         ]
       },
       {
@@ -6651,6 +6775,12 @@
           "retrieval",
           "matrix products",
           "approximation error"
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.11734v1"
+          }
         ]
       },
       {
@@ -7351,6 +7481,10 @@
           {
             "label": "Code and results",
             "url": "https://github.com/PeaBrane/peapods/tree/a2d846ab266f3bdb8ed3fd0130047cad348b35ce/experiments/rattle/results"
+          },
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.11728v1"
           }
         ],
         "doi": "10.5281/zenodo.25581885",
@@ -7384,6 +7518,10 @@
           {
             "label": "Code and data",
             "url": "https://github.com/PeaBrane/peapods/tree/caf12c225750b796076741cb35a94e3da89a94ee/validation/fk_critical"
+          },
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.11732v1"
           }
         ],
         "doi": "10.5281/zenodo.25422945",
@@ -8060,6 +8198,10 @@
           {
             "label": "Zenodo v1",
             "url": "https://doi.org/10.5281/zenodo.25114549"
+          },
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.11735v1"
           }
         ],
         "page": "/files/papers/pspace-hardness-of-generalized-oware-with-zero-initial-scores.html",
@@ -8395,6 +8537,10 @@
           {
             "label": "Hexagon v1",
             "url": "https://hexagonmath.org/2612.08047v1"
+          },
+          {
+            "label": "ResearchGate",
+            "url": "https://www.researchgate.net/publication/420110533_Exterior_powers_of_semistable_Hermitian_lattices_of_rank_five"
           }
         ]
       },
