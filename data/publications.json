@@ -3161,6 +3161,25 @@
     "name": "Spin glasses & disorder",
     "papers": [
       {
+        "id": "power-law-spin-glass-order-on-positive-density-sets",
+        "title": "Power-law spin-glass order on positive-density sets without moment assumptions",
+        "date": "2026-12-31",
+        "note": "Low-temperature order survives any choice of a fixed positive fraction of sites in a free or periodic cube when d < α < 2d. The independent bond multipliers may have any fixed nonconstant real law.",
+        "pdf": "/files/papers/pei-2026-power-law-spin-glass-order-on-positive-density-sets.pdf",
+        "page": "/files/papers/power-law-spin-glass-order-on-positive-density-sets.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "Keep any fixed positive fraction of the sites in a free or periodic cube in dimension \\(d\\). Put independent Ising bonds \\(r^{-\\alpha/2}X\\) between retained sites at distance \\(r\\), with \\(d<\\alpha<2d\\). For any fixed nonconstant real law of the multipliers, the disorder average of the squared site overlap tends to one jointly as the side length and inverse temperature tend to infinity. The bound is uniform over the retained sets and arbitrary independent spin priors. It gives order at sufficiently low fixed temperature. We adapt Chan's one-dimensional argument to metric spaces with upper bounds on ball sizes and covering numbers. Averaging the loss over a whole scale permits arbitrarily sparse regions.",
+        "keywords": [
+          "Spin glasses",
+          "long-range interactions",
+          "site dilution",
+          "heavy tails",
+          "overlap"
+        ]
+      },
+      {
         "id": "zenodo-25549428",
         "title": "Upper Hessian edges near the ground state of spherical spin glasses with odd interactions",
         "authors": [
