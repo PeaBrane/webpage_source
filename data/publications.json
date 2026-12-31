@@ -3178,8 +3178,14 @@
           "heavy tails",
           "overlap"
         ],
-        "version": "v1",
-        "doi": "10.5281/zenodo.25830030"
+        "version": "v2",
+        "doi": "10.5281/zenodo.25842268",
+        "editions": [
+          {
+            "label": "Zenodo v1",
+            "url": "https://doi.org/10.5281/zenodo.25830030"
+          }
+        ]
       },
       {
         "id": "zenodo-25549428",
