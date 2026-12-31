@@ -3177,7 +3177,9 @@
           "site dilution",
           "heavy tails",
           "overlap"
-        ]
+        ],
+        "version": "v1",
+        "doi": "10.5281/zenodo.25830030"
       },
       {
         "id": "zenodo-25549428",
