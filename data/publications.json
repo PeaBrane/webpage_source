@@ -1940,7 +1940,9 @@
         "related": {
           "id": "a-continuum-of-pure-state-pairs-on-a-density-one-cubic-subgraph",
           "label": "A continuum of pure-state pairs on a density-one subgraph of the cubic lattice"
-        }
+        },
+        "version": "v1",
+        "doi": "10.5281/zenodo.25875646"
       },
       {
         "id": "a-continuum-of-pure-state-pairs-on-a-density-one-cubic-subgraph",
@@ -1963,7 +1965,9 @@
         "related": {
           "id": "prescribing-spin-glass-overlap-laws-on-induced-subgraphs-of-z3",
           "label": "Prescribing spin-glass overlap laws on induced subgraphs of ℤ³"
-        }
+        },
+        "version": "v1",
+        "doi": "10.5281/zenodo.25875612"
       },
       {
         "id": "positive-temperature-spin-glass-order-on-induced-subgraphs-of-z3",
@@ -3278,7 +3282,9 @@
         "related": {
           "id": "power-law-spin-glass-order-on-positive-density-sets",
           "label": "Power-law spin-glass order on positive-density sets without moment assumptions"
-        }
+        },
+        "version": "v1",
+        "doi": "10.5281/zenodo.25875558"
       },
       {
         "id": "power-law-spin-glass-order-on-positive-density-sets",
