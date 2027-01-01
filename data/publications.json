@@ -1920,6 +1920,52 @@
     "name": "Edwards–Anderson model",
     "papers": [
       {
+        "id": "prescribing-spin-glass-overlap-laws-on-induced-subgraphs-of-z3",
+        "title": "Prescribing spin-glass overlap laws on induced subgraphs of ℤ³",
+        "date": "2027-01-01",
+        "note": "Sparse site additions on induced cubic subgraphs control the overlap law at low temperature. Selected limits have smooth densities for every finite set of overlaps and violate absolute ultrametricity.",
+        "pdf": "/files/papers/pei-2027-prescribing-spin-glass-overlap-laws-on-induced-subgraphs-of-z3.pdf",
+        "page": "/files/papers/prescribing-spin-glass-overlap-laws-on-induced-subgraphs-of-z3.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "We study site overlaps of independent replicas in the zero-field Edwards-Anderson model with independent standard Gaussian bonds and free boundaries. On connected induced subgraphs of the cubic lattice, adding arbitrarily sparse sets of sites can bring the thermal overlap array close to any weighted sum of independent replica sign products with nonnegative weights of total mass at most one. We count every site. For any prescribed accuracy, at every sufficiently low fixed positive temperature a finite list of additions works simultaneously for all targets with high probability over the bonds. The mean error per pair is controlled uniformly in the number of replicas. Along the selected sequences, every limit of the disorder-averaged laws has smooth densities in each finite set of off-diagonal coordinates. The same holds almost surely under every distributional limit of the random laws. Thus the absolute overlaps of three replicas are almost surely distinct in the limit. The thermal variance of the absolute overlap can be made arbitrarily close to \\(1/4\\). For any small \\(\\eta>0\\) the two smallest absolute overlaps can differ by at least \\(1/2-\\eta\\) with thermal probability at least \\(3/8-\\eta\\). We control the weights by dividing large ordered blocks into groups and obtain smoothness from many smaller groups. One deterministic non-Følner exhaustion almost surely has a connected family of smooth subsequential overlap laws and also the point mass at the zero array.",
+        "keywords": [
+          "Edwards-Anderson model",
+          "site overlap",
+          "ultrametricity",
+          "thermal fluctuations",
+          "site dilution"
+        ],
+        "related": {
+          "id": "a-continuum-of-pure-state-pairs-on-a-density-one-cubic-subgraph",
+          "label": "A continuum of pure-state pairs on a density-one subgraph of the cubic lattice"
+        }
+      },
+      {
+        "id": "a-continuum-of-pure-state-pairs-on-a-density-one-cubic-subgraph",
+        "title": "A continuum of pure-state pairs on a density-one subgraph of the cubic lattice",
+        "date": "2027-01-01",
+        "note": "A one-ended induced subgraph of the cubic lattice has density one and a continuum of pure-state pairs at positive temperature with Gaussian bonds. Adding widely separated sites of zero density restores uniqueness.",
+        "pdf": "/files/papers/pei-2027-a-continuum-of-pure-state-pairs-on-a-density-one-cubic-subgraph.pdf",
+        "page": "/files/papers/a-continuum-of-pure-state-pairs-on-a-density-one-cubic-subgraph.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "We construct a deterministic one-ended induced subgraph of the cubic lattice with density one uniformly over translates. At a fixed positive temperature the zero-field Edwards-Anderson model with independent standard Gaussian bonds on this graph almost surely has a Cantor set of pure states. At every site the absolute mean spin is positive and distinguishes all members of the set. For blocks of any fixed size, the total variation diameter of the marginals of all Gibbs states has vanishing spatial average, almost surely in centered cubes and in expectation uniformly over translates. Inserting a set of degree-two sites of zero density gives a graph with a unique Gibbs state at the same temperature and with all old bonds retained. For any prescribed minimum separation of the insertions, the graphs can be chosen at each sufficiently low positive temperature. Infinitely many paths connect each of countably many ordered pieces to a common background. Their effective interactions are absolutely summable. We use finite changes of the Gaussian bonds to detect the choice of a distant pure state at a given spin.",
+        "keywords": [
+          "Edwards-Anderson model",
+          "pure states",
+          "spin glass",
+          "Gibbs measures",
+          "site dilution"
+        ],
+        "related": {
+          "id": "prescribing-spin-glass-overlap-laws-on-induced-subgraphs-of-z3",
+          "label": "Prescribing spin-glass overlap laws on induced subgraphs of ℤ³"
+        }
+      },
+      {
         "id": "positive-temperature-spin-glass-order-on-induced-subgraphs-of-z3",
         "title": "Positive-temperature spin-glass order on induced subgraphs of ℤ³",
         "date": "2026-12-31",
@@ -3210,6 +3256,30 @@
     "id": "glass",
     "name": "Spin glasses & disorder",
     "papers": [
+      {
+        "id": "pure-state-freezing-in-power-law-spin-glasses",
+        "title": "High-temperature uniqueness under bond resampling and pure-state freezing in power-law spin glasses",
+        "date": "2027-01-01",
+        "note": "For centered power-law bonds with finite d/s moment and d/2 < s < d, high temperature gives a unique law under bond resampling. At low temperature almost every pure component of each stationary law in this class freezes. This includes fair signs.",
+        "pdf": "/files/papers/pei-2027-pure-state-freezing-in-power-law-spin-glasses.pdf",
+        "page": "/files/papers/pure-state-freezing-in-power-law-spin-glasses.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "Consider the zero-field Ising spin glass on \\(\\mathbb{Z}^d\\) with bonds \\(|x-y|^{-s}X_{xy}\\), where \\(d/2<s<d\\) and the multipliers are centered, nonconstant and i.i.d. with finite \\(d/s\\) moment. We study random Gibbs measures whose joint law with the disorder is preserved by resampling finitely many bonds and reweighting the spins accordingly. At high temperature this law is unique and selects a pure spin-flip invariant state. At low temperature, for every stationary law in this class, almost every pure component has a spatial mean squared local magnetization at least \\(1-K(\\log\\beta)^{-1/4}\\), where \\(\\beta\\) is the inverse temperature. Two replicas from that component have overlap converging almost surely to the same spatial mean. Both conclusions allow independent stationary ergodic site dilution of positive density. We work with distance-ordered local fields, for which the moment condition is necessary. A forest estimate controls the effect of distant boundaries at high temperature. At low temperature we use a finite-volume overlap bound with arbitrary independent spin weights and show how to apply it to a restriction of the pure-state decomposition.",
+        "keywords": [
+          "Spin glasses",
+          "long-range interactions",
+          "pure states",
+          "Gibbs measures",
+          "site dilution",
+          "heavy tails"
+        ],
+        "related": {
+          "id": "power-law-spin-glass-order-on-positive-density-sets",
+          "label": "Power-law spin-glass order on positive-density sets without moment assumptions"
+        }
+      },
       {
         "id": "power-law-spin-glass-order-on-positive-density-sets",
         "title": "Power-law spin-glass order on positive-density sets without moment assumptions",
