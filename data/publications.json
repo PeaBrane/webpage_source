@@ -1920,6 +1920,56 @@
     "name": "Edwards–Anderson model",
     "papers": [
       {
+        "id": "positive-temperature-spin-glass-order-on-induced-subgraphs-of-z3",
+        "title": "Positive-temperature spin-glass order on induced subgraphs of ℤ³",
+        "date": "2026-12-31",
+        "note": "Selected sites of the cubic lattice sustain spin-glass order at positive temperature. The graphs have cubic volume growth at every site, and a stationary random construction breaks spin-flip symmetry almost surely.",
+        "pdf": "/files/papers/pei-2026-positive-temperature-spin-glass-order-on-induced-subgraphs-of-z3.pdf",
+        "page": "/files/papers/positive-temperature-spin-glass-order-on-induced-subgraphs-of-z3.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "We choose sites of the cubic lattice and keep every nearest-neighbor bond between them. On these induced graphs we study the zero-field Edwards-Anderson model with independent standard Gaussian bonds and free boundaries. For each \\(0<\\eta<1\\), at one fixed positive temperature, the mean squared overlap of two replicas is at least \\(1-\\eta\\) along a sequence of growing finite connected graphs. The overlap counts every spin. The graphs have maximum degree three and intrinsic balls of volume comparable to \\(r^3\\) at every center up to the diameter. At the same temperature we obtain a stationary ergodic law of connected induced subgraphs of positive density with almost sure spin-flip symmetry breaking. The construction routes spin systems through the gaps between smaller cubes. Contacts sample designated face sites. We show that permuting the smaller cubes makes a face representative of the bulk, with a summable mean error even after imposing the contacts needed at larger scales.",
+        "keywords": [
+          "Edwards-Anderson model",
+          "site overlap",
+          "cubic growth",
+          "spin-flip symmetry",
+          "site dilution"
+        ],
+        "version": "v1",
+        "doi": "10.5281/zenodo.25860278",
+        "related": {
+          "id": "arbitrarily-sparse-perturbations-can-destroy-spin-glass-order",
+          "label": "Arbitrarily sparse perturbations can destroy spin-glass order"
+        }
+      },
+      {
+        "id": "arbitrarily-sparse-perturbations-can-destroy-spin-glass-order",
+        "title": "Arbitrarily sparse perturbations can destroy spin-glass order",
+        "date": "2026-12-31",
+        "note": "Adding widely separated sites can drive the mean squared overlap from near one to zero while keeping every old bond. Any diverging allowance for the number of additions suffices. A bounded allowance cannot do this.",
+        "pdf": "/files/papers/pei-2026-arbitrarily-sparse-perturbations-can-destroy-spin-glass-order.pdf",
+        "page": "/files/papers/arbitrarily-sparse-perturbations-can-destroy-spin-glass-order.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "Consider the zero-field Gaussian Edwards-Anderson model on finite induced subgraphs of the cubic lattice with free boundaries. Given \\(0<\\eta<1\\), at every sufficiently low fixed positive temperature we construct pairs in which adding sites takes the disorder-averaged squared site overlap from at least \\(1-\\eta\\) to a quantity tending to zero. For any function \\(f\\) tending to infinity we can add at most \\(f(N)\\) sites to an \\(N\\)-site graph along a sequence of sizes tending to infinity. A bounded allowance cannot produce this change. Both graphs are connected, have maximum degree three and occupy a positive fraction of a common cube with uniformly bounded holes. The added sites have degree two and their minimum separation tends to infinity. All old bonds are retained. Completing a loop with one site lowers the disorder average of its squared terminal correlation at low temperature. Long chains of such loops control whether the overlaps of large blocks agree in sign. In a separate infinite construction, at any prescribed fixed minimum separation and sufficiently low positive temperature, the smaller graph breaks spin-flip symmetry and the larger one has a unique Gibbs state almost surely.",
+        "keywords": [
+          "Edwards-Anderson model",
+          "spin glass",
+          "site overlap",
+          "induced subgraphs",
+          "Gibbs uniqueness"
+        ],
+        "version": "v1",
+        "doi": "10.5281/zenodo.25860300",
+        "related": {
+          "id": "positive-temperature-spin-glass-order-on-induced-subgraphs-of-z3",
+          "label": "Positive-temperature spin-glass order on induced subgraphs of ℤ³"
+        }
+      },
+      {
         "id": "ground-pair-transport",
         "title": "Reversing a ground-state bond by distant perturbations in the Gaussian Edwards-Anderson model",
         "date": "2026-12-29",
