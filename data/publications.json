@@ -4406,7 +4406,7 @@
         "id": "the-yang-mills-mass-gap-in-a-small-box",
         "title": "The Yang–Mills mass gap in a small box: Four-dimensional SU(2) on T³ × ℝ at weak coupling",
         "date": "2027-01-01",
-        "note": "For weakly coupled SU(2) in a small periodic box, one-step estimates on cubes give a mass gap uniform in the lattice spacing. Winding loops exhibit three independent states above the vacuum.",
+        "note": "Four-dimensional SU(2) Yang–Mills theory in a small periodic box at weak coupling has a mass gap uniform in the lattice spacing across all electric flux sectors. The proof uses corrected one-step estimates on cubes.",
         "pdf": "/files/papers/pei-2027-yang-mills-mass-gap-in-a-small-box.pdf",
         "page": "/files/papers/the-yang-mills-mass-gap-in-a-small-box.html",
         "authors": [
@@ -4422,8 +4422,9 @@
           "lattice gauge theory",
           "SU(2)"
         ],
-        "abstract": "We prove a mass gap uniform in the lattice spacing for four-dimensional SU(2) Yang–Mills theory in a small periodic box at weak coupling, assuming one-step renormalization estimates on cubes. The bound holds on the full gauge-invariant space, across all electric flux sectors. We compare Wilson partition functions at different time periods using a single bare coupling. Decomposing the time circle at successive returns to regular blocks isolates the leading pole of the generating function of the transfer traces. Along a subsequence the blocked fields converge on the infinite time axis. The limiting Hamiltonian has discrete spectrum and a unique vacuum. Winding loops give three mutually orthogonal states above the vacuum and place the first excitation below the inverse box size.",
-        "doi": "10.5281/zenodo.25884747"
+        "abstract": "We prove a mass gap uniform in the lattice spacing for four-dimensional SU(2) Yang–Mills theory in a small periodic box at weak coupling. The bound holds on the full gauge-invariant space, across all electric flux sectors. Using OpenAI’s one-step renormalization estimates on cubes in corrected form, we compare Wilson partition functions at different time periods with a single bare coupling. Cutting the time circle at successive returns to free blocks isolates the leading pole of the generating function of transfer traces. On the infinite time axis the blocked fields have a subsequential limit whose Hamiltonian has a unique vacuum and discrete spectrum. Winding loops give three mutually orthogonal states above the vacuum and place the first excitation below the inverse box size.",
+        "doi": "10.5281/zenodo.25884747",
+        "revised": true
       },
       {
         "id": "spherical-spins-infrared",
