@@ -1932,6 +1932,28 @@
     "name": "Edwards–Anderson model",
     "papers": [
       {
+        "id": "zenodo-25891643",
+        "title": "Lower tails of the spin-glass susceptibility in the Edwards–Anderson model",
+        "date": "2027-01-01",
+        "doi": "10.5281/zenodo.25891643",
+        "note": "For Gaussian Edwards–Anderson tori at every fixed positive temperature, the cost of a small mean squared overlap is at most of surface order at a fixed threshold. Near minimum susceptibility we obtain a uniform logarithmic asymptotic on bounded-degree graphs with positive edge density per site.",
+        "pdf": "/files/papers/25891643.pdf",
+        "version": "v1",
+        "page": "/files/papers/lower-tails-of-the-spin-glass-susceptibility-in-the-edwards-anderson-model.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "abstract": "How likely is a realization of the couplings for which two equilibrium replicas have small mean squared overlap? We consider the zero-field Edwards–Anderson model on a periodic box of side \\(L\\) in fixed dimension \\(d\\), with \\(N=L^d\\) sites, independent standard Gaussian bonds and fixed inverse temperature \\(\\beta>0\\). Write \\(\\chi\\) for \\(N\\) times the thermal mean squared overlap at fixed disorder. For \\(2\\le s\\le N\\) we prove that the probability of \\(\\chi\\le s\\) is at least \\(\\exp(-C N s^{-1/d})\\), with \\(C\\) depending only on \\(d\\) and \\(\\beta\\). At a fixed fraction of \\(N\\) the exponent in this lower bound is of surface order. The bound holds even after fixing the bonds inside a suitable partition into boxes. We obtain it by changing the crossing bonds collectively, using the gradient of the log partition function. As \\(s\\) decreases to the minimum value \\(1\\), we give a separate asymptotic formula for the logarithm of the probability, uniform over bounded-degree graphs with a positive density of edges.",
+        "keywords": [
+          "Edwards-Anderson model",
+          "spin-glass susceptibility",
+          "replica overlap",
+          "sample-to-sample fluctuations",
+          "Gaussian disorder",
+          "inverse Ising problem"
+        ]
+      },
+      {
         "id": "prescribing-spin-glass-overlap-laws-on-induced-subgraphs-of-z3",
         "title": "Prescribing spin-glass overlap laws on induced subgraphs of ℤ³",
         "date": "2027-01-01",
