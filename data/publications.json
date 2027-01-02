@@ -27,7 +27,13 @@
           "label": "Disk states and radial convergence for percolation on Riemann surfaces"
         },
         "version": "v1",
-        "doi": "10.5281/zenodo.25778085"
+        "doi": "10.5281/zenodo.25778085",
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.13045v1"
+          }
+        ]
       },
       {
         "id": "percolation-sewing-operators",
@@ -1519,6 +1525,12 @@
           "boundary contact",
           "loop ensembles",
           "crossing estimates"
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.13046v1"
+          }
         ]
       },
       {
@@ -2719,6 +2731,10 @@
           {
             "label": "Zenodo v1",
             "url": "https://doi.org/10.5281/zenodo.25115820"
+          },
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.13048v1"
           }
         ],
         "page": "/files/papers/signed-and-unsigned-contacts-between-blue-clusters-in-the-two-dimensional-edwards-anderson-model.html",
@@ -3075,6 +3091,10 @@
           {
             "label": "alphaXiv",
             "url": "https://www.alphaxiv.org/abs/2611.pseudo-rungs-domain-walls-ground-states"
+          },
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.13050v1"
           }
         ],
         "page": "/files/papers/pseudo-rungs-on-a-single-domain-wall-and-other-results-on-two-dimensional-edwards-anderson-ground-states.html",
@@ -3202,6 +3222,10 @@
           {
             "label": "alphaXiv",
             "url": "https://www.alphaxiv.org/abs/2611.edwards-anderson-square-lattice-order"
+          },
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.13055v1"
           }
         ],
         "page": "/files/papers/a-computer-assisted-sufficient-condition-for-edwards-anderson-order-in-the-square-lattice-j-model.html",
@@ -3365,7 +3389,13 @@
           "label": "Joint concavity of Gaussian spin glass pressure"
         },
         "doi": "10.5281/zenodo.25545356",
-        "pdf": "/files/papers/25545356.pdf"
+        "pdf": "/files/papers/25545356.pdf",
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.13052v1"
+          }
+        ]
       },
       {
         "id": "zenodo-25537333",
@@ -5175,6 +5205,12 @@
           "monotonicity",
           "counterexample",
           "exact certificate"
+        ],
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.13054v1"
+          }
         ]
       },
       {
@@ -5245,6 +5281,10 @@
           {
             "label": "Zenodo v1",
             "url": "https://doi.org/10.5281/zenodo.25026032"
+          },
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.13058v1"
           }
         ],
         "page": "/files/papers/parity-quotients-for-two-square-ice-heights.html",
@@ -5844,7 +5884,13 @@
           "Thouless effect"
         ],
         "version": "v1",
-        "doi": "10.5281/zenodo.25583536"
+        "doi": "10.5281/zenodo.25583536",
+        "editions": [
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.13056v1"
+          }
+        ]
       },
       {
         "id": "zenodo-25582860",
@@ -6254,6 +6300,10 @@
           {
             "label": "Zenodo v1",
             "url": "https://doi.org/10.5281/zenodo.25004654"
+          },
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.13049v1"
           }
         ],
         "page": "/files/papers/plane-graphs-that-are-fragile-for-mirrors-at-every-p-below-1-2.html",
@@ -7725,6 +7775,10 @@
           {
             "label": "Code and data",
             "url": "https://github.com/PeaBrane/peapods/blob/caf12c225750b796076741cb35a94e3da89a94ee/validation/fk_critical/README.md"
+          },
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.13059v1"
           }
         ],
         "doi": "10.5281/zenodo.25422950",
@@ -9112,6 +9166,10 @@
           {
             "label": "Zenodo v1",
             "url": "https://doi.org/10.5281/zenodo.25027821"
+          },
+          {
+            "label": "Hexagon v1",
+            "url": "https://hexagonmath.org/2612.13047v1"
           }
         ],
         "page": "/files/papers/sharp-commutator-remainders-for-refined-bmv-word-means.html",
