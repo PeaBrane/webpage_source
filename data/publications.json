@@ -4373,6 +4373,29 @@
     "name": "Ising models & lattice fields",
     "papers": [
       {
+        "id": "the-yang-mills-mass-gap-in-a-small-box",
+        "title": "The Yang–Mills mass gap in a small box: Four-dimensional SU(2) on T³ × ℝ at weak coupling",
+        "date": "2027-01-01",
+        "note": "For weakly coupled SU(2) in a small periodic box, one-step estimates on cubes give a mass gap uniform in the lattice spacing. Winding loops exhibit three independent states above the vacuum.",
+        "pdf": "/files/papers/pei-2027-yang-mills-mass-gap-in-a-small-box.pdf",
+        "page": "/files/papers/the-yang-mills-mass-gap-in-a-small-box.html",
+        "authors": [
+          "Yan Ru Pei"
+        ],
+        "version": "v1",
+        "keywords": [
+          "Yang–Mills theory",
+          "Wilson action",
+          "spectral gap",
+          "finite volume",
+          "transfer operator",
+          "lattice gauge theory",
+          "SU(2)"
+        ],
+        "abstract": "We prove a mass gap uniform in the lattice spacing for four-dimensional SU(2) Yang–Mills theory in a small periodic box at weak coupling, assuming one-step renormalization estimates on cubes. The bound holds on the full gauge-invariant space, across all electric flux sectors. We compare Wilson partition functions at different time periods using a single bare coupling. Decomposing the time circle at successive returns to regular blocks isolates the leading pole of the generating function of the transfer traces. Along a subsequence the blocked fields converge on the infinite time axis. The limiting Hamiltonian has discrete spectrum and a unique vacuum. Winding loops give three mutually orthogonal states above the vacuum and place the first excitation below the inverse box size.",
+        "doi": "10.5281/zenodo.25884747"
+      },
+      {
         "id": "spherical-spins-infrared",
         "title": "Spin waves and replica twists on cubic tori without reflection positivity",
         "date": "2026-12-29",
