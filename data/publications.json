@@ -9354,7 +9354,7 @@
         "authors": [
           "Yan Ru Pei"
         ],
-        "note": "Six graduate lectures follow a single Gaussian bond from gauge symmetry and pressure comparisons to replica prediction and the uniqueness of a stationary joint law. Includes six exercises with worked solutions.",
+        "note": "Starting with one Gaussian bond, these notes develop gauge symmetry, pressure comparisons, replica prediction and the uniqueness of a stationary joint law. Includes six exercises with worked solutions.",
         "abstract": "What can an equilibrium spin configuration tell us about the interactions that produced it? In a finite Ising spin glass with independent standard Gaussian bonds, replicas are independent given the bonds. Conversely, given the replicas, the bonds have a strongly log-concave density. We use this observation to compare pressures on different graphs, predict overlaps and study the influence of boundary conditions. A gauge transformation supplies the centering needed for the Brascamp–Lieb inequality, and Jensen’s inequality turns concavity in the interaction variances into a graph comparison. In infinite volume we distinguish uniqueness of the stationary joint law of the bonds and one spin sample from uniqueness of a Gibbs state at fixed disorder. Two ways of drawing replicas illustrate what changes when they share a randomly chosen Gibbs state.",
         "keywords": [
           "spin glasses",
@@ -9377,7 +9377,8 @@
             "label": "Zenodo v1",
             "url": "https://doi.org/10.5281/zenodo.25886845"
           }
-        ]
+        ],
+        "revised": true
       },
       {
         "id": "arithmetic-tensor-geometry",
